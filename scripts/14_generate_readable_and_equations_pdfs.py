@@ -8,11 +8,17 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import FancyBboxPatch
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_THIS_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(_THIS_DIR) if os.path.basename(_THIS_DIR) == "scripts" else _THIS_DIR
 MAIN_FIG = os.path.join(BASE_DIR, "outputs", "paper_figures_v50", "main_figures")
 ALL72_PAN = os.path.join(BASE_DIR, "outputs", "paper_figures_v50", "all_72_cases", "panels_12lead")
 PACK_DIR = os.path.join(BASE_DIR, "submission_pack")
 os.makedirs(PACK_DIR, exist_ok=True)
+
+GITHUB_SHORT = "github.com/systolar/ecg-master-studio-v5-ptbxl-validation"
+GITHUB_URL = f"https://{GITHUB_SHORT}"
+ZENODO_DOI = "10.5281/zenodo.25733177"
+ZENODO_URL = f"https://doi.org/{ZENODO_DOI}"
 
 EDGE_EXE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
@@ -88,8 +94,9 @@ def build_equations_pdf():
             ("note", "Ridge penalty (λ = 1.5e-2) prevents Gaussian cancellation (max |A|: 8.42 → 1.66); Ω avoids collision with W_xy (Block 2).", 7.2, 0.020),
         ])
 
-        ax.text(0.50, 0.020, "Page 1 of 2  •  ECG Master Studio v5.0 Mathematical Reference Sheet  •  PTB-XL v1.0.3 DOI: 10.13026/kfzx-aw45",
-                color="#64748b", fontsize=7.8, ha="center")
+        ax.text(0.50, 0.020,
+                f"Page 1 of 2  •  Code: {GITHUB_SHORT}  •  DOI: {ZENODO_DOI}  •  PTB-XL: 10.13026/kfzx-aw45",
+                color="#64748b", fontsize=6.7, ha="center")
         pdf.savefig(fig)
         plt.close(fig)
 
@@ -146,8 +153,9 @@ def build_equations_pdf():
         ax.text(0.065, 0.070, "• 72/72 Physics Audit: Einthoven & Goldberger max = 1.00 × 10⁻⁶ mV | AFib Sweep CV = 19.43% vs. 19.63% (MW p = 0.511)",
                 color="#064e3b", fontsize=7.4, va="center")
 
-        ax.text(0.50, 0.020, "Page 2 of 2  •  ECG Master Studio v5.0 Mathematical Reference Sheet  •  https://doi.org/10.13026/kfzx-aw45",
-                color="#64748b", fontsize=7.8, ha="center")
+        ax.text(0.50, 0.020,
+                f"Page 2 of 2  •  Code: {GITHUB_SHORT}  •  DOI: {ZENODO_DOI}  •  PTB-XL: 10.13026/kfzx-aw45",
+                color="#64748b", fontsize=6.7, ha="center")
         pdf.savefig(fig)
         plt.close(fig)
 
@@ -187,9 +195,9 @@ def build_readable_report_pdf():
 <style>
   @page {{ size: A4; margin: 14mm 14mm 15mm 14mm; }}
   body {{ font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b; font-size: 10pt; line-height: 1.5; margin: 0; }}
-  .hero {{ background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%); color: white; padding: 15px 20px; border-radius: 10px; margin-bottom: 11px; }}
-  .hero h1 {{ font-size: 15.2pt; margin: 0 0 6px 0; line-height: 1.22; }}
-  .hero .meta {{ font-size: 8.8pt; color: #bae6fd; margin: 0; }}
+  .hero {{ background: linear-gradient(135deg, #0f172a 0%, #0369a1 100%); color: white; padding: 13px 18px; border-radius: 10px; margin-bottom: 10px; }}
+  .hero h1 {{ font-size: 14.8pt; margin: 0 0 5px 0; line-height: 1.22; text-align: left; }}
+  .hero .meta {{ font-size: 8.1pt; color: #bae6fd; margin: 0; line-height: 1.38; text-align: left; }}
   .kpi-grid {{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 9px 0 11px 0; }}
   .kpi {{ background: #f8fafc; border: 1px solid #cbd5e1; border-top: 3px solid #059669; border-radius: 8px; padding: 8px 8px; text-align: center; }}
   .kpi .val {{ font-size: 14.5pt; font-weight: 800; color: #065f46; }}
@@ -215,6 +223,7 @@ def build_readable_report_pdf():
 <div class="hero">
   <h1>Physics-Constrained 3D Vectorcardiographic Synthesis of 12-Lead Electrocardiograms: Empirical Kors Calibration &amp; Validation Against PTB-XL</h1>
   <p class="meta"><b>Mostafa Ahmed</b> &bull; Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt &bull; ORCID: 0009-0006-1278-4692 &bull; mostafaahmedmostafa533_med26@bsnu.edu.eg</p>
+  <p class="meta" style="margin-top:2px;"><b>Code &amp; 72-Case Atlas (MIT):</b> {GITHUB_SHORT} &bull; <b>Zenodo DOI:</b> {ZENODO_DOI}</p>
 </div>
 
 <div class="kpi-grid">
@@ -233,7 +242,7 @@ def build_readable_report_pdf():
 </div>
 
 <figure>
-  <img src="{furi(os.path.join(MAIN_FIG, 'fig1_study_design_and_coverage.png'))}" style="max-height: 76mm;" alt="Fig 1"/>
+  <img src="{furi(os.path.join(MAIN_FIG, 'fig1_study_design_and_coverage.png'))}" style="max-height: 72mm;" alt="Fig 1"/>
   <figcaption><b>Figure 1.</b> Coverage of the 72-condition ECG Master Studio library against PTB-XL v1.0.3 (21,799 ECGs): 35 conditions (48.6%) map directly across 6 clinical domains for quantitative hold-out validation, while 37 rare/emergency conditions (51.4%) highlight the clinical education gap filled by mechanistic 3D dipole synthesis.</figcaption>
 </figure>
 
@@ -298,7 +307,7 @@ def build_readable_report_pdf():
 </div>
 
 <div class="footer-note">
-  <b>Data &amp; Companion Reference:</b> Reference ECG data from PTB-XL v1.0.3 (PhysioNet, <code>https://doi.org/10.13026/kfzx-aw45</code>). Full formal equations are provided in <i>ECG_Master_Studio_v5_Equations_Sheet.pdf</i>, and the complete 72-case / 864-lead verification atlas accompanies the reproducibility package.
+  <b>Data, Code &amp; Permanent Archive:</b> Reference ECG data from PTB-XL v1.0.3 (PhysioNet, <code>https://doi.org/10.13026/kfzx-aw45</code>). The open-source reproducibility suite (MIT License) and complete 72-case / 864-lead verification atlas (Release v5.0.0) are publicly available at <code>{GITHUB_URL}</code> and permanently archived on Zenodo (<b>DOI: <code>{ZENODO_DOI}</code></b>, <code>{ZENODO_URL}</code>). Full formal equations are provided in <i>ECG_Master_Studio_v5_Equations_Sheet.pdf</i>.
 </div>
 
 </body>

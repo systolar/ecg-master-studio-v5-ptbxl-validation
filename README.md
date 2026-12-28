@@ -1,6 +1,8 @@
 # ECG Master Studio v5.0 — PTB-XL Validation & Reproducibility Suite
 
-Official reproducibility repository for the study:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25733177.svg)](https://doi.org/10.5281/zenodo.25733177)
+
+Official reproducibility repository ([GitHub](https://github.com/systolar/ecg-master-studio-v5-ptbxl-validation) | Permanent Zenodo Archive: [`10.5281/zenodo.25733177`](https://doi.org/10.5281/zenodo.25733177)) for the study:
 
 > **Physics-Constrained 3D Vectorcardiographic Synthesis of 12-Lead Electrocardiograms: Empirical Kors Thoracic Calibration, Dual-Pacemaker Arrhythmia Modeling, and Leakage-Free Validation Against PTB-XL**  
 > Mostafa Ahmed (Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt) — ORCID: [`0009-0006-1278-4692`](https://orcid.org/0009-0006-1278-4692)
@@ -50,7 +52,7 @@ This repository reproduces all experiments, stepwise ablation tables (`v4.1` -> 
 
 ## Portability & Release Assets
 - **Portable Paths:** All Python scripts in `scripts/` resolve the repository root dynamically relative to `__file__` (no hardcoded local machine paths) and read preset metadata from `snapshots/v5.0_kors_vcg/cases_db.json`.
-- **72-Case / 864-Lead Verification Atlas (GitHub Release `v5.0.0`):** To keep the git repository lightweight (~7 MB), the complete 72-case / 864-lead visual verification atlas (`ECG_Master_Studio_v5_72Cases_864Leads_Atlas.zip`, 937 files: `manifest_72_cases.csv`, 72 twelve-lead plates, and 864 per-lead comparison PNGs) is distributed via the GitHub Release (`v5.0.0`) assets rather than tracked directly in git.
+- **72-Case / 864-Lead Verification Atlas (GitHub Release `v5.0.0` & Zenodo):** To keep the git repository lightweight (~7 MB), the complete 72-case / 864-lead visual verification atlas (`ECG_Master_Studio_v5_72Cases_864Leads_Atlas.zip`, 937 files: `manifest_72_cases.csv`, 72 twelve-lead plates, and 864 per-lead comparison PNGs) is distributed via the [GitHub Release `v5.0.0`](https://github.com/systolar/ecg-master-studio-v5-ptbxl-validation/releases/tag/v5.0.0) assets and permanently archived on Zenodo ([`10.5281/zenodo.25733177`](https://doi.org/10.5281/zenodo.25733177)) rather than tracked directly in git.
 
 ## License & Citation
-Please cite the manuscript and PTB-XL v1.0.3 (Wagner et al., *Scientific Data*, 2020; `https://doi.org/10.13026/kfzx-aw45`) when using these validation scripts or Kors-VCG parameters. Machine-readable citation metadata is provided in `CITATION.cff` and full BibTeX references are provided in `references.bib`.
+Released under the **MIT License** (see `LICENSE`). Please cite this archive (Zenodo DOI: [`10.5281/zenodo.25733177`](https://doi.org/10.5281/zenodo.25733177)), the associated manuscript, and PTB-XL v1.0.3 (Wagner et al., *Scientific Data*, 2020; `https://doi.org/10.13026/kfzx-aw45`) when using these validation scripts or Kors-VCG parameters. Machine-readable citation metadata is provided in `CITATION.cff` and full BibTeX references are provided in `references.bib`.

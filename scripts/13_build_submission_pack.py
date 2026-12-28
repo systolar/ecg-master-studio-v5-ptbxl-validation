@@ -17,7 +17,8 @@ from docx.oxml import OxmlElement, parse_xml
 from docx.oxml.ns import nsdecls, qn
 from docx.shared import Inches, Pt, RGBColor
 
-BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_THIS_DIR = os.path.dirname(os.path.abspath(__file__))
+BASE_DIR = os.path.dirname(_THIS_DIR) if os.path.basename(_THIS_DIR) == "scripts" else _THIS_DIR
 PAPER_DIR = os.path.join(BASE_DIR, "paper")
 MAIN_FIG_DIR = os.path.join(BASE_DIR, "outputs", "paper_figures_v50", "main_figures")
 ALL72_DIR = os.path.join(BASE_DIR, "outputs", "paper_figures_v50", "all_72_cases")
@@ -33,6 +34,10 @@ EMAIL = "mostafaahmedmostafa533_med26@bsnu.edu.eg"
 ORCID = "0009-0006-1278-4692"
 PTBXL_DOI = "10.13026/kfzx-aw45"
 PTBXL_DOI_URL = f"https://doi.org/{PTBXL_DOI}"
+GITHUB_REPO_URL = "https://github.com/systolar/ecg-master-studio-v5-ptbxl-validation"
+ZENODO_DOI = "10.5281/zenodo.25733177"
+ZENODO_DOI_URL = f"https://doi.org/{ZENODO_DOI}"
+ZENODO_BADGE_MD = f"[![DOI](https://zenodo.org/badge/DOI/{ZENODO_DOI}.svg)]({ZENODO_DOI_URL})"
 
 TITLE = (
     "Physics-Constrained 3D Vectorcardiographic Synthesis of 12-Lead Electrocardiograms: "
@@ -62,13 +67,12 @@ ETHICS_STATEMENT = (
 
 DATA_AVAILABILITY_STATEMENT = (
     f"All clinical validation data are publicly available through PhysioNet as the PTB-XL "
-    f"Electrocardiography Dataset v1.0.3 ({PTBXL_DOI_URL}). The complete reproducibility "
-    f"suite—including the C# synthesis engine source code, archived version snapshots "
-    f"(v4.1, v4.2, and v5.0), the 500 Hz batch evaluation harness, calibration and statistical "
-    f"analysis scripts, numerical summary tables, and the full 72-case / 864-lead visual "
-    f"verification atlas—is available to editors and reviewers upon request during peer review "
-    f"and will be publicly archived on GitHub and Zenodo under an open-source license upon "
-    f"publication."
+    f"Electrocardiography Dataset v1.0.3 ({PTBXL_DOI_URL}). The complete open-source "
+    f"reproducibility suite (MIT License)—including the C# synthesis engine source code, "
+    f"archived version snapshots (v4.1, v4.2, and v5.0), the 500 Hz batch evaluation harness, "
+    f"calibration and statistical analysis scripts, numerical summary tables, and the full "
+    f"72-case / 864-lead visual verification atlas (Release v5.0.0)—is publicly available on "
+    f"GitHub at {GITHUB_REPO_URL} and permanently archived on Zenodo at {ZENODO_DOI_URL}."
 )
 
 AI_DISCLOSURE_STATEMENT = (
@@ -81,6 +85,29 @@ AI_DISCLOSURE_STATEMENT = (
     "interpretations, and final manuscript text, and takes full responsibility for the "
     "content of the published article."
 )
+
+MIT_LICENSE = f"""MIT License
+
+Copyright (c) 2026 {AUTHOR_NAME}
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+"""
 
 # Strictly <= 250 words with IOP Physiological Measurement mandatory headings
 # Written cleanly in passive/single-author voice (zero "we"/"our"/"us")
@@ -443,9 +470,10 @@ def build_cover_letters():
         "the sole author and developer of ECG Master Studio with no external commercial sponsor or "
         "other competing financial interests, and I used Google Antigravity (Gemini) for software "
         "refactoring, verification scripting, and language editing while taking full responsibility "
-        "for all scientific content. The complete reproducibility suite and 72-case / 864-lead atlas "
-        "are available to editors and reviewers upon request and will be publicly archived on GitHub "
-        "and Zenodo upon publication.",
+        "for all scientific content. The complete open-source reproducibility suite (MIT License) "
+        f"and the 72-case / 864-lead verification atlas (Release v5.0.0) are publicly available "
+        f"on GitHub ({GITHUB_REPO_URL}) and permanently archived on Zenodo (DOI: {ZENODO_DOI}; "
+        f"{ZENODO_DOI_URL}).",
     )
     add_body_para(d, "Thank you for your time and consideration.", space_after=6)
 
@@ -493,9 +521,12 @@ def build_cover_letters():
         "This work is original, unpublished, and not under review elsewhere, and I request the standard "
         "subscription publishing route. I am the sole author and developer of ECG Master Studio with no "
         "external commercial sponsor or other competing interests; assistance from Google Antigravity "
-        "(Gemini) for scripting and language editing is fully disclosed on the Title Page. Note that "
-        "the accompanying blinded manuscript omits all identifying details to support double-anonymous "
-        "peer review.",
+        "(Gemini) for scripting and language editing is fully disclosed on the Title Page. The complete "
+        "open-source reproducibility suite (MIT License) and 72-case / 864-lead verification atlas "
+        f"(Release v5.0.0) are publicly available on GitHub ({GITHUB_REPO_URL}) and permanently "
+        f"archived on Zenodo (DOI: {ZENODO_DOI}; {ZENODO_DOI_URL}). Note that the accompanying blinded "
+        "manuscript omits all author-identifying details (and repository links can be masked if "
+        "double-anonymous peer review is selected).",
     )
     add_signature_block(
         db,
@@ -529,7 +560,10 @@ def build_cover_letters():
         "The manuscript is original, not submitted elsewhere, and I opt for the standard subscription "
         "publishing route. As detailed on the Title Page, I am the sole author and developer of ECG "
         "Master Studio with no external commercial sponsor, and assistance from Google Antigravity "
-        "(Gemini) is transparently disclosed.",
+        "(Gemini) is transparently disclosed. The complete open-source reproducibility suite (MIT "
+        f"License) and 72-case / 864-lead verification atlas (Release v5.0.0) are publicly available "
+        f"on GitHub ({GITHUB_REPO_URL}) and permanently archived on Zenodo (DOI: {ZENODO_DOI}; "
+        f"{ZENODO_DOI_URL}).",
     )
     add_signature_block(
         db,
@@ -938,7 +972,9 @@ def build_blinded_manuscript():
 def build_github_readme():
     readme = f"""# ECG Master Studio v5.0 — PTB-XL Validation & Reproducibility Suite
 
-Official reproducibility repository for the study:
+{ZENODO_BADGE_MD}
+
+Official reproducibility repository ([GitHub]({GITHUB_REPO_URL}) | Permanent Zenodo Archive: [`{ZENODO_DOI}`]({ZENODO_DOI_URL})) for the study:
 
 > **{TITLE}**  
 > {AUTHOR_NAME} ({AFFILIATION}) — ORCID: [`{ORCID}`](https://orcid.org/{ORCID})
@@ -986,8 +1022,12 @@ This repository reproduces all experiments, stepwise ablation tables (`v4.1` -> 
    python scripts/14_generate_readable_and_equations_pdfs.py
    ```
 
+## Portability & Release Assets
+- **Portable Paths:** All Python scripts in `scripts/` resolve the repository root dynamically relative to `__file__` (no hardcoded local machine paths) and read preset metadata from `snapshots/v5.0_kors_vcg/cases_db.json`.
+- **72-Case / 864-Lead Verification Atlas (GitHub Release `v5.0.0` & Zenodo):** To keep the git repository lightweight (~7 MB), the complete 72-case / 864-lead visual verification atlas (`ECG_Master_Studio_v5_72Cases_864Leads_Atlas.zip`, 937 files: `manifest_72_cases.csv`, 72 twelve-lead plates, and 864 per-lead comparison PNGs) is distributed via the [GitHub Release `v5.0.0`]({GITHUB_REPO_URL}/releases/tag/v5.0.0) assets and permanently archived on Zenodo ([`{ZENODO_DOI}`]({ZENODO_DOI_URL})) rather than tracked directly in git.
+
 ## License & Citation
-Please cite the manuscript and PTB-XL v1.0.3 (Wagner et al., *Scientific Data*, 2020; `{PTBXL_DOI_URL}`) when using these validation scripts or Kors-VCG parameters. Full BibTeX references are provided in `references.bib`.
+Released under the **MIT License** (see `LICENSE`). Please cite this archive (Zenodo DOI: [`{ZENODO_DOI}`]({ZENODO_DOI_URL})), the associated manuscript, and PTB-XL v1.0.3 (Wagner et al., *Scientific Data*, 2020; `{PTBXL_DOI_URL}`) when using these validation scripts or Kors-VCG parameters. Machine-readable citation metadata is provided in `CITATION.cff` and full BibTeX references are provided in `references.bib`.
 """
     out = os.path.join(PACK_DIR, "README_GitHub_Reproducibility.md")
     with open(out, "w", encoding="utf-8") as f:
@@ -1074,10 +1114,38 @@ def refresh_upload_folders():
             "pypandoc-binary>=1.13.0\n"
         )
 
-    # Sync all numbered Python scripts (01..15)
+    lic_path = os.path.join(UPLOAD_GITHUB_DIR, "LICENSE")
+    with open(lic_path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(MIT_LICENSE)
+
+    # Sync numbered Python scripts (01..15) WITHOUT clobbering already-sanitized portable scripts.
+    # Never touch .git/, .gitignore, or CITATION.cff in UPLOAD_GITHUB_DIR.
+    home_user = os.path.basename(os.path.expanduser("~"))
+    _private_re = re.compile(
+        r"(?:[A-Za-z]:[\\/]" + "Us" + "ers[\\/]" + r"|\." + "gem" + "ini"
+        + (r"|" + re.escape(home_user) if home_user and len(home_user) >= 4 else "")
+        + r")",
+        re.IGNORECASE,
+    )
+
+    def _has_private_paths(path: str) -> bool:
+        with open(path, "r", encoding="utf-8", errors="replace") as fh:
+            return bool(_private_re.search(fh.read()))
+
     py_scripts = sorted(glob.glob(os.path.join(BASE_DIR, "[0-9][0-9]*.py")))
+    synced_scripts = 0
+    preserved_scripts = 0
     for sc in py_scripts:
-        sync_file(sc, os.path.join(UPLOAD_GITHUB_DIR, "scripts", os.path.basename(sc)))
+        dst_sc = os.path.join(UPLOAD_GITHUB_DIR, "scripts", os.path.basename(sc))
+        if not _has_private_paths(sc):
+            sync_file(sc, dst_sc)
+            synced_scripts += 1
+        elif os.path.isfile(dst_sc) and not _has_private_paths(dst_sc):
+            preserved_scripts += 1
+        else:
+            raise RuntimeError(
+                f"Refusing to copy unsanitized script with local machine paths into GitHub folder: {sc}"
+            )
 
     # Sync results & audit JSONs/CSVs
     github_results = [
@@ -1112,7 +1180,26 @@ def refresh_upload_folders():
                 if os.path.isfile(s_f):
                     sync_file(s_f, os.path.join(dst_dir, fn))
 
-    print(f"Refreshed GitHub Reproducibility Folder ({len(py_scripts)} scripts + results + figures SHA-256 verified): {UPLOAD_GITHUB_DIR}")
+    # Privacy guard: guarantee 0 local-machine path leaks across the entire GitHub folder (excluding .git)
+    leaks = []
+    for root_dir, dir_names, file_names in os.walk(UPLOAD_GITHUB_DIR):
+        dir_names[:] = [dn for dn in dir_names if dn != ".git"]
+        for fn in file_names:
+            fp = os.path.join(root_dir, fn)
+            with open(fp, "rb") as fh:
+                raw_bytes = fh.read()
+            if b"\x00" in raw_bytes[:1024]:
+                continue
+            txt = raw_bytes.decode("utf-8", errors="replace")
+            m = _private_re.search(txt)
+            if m:
+                leaks.append((os.path.relpath(fp, UPLOAD_GITHUB_DIR), m.group(0)))
+    assert not leaks, f"Local path privacy leak in GitHub upload folder: {leaks}"
+
+    print(
+        f"Refreshed GitHub Reproducibility Folder ({synced_scripts} synced + {preserved_scripts} preserved sanitized scripts, "
+        f"0 privacy leaks): {UPLOAD_GITHUB_DIR}"
+    )
 
 
 def run_self_audit():
@@ -1167,25 +1254,29 @@ def run_self_audit():
             omath = len(re.findall(r"<m:oMath\b", xml_text))
             omathpara = len(re.findall(r"<m:oMathPara\b", xml_text))
             assert omath >= 300 and omathpara >= 10, f"OMML missing: {omath}, {omathpara}"
+            assert ZENODO_DOI in full_text and GITHUB_REPO_URL in full_text, f"[{fn}] Missing Zenodo DOI or GitHub URL"
+            assert PTBXL_DOI in full_text, f"[{fn}] Missing PTB-XL DOI"
             for ident in ["Mostafa", "Beni-Suef", "bsnu.edu.eg", ORCID]:
                 assert ident.lower() not in full_text.lower(), f"[{fn}] Blinding violation: {ident}"
             for local_fn in [".py", ".csv", ".json", "outputs/", "fig1_study_design", "EcgMathEngine", "EcgVcgProfiles", "cases_db"]:
                 assert local_fn not in full_text, f"[{fn}] Local filename/path leaked: {local_fn}"
             assert "$" not in full_text, f"[{fn}] Stray '$' found in Word text!"
-            print(f"  [PASS] {fn}: {omath} <m:oMath>, {omathpara} <m:oMathPara>, blinded=100%, 0 LaTeX/filename/placeholder leaks")
+            print(f"  [PASS] {fn}: {omath} <m:oMath>, {omathpara} <m:oMathPara>, Zenodo+GitHub cited, blinded=100%, 0 LaTeX/filename/placeholder leaks")
 
         elif fn in ("04_Cover_Letter_J_Electrocardiol.docx", "05_Backup_Cover_Letters_and_IOP_Abstract.docx"):
             we_hits = re.findall(r"\b(we|our|ours|us)\b", full_text, flags=re.IGNORECASE)
             assert not we_hits, f"[{fn}] Non-sole-author pronouns found: {we_hits}"
             assert PTBXL_DOI in full_text, f"[{fn}] Missing verified PTB-XL DOI {PTBXL_DOI}"
+            assert ZENODO_DOI in full_text and GITHUB_REPO_URL in full_text, f"[{fn}] Missing Zenodo DOI or GitHub URL"
             assert "1,500 unique" in full_text and "1,780 multi-label" in full_text, f"[{fn}] Missing unified Fold-10 counts"
-            print(f"  [PASS] {fn}: 0 we/our/us pronouns, DOI={PTBXL_DOI}, clean paragraphs & spacing")
+            print(f"  [PASS] {fn}: 0 we/our/us pronouns, PTB-XL+Zenodo+GitHub verified, clean paragraphs & spacing")
 
         elif fn == "01_Title_Page.docx":
             assert PTBXL_DOI in full_text
+            assert ZENODO_DOI in full_text and GITHUB_REPO_URL in full_text
             assert "developer of ECG Master Studio" in full_text
             assert "Google Antigravity (Gemini)" in full_text
-            print(f"  [PASS] {fn}: DOI={PTBXL_DOI}, Competing Interests & Google Antigravity (Gemini) verified")
+            print(f"  [PASS] {fn}: PTB-XL+Zenodo+GitHub, Competing Interests & Google Antigravity (Gemini) verified")
 
         elif fn == "03_Highlights.docx":
             bullets = [p.text for p in d.paragraphs if p.style.name == "List Bullet"]

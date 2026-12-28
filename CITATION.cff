@@ -6,6 +6,7 @@ version: "5.0.0"
 date-released: "2026-12-29"
 license: MIT
 repository-code: "https://github.com/systolar/ecg-master-studio-v5-ptbxl-validation"
+doi: "10.5281/zenodo.25733177"
 authors:
   - family-names: Ahmed
     given-names: Mostafa
