@@ -1,0 +1,2508 @@
+{
+  "generated_at_utc": "2026-12-28T22:19:42Z",
+  "multilabel_and_unique_counts": {
+    "split_integrity": {
+      "total_dataset_records": 21799,
+      "total_dataset_unique_patients": 18869,
+      "f18_total_records": 17418,
+      "f18_total_unique_patients": 15023,
+      "f9_total_records": 2183,
+      "f9_total_unique_patients": 1942,
+      "f10_total_records": 2198,
+      "f10_total_unique_patients": 1904,
+      "patient_overlap_f18_vs_f10": 0,
+      "patient_overlap_f18_vs_f9": 0,
+      "patient_overlap_f9_vs_f10": 0
+    },
+    "fold10": {
+      "split": "Fold 10",
+      "total_records_in_split": 2198,
+      "total_unique_patients_in_split": 1904,
+      "total_condition_record_instances_mask": 1780,
+      "total_condition_record_instances_cache_used": 1780,
+      "unique_ecg_ids_in_35_cohorts": 1500,
+      "pct_of_split_records_matched": 68.24,
+      "unmatched_records_in_split": 698,
+      "unique_patient_ids_in_35_cohorts": 1330,
+      "pct_of_split_patients_matched": 69.85,
+      "mean_cohorts_per_matched_record": 1.1867,
+      "records_in_ge2_cohorts": 212,
+      "records_in_ge3_cohorts": 52,
+      "multilabel_overlap_pct_of_matched_records": 14.13,
+      "multilabel_overlap_pct_of_all_split_records": 9.65,
+      "cohort_membership_histogram": {
+        "1": 1288,
+        "2": 160,
+        "3": 37,
+        "4": 14,
+        "5": 1
+      },
+      "top_10_overlapping_pairs": [
+        {
+          "pair": [
+            "AFIB",
+            "LVH"
+          ],
+          "count": 22
+        },
+        {
+          "pair": [
+            "LVH",
+            "NSTEMI_STD"
+          ],
+          "count": 22
+        },
+        {
+          "pair": [
+            "AFIB",
+            "LAFB_PURE"
+          ],
+          "count": 16
+        },
+        {
+          "pair": [
+            "LAFB_PURE",
+            "LVH"
+          ],
+          "count": 15
+        },
+        {
+          "pair": [
+            "AMI_CHRONIC",
+            "LVH"
+          ],
+          "count": 13
+        },
+        {
+          "pair": [
+            "LAO_LAE",
+            "LVH"
+          ],
+          "count": 13
+        },
+        {
+          "pair": [
+            "ALMI_ACUTE",
+            "AMI_ACUTE"
+          ],
+          "count": 11
+        },
+        {
+          "pair": [
+            "1AVB",
+            "LAO_LAE"
+          ],
+          "count": 10
+        },
+        {
+          "pair": [
+            "AFIB",
+            "DIG"
+          ],
+          "count": 9
+        },
+        {
+          "pair": [
+            "AFIB",
+            "AMI_CHRONIC"
+          ],
+          "count": 9
+        }
+      ],
+      "per_cohort": {
+        "PURE_NORM": {
+          "app_id": "nsr",
+          "domain": "Rhythm",
+          "n_mask": 655,
+          "n_cache_total": 655,
+          "n_cache_used": 655,
+          "n_unique_patients": 599,
+          "n_patients_with_multiple_ecgs_in_cohort": 48
+        },
+        "SBRAD": {
+          "app_id": "sinus_bradycardia",
+          "domain": "Rhythm",
+          "n_mask": 36,
+          "n_cache_total": 36,
+          "n_cache_used": 36,
+          "n_unique_patients": 36,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "STACH": {
+          "app_id": "sinus_tachycardia",
+          "domain": "Rhythm",
+          "n_mask": 24,
+          "n_cache_total": 24,
+          "n_cache_used": 24,
+          "n_unique_patients": 24,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "SARRH": {
+          "app_id": "sinus_arrhythmia",
+          "domain": "Rhythm",
+          "n_mask": 47,
+          "n_cache_total": 47,
+          "n_cache_used": 47,
+          "n_unique_patients": 47,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "AFIB": {
+          "app_id": "afib",
+          "domain": "Rhythm",
+          "n_mask": 152,
+          "n_cache_total": 152,
+          "n_cache_used": 152,
+          "n_unique_patients": 130,
+          "n_patients_with_multiple_ecgs_in_cohort": 17
+        },
+        "AFLT": {
+          "app_id": "aflutter",
+          "domain": "Rhythm",
+          "n_mask": 7,
+          "n_cache_total": 7,
+          "n_cache_used": 7,
+          "n_unique_patients": 6,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "SVT_ALL": {
+          "app_id": "svt_avnrt",
+          "domain": "Rhythm",
+          "n_mask": 5,
+          "n_cache_total": 5,
+          "n_cache_used": 5,
+          "n_unique_patients": 5,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "PAC": {
+          "app_id": "pac_frequent",
+          "domain": "Rhythm",
+          "n_mask": 40,
+          "n_cache_total": 40,
+          "n_cache_used": 40,
+          "n_unique_patients": 39,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "1AVB": {
+          "app_id": "av_block_1",
+          "domain": "Conduction",
+          "n_mask": 62,
+          "n_cache_total": 62,
+          "n_cache_used": 62,
+          "n_unique_patients": 54,
+          "n_patients_with_multiple_ecgs_in_cohort": 6
+        },
+        "2AVB": {
+          "app_id": "mobitz_1",
+          "domain": "Conduction",
+          "n_mask": 1,
+          "n_cache_total": 1,
+          "n_cache_used": 1,
+          "n_unique_patients": 1,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "3AVB": {
+          "app_id": "av_block_3",
+          "domain": "Conduction",
+          "n_mask": 2,
+          "n_cache_total": 2,
+          "n_cache_used": 2,
+          "n_unique_patients": 2,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "CRBBB_PURE": {
+          "app_id": "rbbb",
+          "domain": "Conduction",
+          "n_mask": 28,
+          "n_cache_total": 28,
+          "n_cache_used": 28,
+          "n_unique_patients": 25,
+          "n_patients_with_multiple_ecgs_in_cohort": 3
+        },
+        "CLBBB": {
+          "app_id": "lbbb",
+          "domain": "Conduction",
+          "n_mask": 54,
+          "n_cache_total": 54,
+          "n_cache_used": 54,
+          "n_unique_patients": 42,
+          "n_patients_with_multiple_ecgs_in_cohort": 8
+        },
+        "LAFB_PURE": {
+          "app_id": "lafb",
+          "domain": "Conduction",
+          "n_mask": 141,
+          "n_cache_total": 141,
+          "n_cache_used": 141,
+          "n_unique_patients": 133,
+          "n_patients_with_multiple_ecgs_in_cohort": 8
+        },
+        "LPFB": {
+          "app_id": "lpfb",
+          "domain": "Conduction",
+          "n_mask": 18,
+          "n_cache_total": 18,
+          "n_cache_used": 18,
+          "n_unique_patients": 16,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "BIFASC": {
+          "app_id": "bifascicular_block",
+          "domain": "Conduction",
+          "n_mask": 14,
+          "n_cache_total": 14,
+          "n_cache_used": 14,
+          "n_unique_patients": 11,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "TRIFASC": {
+          "app_id": "trifascicular_block",
+          "domain": "Conduction",
+          "n_mask": 7,
+          "n_cache_total": 7,
+          "n_cache_used": 7,
+          "n_unique_patients": 6,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "WPW": {
+          "app_id": "wpw",
+          "domain": "Conduction",
+          "n_mask": 8,
+          "n_cache_total": 8,
+          "n_cache_used": 8,
+          "n_unique_patients": 8,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "LVH": {
+          "app_id": "lvh_strain",
+          "domain": "Hypertrophy",
+          "n_mask": 175,
+          "n_cache_total": 175,
+          "n_cache_used": 175,
+          "n_unique_patients": 165,
+          "n_patients_with_multiple_ecgs_in_cohort": 8
+        },
+        "RVH": {
+          "app_id": "rvh",
+          "domain": "Hypertrophy",
+          "n_mask": 11,
+          "n_cache_total": 11,
+          "n_cache_used": 11,
+          "n_unique_patients": 11,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "LAO_LAE": {
+          "app_id": "lae_p_mitrale",
+          "domain": "Hypertrophy",
+          "n_mask": 41,
+          "n_cache_total": 41,
+          "n_cache_used": 41,
+          "n_unique_patients": 41,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "RAO_RAE": {
+          "app_id": "rae_p_pulmonale",
+          "domain": "Hypertrophy",
+          "n_mask": 9,
+          "n_cache_total": 9,
+          "n_cache_used": 9,
+          "n_unique_patients": 9,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "SEHYP": {
+          "app_id": "hocm",
+          "domain": "Hypertrophy",
+          "n_mask": 2,
+          "n_cache_total": 2,
+          "n_cache_used": 2,
+          "n_unique_patients": 2,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "IMI_ACUTE": {
+          "app_id": "stemi_inferior",
+          "domain": "MI_Ischemia",
+          "n_mask": 8,
+          "n_cache_total": 8,
+          "n_cache_used": 8,
+          "n_unique_patients": 7,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "AMI_ACUTE": {
+          "app_id": "stemi_anterior",
+          "domain": "MI_Ischemia",
+          "n_mask": 31,
+          "n_cache_total": 31,
+          "n_cache_used": 31,
+          "n_unique_patients": 30,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "AMI_CHRONIC": {
+          "app_id": "old_anterior_mi",
+          "domain": "MI_Ischemia",
+          "n_mask": 45,
+          "n_cache_total": 45,
+          "n_cache_used": 45,
+          "n_unique_patients": 45,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "ALMI_ACUTE": {
+          "app_id": "ext_ant_stemi",
+          "domain": "MI_Ischemia",
+          "n_mask": 18,
+          "n_cache_total": 18,
+          "n_cache_used": 18,
+          "n_unique_patients": 17,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "LMI_ALL": {
+          "app_id": "stemi_lateral",
+          "domain": "MI_Ischemia",
+          "n_mask": 11,
+          "n_cache_total": 11,
+          "n_cache_used": 11,
+          "n_unique_patients": 10,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "PMI_ALL": {
+          "app_id": "stemi_posterior",
+          "domain": "MI_Ischemia",
+          "n_mask": 5,
+          "n_cache_total": 5,
+          "n_cache_used": 5,
+          "n_unique_patients": 5,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "NSTEMI_STD": {
+          "app_id": "nstemi_subendo",
+          "domain": "MI_Ischemia",
+          "n_mask": 42,
+          "n_cache_total": 42,
+          "n_cache_used": 42,
+          "n_unique_patients": 40,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "LNGQT": {
+          "app_id": "long_qt",
+          "domain": "Repolarization",
+          "n_mask": 11,
+          "n_cache_total": 11,
+          "n_cache_used": 11,
+          "n_unique_patients": 10,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "LVOLT": {
+          "app_id": "low_voltage",
+          "domain": "Repolarization",
+          "n_mask": 18,
+          "n_cache_total": 18,
+          "n_cache_used": 18,
+          "n_unique_patients": 18,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "DIG": {
+          "app_id": "digoxin_effect",
+          "domain": "Repolarization",
+          "n_mask": 18,
+          "n_cache_total": 18,
+          "n_cache_used": 18,
+          "n_unique_patients": 17,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "BIGU": {
+          "app_id": "pvc_bigeminy",
+          "domain": "Ectopy_Pacing",
+          "n_mask": 8,
+          "n_cache_total": 8,
+          "n_cache_used": 8,
+          "n_unique_patients": 8,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "PACE": {
+          "app_id": "vvi_pacemaker",
+          "domain": "Ectopy_Pacing",
+          "n_mask": 26,
+          "n_cache_total": 26,
+          "n_cache_used": 26,
+          "n_unique_patients": 23,
+          "n_patients_with_multiple_ecgs_in_cohort": 3
+        }
+      }
+    },
+    "folds1_8": {
+      "split": "Folds 1-8",
+      "total_records_in_split": 17418,
+      "total_unique_patients_in_split": 15023,
+      "total_condition_record_instances_mask": 14657,
+      "total_condition_record_instances_cache_used": 5340,
+      "unique_ecg_ids_in_35_cohorts": 12319,
+      "pct_of_split_records_matched": 70.73,
+      "unmatched_records_in_split": 5099,
+      "unique_patient_ids_in_35_cohorts": 10887,
+      "pct_of_split_patients_matched": 72.47,
+      "mean_cohorts_per_matched_record": 1.1898,
+      "records_in_ge2_cohorts": 1779,
+      "records_in_ge3_cohorts": 452,
+      "multilabel_overlap_pct_of_matched_records": 14.44,
+      "multilabel_overlap_pct_of_all_split_records": 10.21,
+      "cohort_membership_histogram": {
+        "1": 10540,
+        "2": 1327,
+        "3": 351,
+        "4": 95,
+        "5": 6
+      },
+      "top_10_overlapping_pairs": [
+        {
+          "pair": [
+            "LVH",
+            "NSTEMI_STD"
+          ],
+          "count": 212
+        },
+        {
+          "pair": [
+            "AFIB",
+            "LVH"
+          ],
+          "count": 207
+        },
+        {
+          "pair": [
+            "AFIB",
+            "NSTEMI_STD"
+          ],
+          "count": 100
+        },
+        {
+          "pair": [
+            "AMI_CHRONIC",
+            "LAFB_PURE"
+          ],
+          "count": 100
+        },
+        {
+          "pair": [
+            "AFIB",
+            "DIG"
+          ],
+          "count": 97
+        },
+        {
+          "pair": [
+            "1AVB",
+            "LAFB_PURE"
+          ],
+          "count": 92
+        },
+        {
+          "pair": [
+            "LAFB_PURE",
+            "LVH"
+          ],
+          "count": 81
+        },
+        {
+          "pair": [
+            "AFIB",
+            "LAFB_PURE"
+          ],
+          "count": 77
+        },
+        {
+          "pair": [
+            "AFIB",
+            "AMI_CHRONIC"
+          ],
+          "count": 71
+        },
+        {
+          "pair": [
+            "LAO_LAE",
+            "LVH"
+          ],
+          "count": 71
+        }
+      ],
+      "per_cohort": {
+        "PURE_NORM": {
+          "app_id": "nsr",
+          "domain": "Rhythm",
+          "n_mask": 5560,
+          "n_cache_total": 5560,
+          "n_cache_used": 250,
+          "n_unique_patients": 5252,
+          "n_patients_with_multiple_ecgs_in_cohort": 246
+        },
+        "SBRAD": {
+          "app_id": "sinus_bradycardia",
+          "domain": "Rhythm",
+          "n_mask": 296,
+          "n_cache_total": 296,
+          "n_cache_used": 250,
+          "n_unique_patients": 291,
+          "n_patients_with_multiple_ecgs_in_cohort": 4
+        },
+        "STACH": {
+          "app_id": "sinus_tachycardia",
+          "domain": "Rhythm",
+          "n_mask": 188,
+          "n_cache_total": 188,
+          "n_cache_used": 188,
+          "n_unique_patients": 185,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "SARRH": {
+          "app_id": "sinus_arrhythmia",
+          "domain": "Rhythm",
+          "n_mask": 333,
+          "n_cache_total": 333,
+          "n_cache_used": 250,
+          "n_unique_patients": 329,
+          "n_patients_with_multiple_ecgs_in_cohort": 4
+        },
+        "AFIB": {
+          "app_id": "afib",
+          "domain": "Rhythm",
+          "n_mask": 1211,
+          "n_cache_total": 1211,
+          "n_cache_used": 250,
+          "n_unique_patients": 991,
+          "n_patients_with_multiple_ecgs_in_cohort": 145
+        },
+        "AFLT": {
+          "app_id": "aflutter",
+          "domain": "Rhythm",
+          "n_mask": 59,
+          "n_cache_total": 59,
+          "n_cache_used": 59,
+          "n_unique_patients": 47,
+          "n_patients_with_multiple_ecgs_in_cohort": 3
+        },
+        "SVT_ALL": {
+          "app_id": "svt_avnrt",
+          "domain": "Rhythm",
+          "n_mask": 32,
+          "n_cache_total": 32,
+          "n_cache_used": 32,
+          "n_unique_patients": 32,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "PAC": {
+          "app_id": "pac_frequent",
+          "domain": "Rhythm",
+          "n_mask": 318,
+          "n_cache_total": 318,
+          "n_cache_used": 250,
+          "n_unique_patients": 305,
+          "n_patients_with_multiple_ecgs_in_cohort": 13
+        },
+        "1AVB": {
+          "app_id": "av_block_1",
+          "domain": "Conduction",
+          "n_mask": 498,
+          "n_cache_total": 498,
+          "n_cache_used": 250,
+          "n_unique_patients": 431,
+          "n_patients_with_multiple_ecgs_in_cohort": 45
+        },
+        "2AVB": {
+          "app_id": "mobitz_1",
+          "domain": "Conduction",
+          "n_mask": 12,
+          "n_cache_total": 12,
+          "n_cache_used": 12,
+          "n_unique_patients": 9,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "3AVB": {
+          "app_id": "av_block_3",
+          "domain": "Conduction",
+          "n_mask": 12,
+          "n_cache_total": 12,
+          "n_cache_used": 12,
+          "n_unique_patients": 11,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "CRBBB_PURE": {
+          "app_id": "rbbb",
+          "domain": "Conduction",
+          "n_mask": 233,
+          "n_cache_total": 233,
+          "n_cache_used": 233,
+          "n_unique_patients": 207,
+          "n_patients_with_multiple_ecgs_in_cohort": 21
+        },
+        "CLBBB": {
+          "app_id": "lbbb",
+          "domain": "Conduction",
+          "n_mask": 428,
+          "n_cache_total": 428,
+          "n_cache_used": 250,
+          "n_unique_patients": 341,
+          "n_patients_with_multiple_ecgs_in_cohort": 53
+        },
+        "LAFB_PURE": {
+          "app_id": "lafb",
+          "domain": "Conduction",
+          "n_mask": 1169,
+          "n_cache_total": 1169,
+          "n_cache_used": 250,
+          "n_unique_patients": 1049,
+          "n_patients_with_multiple_ecgs_in_cohort": 94
+        },
+        "LPFB": {
+          "app_id": "lpfb",
+          "domain": "Conduction",
+          "n_mask": 141,
+          "n_cache_total": 141,
+          "n_cache_used": 141,
+          "n_unique_patients": 127,
+          "n_patients_with_multiple_ecgs_in_cohort": 14
+        },
+        "BIFASC": {
+          "app_id": "bifascicular_block",
+          "domain": "Conduction",
+          "n_mask": 108,
+          "n_cache_total": 108,
+          "n_cache_used": 108,
+          "n_unique_patients": 99,
+          "n_patients_with_multiple_ecgs_in_cohort": 8
+        },
+        "TRIFASC": {
+          "app_id": "trifascicular_block",
+          "domain": "Conduction",
+          "n_mask": 21,
+          "n_cache_total": 21,
+          "n_cache_used": 21,
+          "n_unique_patients": 20,
+          "n_patients_with_multiple_ecgs_in_cohort": 1
+        },
+        "WPW": {
+          "app_id": "wpw",
+          "domain": "Conduction",
+          "n_mask": 64,
+          "n_cache_total": 64,
+          "n_cache_used": 64,
+          "n_unique_patients": 47,
+          "n_patients_with_multiple_ecgs_in_cohort": 10
+        },
+        "LVH": {
+          "app_id": "lvh_strain",
+          "domain": "Hypertrophy",
+          "n_mask": 1392,
+          "n_cache_total": 1392,
+          "n_cache_used": 250,
+          "n_unique_patients": 1217,
+          "n_patients_with_multiple_ecgs_in_cohort": 134
+        },
+        "RVH": {
+          "app_id": "rvh",
+          "domain": "Hypertrophy",
+          "n_mask": 92,
+          "n_cache_total": 92,
+          "n_cache_used": 92,
+          "n_unique_patients": 87,
+          "n_patients_with_multiple_ecgs_in_cohort": 3
+        },
+        "LAO_LAE": {
+          "app_id": "lae_p_mitrale",
+          "domain": "Hypertrophy",
+          "n_mask": 334,
+          "n_cache_total": 334,
+          "n_cache_used": 250,
+          "n_unique_patients": 319,
+          "n_patients_with_multiple_ecgs_in_cohort": 13
+        },
+        "RAO_RAE": {
+          "app_id": "rae_p_pulmonale",
+          "domain": "Hypertrophy",
+          "n_mask": 79,
+          "n_cache_total": 79,
+          "n_cache_used": 79,
+          "n_unique_patients": 71,
+          "n_patients_with_multiple_ecgs_in_cohort": 6
+        },
+        "SEHYP": {
+          "app_id": "hocm",
+          "domain": "Hypertrophy",
+          "n_mask": 24,
+          "n_cache_total": 24,
+          "n_cache_used": 24,
+          "n_unique_patients": 24,
+          "n_patients_with_multiple_ecgs_in_cohort": 0
+        },
+        "IMI_ACUTE": {
+          "app_id": "stemi_inferior",
+          "domain": "MI_Ischemia",
+          "n_mask": 53,
+          "n_cache_total": 53,
+          "n_cache_used": 53,
+          "n_unique_patients": 50,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "AMI_ACUTE": {
+          "app_id": "stemi_anterior",
+          "domain": "MI_Ischemia",
+          "n_mask": 261,
+          "n_cache_total": 261,
+          "n_cache_used": 250,
+          "n_unique_patients": 230,
+          "n_patients_with_multiple_ecgs_in_cohort": 24
+        },
+        "AMI_CHRONIC": {
+          "app_id": "old_anterior_mi",
+          "domain": "MI_Ischemia",
+          "n_mask": 384,
+          "n_cache_total": 384,
+          "n_cache_used": 250,
+          "n_unique_patients": 365,
+          "n_patients_with_multiple_ecgs_in_cohort": 19
+        },
+        "ALMI_ACUTE": {
+          "app_id": "ext_ant_stemi",
+          "domain": "MI_Ischemia",
+          "n_mask": 148,
+          "n_cache_total": 148,
+          "n_cache_used": 148,
+          "n_unique_patients": 135,
+          "n_patients_with_multiple_ecgs_in_cohort": 9
+        },
+        "LMI_ALL": {
+          "app_id": "stemi_lateral",
+          "domain": "MI_Ischemia",
+          "n_mask": 111,
+          "n_cache_total": 111,
+          "n_cache_used": 111,
+          "n_unique_patients": 103,
+          "n_patients_with_multiple_ecgs_in_cohort": 8
+        },
+        "PMI_ALL": {
+          "app_id": "stemi_posterior",
+          "domain": "MI_Ischemia",
+          "n_mask": 35,
+          "n_cache_total": 35,
+          "n_cache_used": 35,
+          "n_unique_patients": 31,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "NSTEMI_STD": {
+          "app_id": "nstemi_subendo",
+          "domain": "MI_Ischemia",
+          "n_mask": 383,
+          "n_cache_total": 383,
+          "n_cache_used": 250,
+          "n_unique_patients": 367,
+          "n_patients_with_multiple_ecgs_in_cohort": 16
+        },
+        "LNGQT": {
+          "app_id": "long_qt",
+          "domain": "Repolarization",
+          "n_mask": 93,
+          "n_cache_total": 93,
+          "n_cache_used": 93,
+          "n_unique_patients": 85,
+          "n_patients_with_multiple_ecgs_in_cohort": 8
+        },
+        "LVOLT": {
+          "app_id": "low_voltage",
+          "domain": "Repolarization",
+          "n_mask": 145,
+          "n_cache_total": 145,
+          "n_cache_used": 145,
+          "n_unique_patients": 143,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "DIG": {
+          "app_id": "digoxin_effect",
+          "domain": "Repolarization",
+          "n_mask": 140,
+          "n_cache_total": 140,
+          "n_cache_used": 140,
+          "n_unique_patients": 133,
+          "n_patients_with_multiple_ecgs_in_cohort": 7
+        },
+        "BIGU": {
+          "app_id": "pvc_bigeminy",
+          "domain": "Ectopy_Pacing",
+          "n_mask": 66,
+          "n_cache_total": 66,
+          "n_cache_used": 66,
+          "n_unique_patients": 63,
+          "n_patients_with_multiple_ecgs_in_cohort": 2
+        },
+        "PACE": {
+          "app_id": "vvi_pacemaker",
+          "domain": "Ectopy_Pacing",
+          "n_mask": 234,
+          "n_cache_total": 234,
+          "n_cache_used": 234,
+          "n_unique_patients": 183,
+          "n_patients_with_multiple_ecgs_in_cohort": 35
+        }
+      }
+    }
+  },
+  "fold10_loo_human_ceiling_summary": {
+    "json_file": "outputs/v50_research/v50_f10_loo_human_ceiling.json",
+    "n_cohorts_evaluated": 32,
+    "excluded_cohorts_n_lt_5": [
+      {
+        "ptb_key": "2AVB",
+        "n_f10": 1
+      },
+      {
+        "ptb_key": "3AVB",
+        "n_f10": 2
+      },
+      {
+        "ptb_key": "SEHYP",
+        "n_f10": 2
+      }
+    ],
+    "summary": {
+      "v50_exceeds_lopo_zero_lag_all32": 32,
+      "v50_exceeds_lopo_lag18_all32": 32,
+      "v50_exceeds_lopo_zero_lag_highlighted10": 10,
+      "v50_exceeds_lopo_lag18_highlighted10": 10
+    },
+    "highlighted_10": {
+      "PURE_NORM": {
+        "n_f10_records": 655,
+        "n_f10_unique_patients": 599,
+        "v50_f10_r": 0.9742497753586172,
+        "lopo_zero_lag_median": 0.7710840776691842,
+        "lopo_zero_lag_iqr": [
+          0.6912865742424332,
+          0.8235439571273151
+        ],
+        "lopo_lag18_median": 0.7931549135736371,
+        "lopo_lag18_iqr": [
+          0.7380475627697859,
+          0.834752393768678
+        ],
+        "loo_record_zero_lag_median": 0.7710840776691842
+      },
+      "LVH": {
+        "n_f10_records": 175,
+        "n_f10_unique_patients": 165,
+        "v50_f10_r": 0.9770093936075432,
+        "lopo_zero_lag_median": 0.7048294009441856,
+        "lopo_zero_lag_iqr": [
+          0.5777249221343521,
+          0.7799544483085497
+        ],
+        "lopo_lag18_median": 0.7571598064459418,
+        "lopo_lag18_iqr": [
+          0.653778261956298,
+          0.8095355072686035
+        ],
+        "loo_record_zero_lag_median": 0.7048294009441856
+      },
+      "CLBBB": {
+        "n_f10_records": 54,
+        "n_f10_unique_patients": 42,
+        "v50_f10_r": 0.9823775348863951,
+        "lopo_zero_lag_median": 0.7389247691027878,
+        "lopo_zero_lag_iqr": [
+          0.5949863380160888,
+          0.8505585687902582
+        ],
+        "lopo_lag18_median": 0.7810662175635823,
+        "lopo_lag18_iqr": [
+          0.6543603279492766,
+          0.8699695784028185
+        ],
+        "loo_record_zero_lag_median": 0.7389247691027878
+      },
+      "CRBBB_PURE": {
+        "n_f10_records": 28,
+        "n_f10_unique_patients": 25,
+        "v50_f10_r": 0.888288532332362,
+        "lopo_zero_lag_median": 0.618294310211083,
+        "lopo_zero_lag_iqr": [
+          0.37128363333102354,
+          0.7326646973361262
+        ],
+        "lopo_lag18_median": 0.6494591460260951,
+        "lopo_lag18_iqr": [
+          0.5022097120730787,
+          0.7326646973361262
+        ],
+        "loo_record_zero_lag_median": 0.618294310211083
+      },
+      "LAFB_PURE": {
+        "n_f10_records": 141,
+        "n_f10_unique_patients": 133,
+        "v50_f10_r": 0.9829243720598374,
+        "lopo_zero_lag_median": 0.6646625162599924,
+        "lopo_zero_lag_iqr": [
+          0.5213111667458289,
+          0.7624462457002248
+        ],
+        "lopo_lag18_median": 0.7899368898809837,
+        "lopo_lag18_iqr": [
+          0.7111798428078885,
+          0.8527527225419093
+        ],
+        "loo_record_zero_lag_median": 0.6646625162599924
+      },
+      "RVH": {
+        "n_f10_records": 11,
+        "n_f10_unique_patients": 11,
+        "v50_f10_r": 0.7724453049928104,
+        "lopo_zero_lag_median": 0.49629571361628294,
+        "lopo_zero_lag_iqr": [
+          0.21839042011618948,
+          0.6599035462535852
+        ],
+        "lopo_lag18_median": 0.5902921454137743,
+        "lopo_lag18_iqr": [
+          0.37201644280884005,
+          0.6867290689009089
+        ],
+        "loo_record_zero_lag_median": 0.49629571361628294
+      },
+      "IMI_ACUTE": {
+        "n_f10_records": 8,
+        "n_f10_unique_patients": 7,
+        "v50_f10_r": 0.8608490451161371,
+        "lopo_zero_lag_median": 0.45757723534824213,
+        "lopo_zero_lag_iqr": [
+          0.2603394851996614,
+          0.633566470090757
+        ],
+        "lopo_lag18_median": 0.6007438605510977,
+        "lopo_lag18_iqr": [
+          0.4435464738640992,
+          0.675523517196341
+        ],
+        "loo_record_zero_lag_median": 0.508500943906575
+      },
+      "AMI_ACUTE": {
+        "n_f10_records": 31,
+        "n_f10_unique_patients": 30,
+        "v50_f10_r": 0.9374950077073461,
+        "lopo_zero_lag_median": 0.5065755004020518,
+        "lopo_zero_lag_iqr": [
+          0.3557146876583546,
+          0.6355211333399625
+        ],
+        "lopo_lag18_median": 0.6710442518209799,
+        "lopo_lag18_iqr": [
+          0.572542851149772,
+          0.7108882194017387
+        ],
+        "loo_record_zero_lag_median": 0.5065755004020518
+      },
+      "AFLT": {
+        "n_f10_records": 7,
+        "n_f10_unique_patients": 6,
+        "v50_f10_r": 0.8282652880360545,
+        "lopo_zero_lag_median": 0.4147324329954358,
+        "lopo_zero_lag_iqr": [
+          0.40341809558194663,
+          0.47658565107603684
+        ],
+        "lopo_lag18_median": 0.5934990075360517,
+        "lopo_lag18_iqr": [
+          0.49718614234525016,
+          0.6406090854702384
+        ],
+        "loo_record_zero_lag_median": 0.4245363590260878
+      },
+      "PACE": {
+        "n_f10_records": 26,
+        "n_f10_unique_patients": 23,
+        "v50_f10_r": 0.9310388956369676,
+        "lopo_zero_lag_median": 0.5762683447376546,
+        "lopo_zero_lag_iqr": [
+          0.15313476807937143,
+          0.7476172632384372
+        ],
+        "lopo_lag18_median": 0.6262037898349172,
+        "lopo_lag18_iqr": [
+          0.5119424230260566,
+          0.8127188177183408
+        ],
+        "loo_record_zero_lag_median": 0.5762683447376546
+      }
+    }
+  },
+  "doi_and_citation_audit": {
+    "ptbxl_physionet_dois": {
+      "10.13026/kfzx-aw45": {
+        "doi_org_status": 302,
+        "doi_org_redirect": "https://physionet.org/content/ptb-xl/1.0.3/",
+        "datacite": {
+          "datacite_status": 200,
+          "title": "PTB-XL, a large publicly available electrocardiography dataset",
+          "version": "1.0.3",
+          "publicationYear": 2022,
+          "publisher": "PhysioNet",
+          "url": "https://physionet.org/content/ptb-xl/1.0.3/",
+          "creators": [
+            "Wagner, Patrick",
+            "Strodthoff, Nils",
+            "Bousseljot, Ralf-Dieter",
+            "Samek, Wojciech",
+            "Schaeffter, Tobias"
+          ]
+        }
+      },
+      "10.13026/6sec-a640": {
+        "doi_org_status": 302,
+        "doi_org_redirect": "https://physionet.org/content/ptb-xl/",
+        "datacite": {
+          "datacite_status": 200,
+          "title": "PTB-XL, a large publicly available electrocardiography dataset",
+          "version": "latest",
+          "publicationYear": 2022,
+          "publisher": "PhysioNet",
+          "url": "https://physionet.org/content/ptb-xl/",
+          "creators": [
+            "Wagner, Patrick",
+            "Strodthoff, Nils",
+            "Bousseljot, Ralf-Dieter",
+            "Samek, Wojciech",
+            "Schaeffter, Tobias"
+          ]
+        }
+      },
+      "10.13026/x4td-x982": {
+        "doi_org_status": 302,
+        "doi_org_redirect": "https://physionet.org/content/ptb-xl/1.0.1/",
+        "datacite": {
+          "datacite_status": 200,
+          "title": "PTB-XL, a large publicly available electrocardiography dataset",
+          "version": "1.0.1",
+          "publicationYear": 2020,
+          "publisher": "PhysioNet",
+          "url": "https://physionet.org/content/ptb-xl/1.0.1/",
+          "creators": [
+            "Wagner, Patrick",
+            "Strodthoff, Nils",
+            "Bousseljot, Ralf-Dieter",
+            "Samek, Wojciech",
+            "Schaeffter, Tobias"
+          ]
+        }
+      }
+    },
+    "recommended_ptbxl_v103_doi": "10.13026/kfzx-aw45",
+    "references_bib_count": 30,
+    "summary_counts": {
+      "exact_match": 23,
+      "minor_note": 7,
+      "major_mismatch": 0,
+      "broken_or_unresolvable": 0
+    },
+    "manuscript_citation_order": {
+      "first_appearance_sequence": [
+        1,
+        2,
+        5,
+        6,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        19,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        25
+      ],
+      "is_strictly_sequential_1_to_30": false,
+      "bib_vs_manuscript_doi_diffs": []
+    },
+    "all_30_dois": [
+      {
+        "index": 1,
+        "key": "cook2020accuracy",
+        "bib_doi": "10.1001/jamainternmed.2020.3989",
+        "bib_year": "2020",
+        "bib_title": "Accuracy of Physicians' Electrocardiogram Interpretations: A Systematic Review and Meta-analysis",
+        "bib_journal": "JAMA Internal Medicine",
+        "bib_volume": "180",
+        "bib_number": "11",
+        "bib_pages": "1461--1471",
+        "bib_author": "Cook, David A. and Oh, So-Young and Pusic, Martin V.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2771093",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1001/jamainternmed.2020.3989",
+          "title": "Accuracy of Physicians\u2019 Electrocardiogram Interpretations: A Systematic Review and Meta-analysis",
+          "authors": [
+            "Cook, David A.",
+            "Oh, So-Young",
+            "Pusic, Martin V."
+          ],
+          "journal": "JAMA Internal Medicine",
+          "year": "2020",
+          "all_years": [
+            "2020"
+          ],
+          "volume": "180",
+          "issue": "11",
+          "page": "1461",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Pages diff: bib='1461--1471' vs CR page='1461' artnum=''"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 2,
+        "key": "kligfield2007recommendations",
+        "bib_doi": "10.1161/CIRCULATIONAHA.106.180200",
+        "bib_year": "2007",
+        "bib_title": "Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part {I}: The Electrocardiogram and Its Technology",
+        "bib_journal": "Circulation",
+        "bib_volume": "115",
+        "bib_number": "10",
+        "bib_pages": "1306--1324",
+        "bib_author": "Kligfield, Paul and Gettes, Leonard S. and Bailey, James J. and Childers, Rory and Deal, Barbara J. and Hancock, E. William and van Herpen, Gerard and Kors, Jan A. and Macfarlane, Peter and Mirvis, David M. and Pahlm, Olle and Rautaharju, Pentti and Wagner, Galen S.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.106.180200",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1161/circulationaha.106.180200",
+          "title": "Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part I: The Electrocardiogram and Its Technology: A Scientific Statement From the American Heart Association Electrocardiography and Arrhythmias Committee, Council on Clinical Cardiology; the American College of Cardiology Foundation; and the Heart Rhythm Society\n                    <i>Endorsed by the International Society for Computerized Electrocardiology</i>",
+          "authors": [
+            "Kligfield, Paul",
+            "Gettes, Leonard S.",
+            "Bailey, James J.",
+            "Childers, Rory",
+            "Deal, Barbara J.",
+            "Hancock, E. William",
+            "van Herpen, Gerard",
+            "Kors, Jan A.",
+            "Macfarlane, Peter",
+            "Mirvis, David M.",
+            "Pahlm, Olle",
+            "Rautaharju, Pentti",
+            "Wagner, Galen S."
+          ],
+          "journal": "Circulation",
+          "year": "2007",
+          "all_years": [
+            "2007"
+          ],
+          "volume": "115",
+          "issue": "10",
+          "page": "1306-1324",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Title shortened/subtitle variant (prefix match): bib='Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part {I}: The Electrocardiogram and Its Technology' vs CR='Recommendations for the Standardization and Interpretation of the Electrocardiogram: Part I: The Electrocardiogram and Its Technology: A Scientific Statement From the American Heart Association Electrocardiography and Arrhythmias Committee, Council on Clinical Cardiology; the American College of Cardiology Foundation; and the Heart Rhythm Society\n                    <i>Endorsed by the International Society for Computerized Electrocardiology</i>'"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 3,
+        "key": "wagner2020ptbxl",
+        "bib_doi": "10.1038/s41597-020-0495-6",
+        "bib_year": "2020",
+        "bib_title": "{PTB-XL}, a large publicly available electrocardiography dataset",
+        "bib_journal": "Scientific Data",
+        "bib_volume": "7",
+        "bib_number": "",
+        "bib_pages": "154",
+        "bib_author": "Wagner, Patrick and Strodthoff, Nils and Bousseljot, Ralf-Dieter and Kreiseler, Dieter and Lunze, Fatima I. and Samek, Wojciech and Schaeffter, Tobias",
+        "doi_org_status": 302,
+        "doi_org_location": "https://www.nature.com/articles/s41597-020-0495-6",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1038/s41597-020-0495-6",
+          "title": "PTB-XL, a large publicly available electrocardiography dataset",
+          "authors": [
+            "Wagner, Patrick",
+            "Strodthoff, Nils",
+            "Bousseljot, Ralf-Dieter",
+            "Kreiseler, Dieter",
+            "Lunze, Fatima I.",
+            "Samek, Wojciech",
+            "Schaeffter, Tobias"
+          ],
+          "journal": "Scientific Data",
+          "year": "2020",
+          "all_years": [
+            "2020"
+          ],
+          "volume": "7",
+          "issue": "1",
+          "page": "154",
+          "article_number": "154"
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Issue omitted in bib: CR='1'"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 4,
+        "key": "strodthoff2021deep",
+        "bib_doi": "10.1109/JBHI.2020.3022989",
+        "bib_year": "2021",
+        "bib_title": "Deep Learning for {ECG} Analysis: Benchmarks and Insights from {PTB-XL}",
+        "bib_journal": "IEEE Journal of Biomedical and Health Informatics",
+        "bib_volume": "25",
+        "bib_number": "5",
+        "bib_pages": "1519--1528",
+        "bib_author": "Strodthoff, Nils and Wagner, Patrick and Schaeffter, Tobias and Samek, Wojciech",
+        "doi_org_status": 302,
+        "doi_org_location": "https://ieeexplore.ieee.org/document/9190034/",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1109/jbhi.2020.3022989",
+          "title": "Deep Learning for ECG Analysis: Benchmarks and Insights from PTB-XL",
+          "authors": [
+            "Strodthoff, Nils",
+            "Wagner, Patrick",
+            "Schaeffter, Tobias",
+            "Samek, Wojciech"
+          ],
+          "journal": "IEEE Journal of Biomedical and Health Informatics",
+          "year": "2021",
+          "all_years": [
+            "2021"
+          ],
+          "volume": "25",
+          "issue": "5",
+          "page": "1519-1528",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 5,
+        "key": "goldberger2000physionet",
+        "bib_doi": "10.1161/01.cir.101.23.e215",
+        "bib_year": "2000",
+        "bib_title": "{PhysioBank}, {PhysioToolkit}, and {PhysioNet}: Components of a New Research Resource for Complex Physiologic Signals",
+        "bib_journal": "Circulation",
+        "bib_volume": "101",
+        "bib_number": "23",
+        "bib_pages": "e215--e220",
+        "bib_author": "Goldberger, Ary L. and Amaral, Luis A. N. and Glass, Leon and Hausdorff, Jeffrey M. and Ivanov, Plamen Ch. and Mark, Roger G. and Mietus, Joseph E. and Moody, George B. and Peng, Chung-Kang and Stanley, H. Eugene",
+        "doi_org_status": 302,
+        "doi_org_location": "https://www.ahajournals.org/doi/10.1161/01.CIR.101.23.e215",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1161/01.cir.101.23.e215",
+          "title": "PhysioBank, PhysioToolkit, and PhysioNet: Components of a New Research Resource for Complex Physiologic Signals",
+          "authors": [
+            "Goldberger, Ary L.",
+            "Amaral, Luis A. N.",
+            "Glass, Leon",
+            "Hausdorff, Jeffrey M.",
+            "Ivanov, Plamen Ch.",
+            "Mark, Roger G.",
+            "Mietus, Joseph E.",
+            "Moody, George B.",
+            "Peng, Chung-Kang",
+            "Stanley, H. Eugene"
+          ],
+          "journal": "Circulation",
+          "year": "2000",
+          "all_years": [
+            "2000"
+          ],
+          "volume": "101",
+          "issue": "23",
+          "page": "",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 6,
+        "key": "moody2001mitbih",
+        "bib_doi": "10.1109/51.932724",
+        "bib_year": "2001",
+        "bib_title": "The impact of the {MIT-BIH} Arrhythmia Database",
+        "bib_journal": "IEEE Engineering in Medicine and Biology Magazine",
+        "bib_volume": "20",
+        "bib_number": "3",
+        "bib_pages": "45--50",
+        "bib_author": "Moody, George B. and Mark, Roger G.",
+        "doi_org_status": 302,
+        "doi_org_location": "http://ieeexplore.ieee.org/document/932724/",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1109/51.932724",
+          "title": "The impact of the MIT-BIH Arrhythmia Database",
+          "authors": [
+            "Moody, G.B.",
+            "Mark, R.G."
+          ],
+          "journal": "IEEE Engineering in Medicine and Biology Magazine",
+          "year": "2001",
+          "all_years": [
+            "2001"
+          ],
+          "volume": "20",
+          "issue": "3",
+          "page": "45-50",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 7,
+        "key": "plank2021opencarp",
+        "bib_doi": "10.1016/j.cmpb.2021.106223",
+        "bib_year": "2021",
+        "bib_title": "The {openCARP} simulation environment for cardiac electrophysiology",
+        "bib_journal": "Computer Methods and Programs in Biomedicine",
+        "bib_volume": "208",
+        "bib_number": "",
+        "bib_pages": "106223",
+        "bib_author": "Plank, Gernot and Loewe, Axel and Neic, Aurel and Augustin, Christoph and Huang, Yung-Lin and Gsell, Matthias A. F. and Karabelas, Elias and Nothstein, Mark and Prassl, Anton J. and S{\\'a}nchez, Jorge and Seemann, Gunnar and Vigmond, Edward J.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/S0169260721002972",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/j.cmpb.2021.106223",
+          "title": "The openCARP simulation environment for cardiac electrophysiology",
+          "authors": [
+            "Plank, Gernot",
+            "Loewe, Axel",
+            "Neic, Aurel",
+            "Augustin, Christoph",
+            "Huang, Yung-Lin",
+            "Gsell, Matthias A.F.",
+            "Karabelas, Elias",
+            "Nothstein, Mark",
+            "Prassl, Anton J.",
+            "S\u00e1nchez, Jorge",
+            "Seemann, Gunnar",
+            "Vigmond, Edward J."
+          ],
+          "journal": "Computer Methods and Programs in Biomedicine",
+          "year": "2021",
+          "all_years": [
+            "2021"
+          ],
+          "volume": "208",
+          "issue": "",
+          "page": "106223",
+          "article_number": "106223"
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 8,
+        "key": "niederer2019computational",
+        "bib_doi": "10.1038/s41569-018-0104-y",
+        "bib_year": "2019",
+        "bib_title": "Computational models in cardiology",
+        "bib_journal": "Nature Reviews Cardiology",
+        "bib_volume": "16",
+        "bib_number": "2",
+        "bib_pages": "100--111",
+        "bib_author": "Niederer, Steven A. and Lumens, Joost and Trayanova, Natalia A.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://www.nature.com/articles/s41569-018-0104-y",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1038/s41569-018-0104-y",
+          "title": "Computational models in cardiology",
+          "authors": [
+            "Niederer, Steven A.",
+            "Lumens, Joost",
+            "Trayanova, Natalia A."
+          ],
+          "journal": "Nature Reviews Cardiology",
+          "year": "2019",
+          "all_years": [
+            "2018",
+            "2019"
+          ],
+          "volume": "16",
+          "issue": "2",
+          "page": "100-111",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 9,
+        "key": "alcaraz2023diffusion",
+        "bib_doi": "10.1016/j.compbiomed.2023.107115",
+        "bib_year": "2023",
+        "bib_title": "Diffusion-based conditional {ECG} generation with structured state space models",
+        "bib_journal": "Computers in Biology and Medicine",
+        "bib_volume": "163",
+        "bib_number": "",
+        "bib_pages": "107115",
+        "bib_author": "Alcaraz, Juan Miguel Lopez and Strodthoff, Nils",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/S0010482523005802",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/j.compbiomed.2023.107115",
+          "title": "Diffusion-based conditional ECG generation with structured state space models",
+          "authors": [
+            "Alcaraz, Juan Miguel Lopez",
+            "Strodthoff, Nils"
+          ],
+          "journal": "Computers in Biology and Medicine",
+          "year": "2023",
+          "all_years": [
+            "2023"
+          ],
+          "volume": "163",
+          "issue": "",
+          "page": "107115",
+          "article_number": "107115"
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 10,
+        "key": "mcsharry2003dynamical",
+        "bib_doi": "10.1109/TBME.2003.808805",
+        "bib_year": "2003",
+        "bib_title": "A dynamical model for generating synthetic electrocardiogram signals",
+        "bib_journal": "IEEE Transactions on Biomedical Engineering",
+        "bib_volume": "50",
+        "bib_number": "3",
+        "bib_pages": "289--294",
+        "bib_author": "McSharry, Patrick E. and Clifford, Gari D. and Tarassenko, Lionel and Smith, Leonard A.",
+        "doi_org_status": 302,
+        "doi_org_location": "http://ieeexplore.ieee.org/document/1186732/",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1109/tbme.2003.808805",
+          "title": "A dynamical model for generating synthetic electrocardiogram signals",
+          "authors": [
+            "McSharry, P.E.",
+            "Clifford, G.D.",
+            "Tarassenko, L.",
+            "Smith, L.A."
+          ],
+          "journal": "IEEE Transactions on Biomedical Engineering",
+          "year": "2003",
+          "all_years": [
+            "2003"
+          ],
+          "volume": "50",
+          "issue": "3",
+          "page": "289-294",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 11,
+        "key": "sameni2007multichannel",
+        "bib_doi": "10.1155/2007/43407",
+        "bib_year": "2007",
+        "bib_title": "Multichannel {ECG} and Noise Modeling: Application to Maternal and Fetal {ECG} Signals",
+        "bib_journal": "EURASIP Journal on Advances in Signal Processing",
+        "bib_volume": "2007",
+        "bib_number": "",
+        "bib_pages": "043407",
+        "bib_author": "Sameni, Reza and Clifford, Gari D. and Jutten, Christian and Shamsollahi, Mohammad B.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://asp-eurasipjournals.springeropen.com/articles/10.1155/2007/43407",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1155/2007/43407",
+          "title": "Multichannel ECG and Noise Modeling: Application to Maternal and Fetal ECG Signals",
+          "authors": [
+            "Sameni, Reza",
+            "Clifford, Gari D",
+            "Jutten, Christian",
+            "Shamsollahi, Mohammad B"
+          ],
+          "journal": "EURASIP Journal on Advances in Signal Processing",
+          "year": "2007",
+          "all_years": [
+            "2007"
+          ],
+          "volume": "2007",
+          "issue": "1",
+          "page": "043407",
+          "article_number": "043407"
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Issue omitted in bib: CR='1'"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 12,
+        "key": "clifford2010artificial",
+        "bib_doi": "10.1088/0967-3334/31/5/001",
+        "bib_year": "2010",
+        "bib_title": "An artificial vector model for generating abnormal electrocardiographic rhythms",
+        "bib_journal": "Physiological Measurement",
+        "bib_volume": "31",
+        "bib_number": "5",
+        "bib_pages": "595--609",
+        "bib_author": "Clifford, Gari D. and Nemati, Shamim and Sameni, Reza",
+        "doi_org_status": 302,
+        "doi_org_location": "https://iopscience.iop.org/article/10.1088/0967-3334/31/5/001",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1088/0967-3334/31/5/001",
+          "title": "An artificial vector model for generating abnormal electrocardiographic rhythms",
+          "authors": [
+            "Clifford, Gari D",
+            "Nemati, Shamim",
+            "Sameni, Reza"
+          ],
+          "journal": "Physiological Measurement",
+          "year": "2010",
+          "all_years": [
+            "2010"
+          ],
+          "volume": "31",
+          "issue": "5",
+          "page": "595-609",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 13,
+        "key": "einthoven1950direction",
+        "bib_doi": "10.1016/0002-8703(50)90165-7",
+        "bib_year": "1950",
+        "bib_title": "On the direction and manifest size of the variations of potential in the human heart and on the influence of the position of the heart on the form of the electrocardiogram",
+        "bib_journal": "American Heart Journal",
+        "bib_volume": "40",
+        "bib_number": "2",
+        "bib_pages": "163--211",
+        "bib_author": "Einthoven, Willem and Fahr, George and de Waart, Adolf",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/0002870350901657",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/0002-8703(50)90165-7",
+          "title": "On the direction and manifest size of the variations of potential in the human heart and on the influence of the position of the heart on the form of the electrocardiogram",
+          "authors": [
+            "Einthoven, W.",
+            "Fahr, G.",
+            "de Waart, A."
+          ],
+          "journal": "American Heart Journal",
+          "year": "1950",
+          "all_years": [
+            "1950"
+          ],
+          "volume": "40",
+          "issue": "2",
+          "page": "163-211",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 14,
+        "key": "goldberger1942simple",
+        "bib_doi": "10.1016/S0002-8703(42)90293-X",
+        "bib_year": "1942",
+        "bib_title": "A simple, indifferent, electrocardiographic electrode of zero potential and a technique of obtaining augmented, unipolar, extremity leads",
+        "bib_journal": "American Heart Journal",
+        "bib_volume": "23",
+        "bib_number": "4",
+        "bib_pages": "483--492",
+        "bib_author": "Goldberger, Emanuel",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/S000287034290293X",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/s0002-8703(42)90293-x",
+          "title": "A simple, indifferent, electrocardiographic electrode of zero potential and a technique of obtaining augmented, unipolar, extremity leads",
+          "authors": [
+            "Goldberger, Emanuel"
+          ],
+          "journal": "American Heart Journal",
+          "year": "1942",
+          "all_years": [
+            "1942"
+          ],
+          "volume": "23",
+          "issue": "4",
+          "page": "483-492",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 15,
+        "key": "frank1956accurate",
+        "bib_doi": "10.1161/01.cir.13.5.737",
+        "bib_year": "1956",
+        "bib_title": "An Accurate, Clinically Practical System For Spatial Vectorcardiography",
+        "bib_journal": "Circulation",
+        "bib_volume": "13",
+        "bib_number": "5",
+        "bib_pages": "737--749",
+        "bib_author": "Frank, Ernest",
+        "doi_org_status": 302,
+        "doi_org_location": "https://www.ahajournals.org/doi/10.1161/01.CIR.13.5.737",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1161/01.cir.13.5.737",
+          "title": "An Accurate, Clinically Practical System For Spatial Vectorcardiography",
+          "authors": [
+            "FRANK, ERNEST"
+          ],
+          "journal": "Circulation",
+          "year": "1956",
+          "all_years": [
+            "1956"
+          ],
+          "volume": "13",
+          "issue": "5",
+          "page": "737-749",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 16,
+        "key": "dower1980deriving",
+        "bib_doi": "10.1002/clc.1980.3.2.87",
+        "bib_year": "1980",
+        "bib_title": "On deriving the electrocardiogram from vectorcardiographic leads",
+        "bib_journal": "Clinical Cardiology",
+        "bib_volume": "3",
+        "bib_number": "2",
+        "bib_pages": "87--95",
+        "bib_author": "Dower, Gordon E. and Machado, H. B. and Osborne, J. A.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://onlinelibrary.wiley.com/doi/10.1002/clc.1980.3.2.87",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1002/clc.1980.3.2.87",
+          "title": "On Deriving the Electrocardiogram from Vectorcardiographic Leads",
+          "authors": [
+            "DOWER, G. E.",
+            "MACHADO, H. B.",
+            "OSBORNE, J. A."
+          ],
+          "journal": "Clinical Cardiology",
+          "year": "1980",
+          "all_years": [
+            "1980",
+            "2019"
+          ],
+          "volume": "3",
+          "issue": "2",
+          "page": "87-95",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 17,
+        "key": "kors1990reconstruction",
+        "bib_doi": "10.1093/oxfordjournals.eurheartj.a059647",
+        "bib_year": "1990",
+        "bib_title": "Reconstruction of the {Frank} vectorcardiogram from standard electrocardiographic leads: diagnostic comparison of different methods",
+        "bib_journal": "European Heart Journal",
+        "bib_volume": "11",
+        "bib_number": "12",
+        "bib_pages": "1083--1092",
+        "bib_author": "Kors, Jan A. and van Herpen, Gerard and Sittig, A. C. and van Bemmel, Jan H.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://academic.oup.com/eurheartj/article/525149/Reconstruction",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1093/oxfordjournals.eurheartj.a059647",
+          "title": "Reconstruction of the Frank vectorcardiogram from standard electrocardiographic leads: diagnostic comparison of different methods",
+          "authors": [
+            "KORS, J. A.",
+            "VAN HERPEN, G.",
+            "SITTIG, A. C.",
+            "VAN BEMMEL, J. H."
+          ],
+          "journal": "European Heart Journal",
+          "year": "1990",
+          "all_years": [
+            "1990"
+          ],
+          "volume": "11",
+          "issue": "12",
+          "page": "1083-1092",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 18,
+        "key": "golub1973differentiation",
+        "bib_doi": "10.1137/0710036",
+        "bib_year": "1973",
+        "bib_title": "The Differentiation of Pseudo-Inverses and Nonlinear Least Squares Problems Whose Variables Separate",
+        "bib_journal": "SIAM Journal on Numerical Analysis",
+        "bib_volume": "10",
+        "bib_number": "2",
+        "bib_pages": "413--432",
+        "bib_author": "Golub, Gene H. and Pereyra, Victor",
+        "doi_org_status": 302,
+        "doi_org_location": "https://epubs.siam.org/doi/10.1137/0710036",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1137/0710036",
+          "title": "The Differentiation of Pseudo-Inverses and Nonlinear Least Squares Problems Whose Variables Separate",
+          "authors": [
+            "Golub, G. H.",
+            "Pereyra, V."
+          ],
+          "journal": "SIAM Journal on Numerical Analysis",
+          "year": "1973",
+          "all_years": [
+            "1973",
+            "2006"
+          ],
+          "volume": "10",
+          "issue": "2",
+          "page": "413-432",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 19,
+        "key": "marsaglia2000simple",
+        "bib_doi": "10.1145/358407.358414",
+        "bib_year": "2000",
+        "bib_title": "A Simple Method for Generating Gamma Variables",
+        "bib_journal": "ACM Transactions on Mathematical Software",
+        "bib_volume": "26",
+        "bib_number": "3",
+        "bib_pages": "363--372",
+        "bib_author": "Marsaglia, George and Tsang, Wai Wan",
+        "doi_org_status": 302,
+        "doi_org_location": "https://dl.acm.org/doi/10.1145/358407.358414",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1145/358407.358414",
+          "title": "A simple method for generating gamma variables",
+          "authors": [
+            "Marsaglia, George",
+            "Tsang, Wai Wan"
+          ],
+          "journal": "ACM Transactions on Mathematical Software",
+          "year": "2000",
+          "all_years": [
+            "2000"
+          ],
+          "volume": "26",
+          "issue": "3",
+          "page": "363-372",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 20,
+        "key": "bootsma1970analysis",
+        "bib_doi": "10.1161/01.cir.41.5.783",
+        "bib_year": "1970",
+        "bib_title": "Analysis of {R-R} Intervals in Patients with Atrial Fibrillation at Rest and During Exercise",
+        "bib_journal": "Circulation",
+        "bib_volume": "41",
+        "bib_number": "5",
+        "bib_pages": "783--794",
+        "bib_author": "Bootsma, B. K. and Hoelen, A. J. and Strackee, J. and Meijler, F. L.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://www.ahajournals.org/doi/10.1161/01.CIR.41.5.783",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1161/01.cir.41.5.783",
+          "title": "Analysis of R-R Intervals in Patients with Atrial Fibrillation at Rest and During Exercise",
+          "authors": [
+            "BOOTSMA, BERT K.",
+            "HOELEN, ADRIAAN J.",
+            "STRACKEE, JAN",
+            "MEIJLER, FRITS L."
+          ],
+          "journal": "Circulation",
+          "year": "1970",
+          "all_years": [
+            "1970"
+          ],
+          "volume": "41",
+          "issue": "5",
+          "page": "783-794",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 21,
+        "key": "corino2011atrioventricular",
+        "bib_doi": "10.1109/TBME.2011.2166262",
+        "bib_year": "2011",
+        "bib_title": "An Atrioventricular Node Model for Analysis of the Ventricular Response During Atrial Fibrillation",
+        "bib_journal": "IEEE Transactions on Biomedical Engineering",
+        "bib_volume": "58",
+        "bib_number": "12",
+        "bib_pages": "3386--3395",
+        "bib_author": "Corino, Valentina D. A. and Sandberg, Frida and Mainardi, Luca T. and S{\\\"o}rnmo, Leif",
+        "doi_org_status": 302,
+        "doi_org_location": "http://ieeexplore.ieee.org/document/6003765/",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1109/tbme.2011.2166262",
+          "title": "An Atrioventricular Node Model for Analysis of the Ventricular Response During Atrial Fibrillation",
+          "authors": [
+            "Corino, V. D. A.",
+            "Sandberg, F.",
+            "Mainardi, L. T.",
+            "Sornmo, L."
+          ],
+          "journal": "IEEE Transactions on Biomedical Engineering",
+          "year": "2011",
+          "all_years": [
+            "2011"
+          ],
+          "volume": "58",
+          "issue": "12",
+          "page": "3386-3395",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 22,
+        "key": "pan1985realtime",
+        "bib_doi": "10.1109/TBME.1985.325532",
+        "bib_year": "1985",
+        "bib_title": "A Real-Time {QRS} Detection Algorithm",
+        "bib_journal": "IEEE Transactions on Biomedical Engineering",
+        "bib_volume": "BME-32",
+        "bib_number": "3",
+        "bib_pages": "230--236",
+        "bib_author": "Pan, Jiapu and Tompkins, Willis J.",
+        "doi_org_status": 302,
+        "doi_org_location": "http://ieeexplore.ieee.org/document/4122029/",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1109/tbme.1985.325532",
+          "title": "A Real-Time QRS Detection Algorithm",
+          "authors": [
+            "Pan, Jiapu",
+            "Tompkins, Willis J."
+          ],
+          "journal": "IEEE Transactions on Biomedical Engineering",
+          "year": "1985",
+          "all_years": [
+            "1985"
+          ],
+          "volume": "BME-32",
+          "issue": "3",
+          "page": "230-236",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 23,
+        "key": "makowski2021neurokit2",
+        "bib_doi": "10.3758/s13428-020-01516-y",
+        "bib_year": "2021",
+        "bib_title": "{NeuroKit2}: A {Python} toolbox for neurophysiological signal processing",
+        "bib_journal": "Behavior Research Methods",
+        "bib_volume": "53",
+        "bib_number": "4",
+        "bib_pages": "1689--1696",
+        "bib_author": "Makowski, Dominique and Pham, Tam and Lau, Zen J. and Brammer, Jan C. and Lespinasse, Fran{\\c{c}}ois and Pham, Hung and Sch{\\\"o}lzel, Christopher and Chen, S. H. Annabel",
+        "doi_org_status": 302,
+        "doi_org_location": "https://link.springer.com/10.3758/s13428-020-01516-y",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.3758/s13428-020-01516-y",
+          "title": "NeuroKit2: A Python toolbox for neurophysiological signal processing",
+          "authors": [
+            "Makowski, Dominique",
+            "Pham, Tam",
+            "Lau, Zen J.",
+            "Brammer, Jan C.",
+            "Lespinasse, Fran\u00e7ois",
+            "Pham, Hung",
+            "Sch\u00f6lzel, Christopher",
+            "Chen, S. H. Annabel"
+          ],
+          "journal": "Behavior Research Methods",
+          "year": "2021",
+          "all_years": [
+            "2021"
+          ],
+          "volume": "53",
+          "issue": "4",
+          "page": "1689-1696",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 24,
+        "key": "sokolow1949ventricular",
+        "bib_doi": "10.1016/0002-8703(49)90562-1",
+        "bib_year": "1949",
+        "bib_title": "The ventricular complex in left ventricular hypertrophy as obtained by unipolar precordial and limb leads",
+        "bib_journal": "American Heart Journal",
+        "bib_volume": "37",
+        "bib_number": "2",
+        "bib_pages": "161--186",
+        "bib_author": "Sokolow, Maurice and Lyon, Thomas P.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/0002870349905621",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/0002-8703(49)90562-1",
+          "title": "The ventricular complex in left ventricular hypertrophy as obtained by unipolar precordial and limb leads",
+          "authors": [
+            "Sokolow, Maurice",
+            "Lyon, Thomas P."
+          ],
+          "journal": "American Heart Journal",
+          "year": "1949",
+          "all_years": [
+            "1949"
+          ],
+          "volume": "37",
+          "issue": "2",
+          "page": "161-186",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 25,
+        "key": "brugada1992right",
+        "bib_doi": "10.1016/0735-1097(92)90253-J",
+        "bib_year": "1992",
+        "bib_title": "Right bundle branch block, persistent {ST} segment elevation and sudden cardiac death: A distinct clinical and electrocardiographic syndrome. A multicenter report",
+        "bib_journal": "Journal of the American College of Cardiology",
+        "bib_volume": "20",
+        "bib_number": "6",
+        "bib_pages": "1391--1396",
+        "bib_author": "Brugada, Pedro and Brugada, Josep",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/073510979290253J",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/0735-1097(92)90253-j",
+          "title": "Right bundle branch block, persistent ST segment elevation and sudden cardiac death: A distinct clinical and electrocardiographic syndrome",
+          "authors": [
+            "Brugada, Pedro",
+            "Brugada, Josep"
+          ],
+          "journal": "Journal of the American College of Cardiology",
+          "year": "1992",
+          "all_years": [
+            "1992"
+          ],
+          "volume": "20",
+          "issue": "6",
+          "page": "1391-1396",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Title shortened/subtitle variant (prefix match): bib='Right bundle branch block, persistent {ST} segment elevation and sudden cardiac death: A distinct clinical and electrocardiographic syndrome. A multicenter report' vs CR='Right bundle branch block, persistent ST segment elevation and sudden cardiac death: A distinct clinical and electrocardiographic syndrome'"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 26,
+        "key": "dezwaan1982characteristic",
+        "bib_doi": "10.1016/0002-8703(82)90480-X",
+        "bib_year": "1982",
+        "bib_title": "Characteristic electrocardiographic pattern indicating a critical stenosis high in left anterior descending coronary artery in patients admitted because of impending myocardial infarction",
+        "bib_journal": "American Heart Journal",
+        "bib_volume": "103",
+        "bib_number": "4, Part 2",
+        "bib_pages": "730--736",
+        "bib_author": "de Zwaan, C. and B{\\\"a}r, F. W. and Wellens, H. J. J.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/000287038290480X",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/0002-8703(82)90480-x",
+          "title": "Characteristic electrocardiographic pattern indicating a critical stenosis high in left anterior descending coronary artery in patients admitted because of impending myocardial infarction",
+          "authors": [
+            "de Zwaan, Chris",
+            "B\u00e4r, Frits W.H.M",
+            "Wellens, Hein J.J"
+          ],
+          "journal": "American Heart Journal",
+          "year": "1982",
+          "all_years": [
+            "1982"
+          ],
+          "volume": "103",
+          "issue": "4",
+          "page": "730-736",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Issue diff: bib='4, Part 2' vs CR='4'"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 27,
+        "key": "dewinter2008new",
+        "bib_doi": "10.1056/NEJMc0804737",
+        "bib_year": "2008",
+        "bib_title": "A New {ECG} Sign of Proximal {LAD} Occlusion",
+        "bib_journal": "New England Journal of Medicine",
+        "bib_volume": "359",
+        "bib_number": "19",
+        "bib_pages": "2071--2073",
+        "bib_author": "de Winter, Robbert J. and Verouden, Niels J. W. and Wellens, Hein J. J. and Wilde, Arthur A. M.",
+        "doi_org_status": 302,
+        "doi_org_location": "http://www.nejm.org/doi/abs/10.1056/NEJMc0804737",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1056/nejmc0804737",
+          "title": "A New ECG Sign of Proximal LAD Occlusion",
+          "authors": [
+            "de Winter, Robbert J.",
+            "Verouden, Niels J.W.",
+            "Wellens, Hein J.J.",
+            "Wilde, Arthur A.M."
+          ],
+          "journal": "New England Journal of Medicine",
+          "year": "2008",
+          "all_years": [
+            "2008"
+          ],
+          "volume": "359",
+          "issue": "19",
+          "page": "2071-2073",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 28,
+        "key": "sgarbossa1996electrocardiographic",
+        "bib_doi": "10.1056/NEJM199602223340801",
+        "bib_year": "1996",
+        "bib_title": "Electrocardiographic Diagnosis of Evolving Acute Myocardial Infarction in the Presence of Left Bundle-Branch Block",
+        "bib_journal": "New England Journal of Medicine",
+        "bib_volume": "334",
+        "bib_number": "8",
+        "bib_pages": "481--487",
+        "bib_author": "Sgarbossa, Elena B. and Pinski, Sergio L. and Barbagelata, Alejandro and Underwood, Donald A. and Gates, Kathy B. and Topol, Eric J. and Califf, Robert M. and Wagner, Galen S.",
+        "doi_org_status": 302,
+        "doi_org_location": "http://www.nejm.org/doi/abs/10.1056/NEJM199602223340801",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1056/nejm199602223340801",
+          "title": "Electrocardiographic Diagnosis of Evolving Acute Myocardial Infarction in the Presence of Left Bundle-Branch Block",
+          "authors": [
+            "Sgarbossa, Elena B.",
+            "Pinski, Sergio L.",
+            "Barbagelata, Alejandro",
+            "Underwood, Donald A.",
+            "Gates, Kathy B.",
+            "Topol, Eric J.",
+            "Califf, Robert M.",
+            "Wagner, Galen S."
+          ],
+          "journal": "New England Journal of Medicine",
+          "year": "1996",
+          "all_years": [
+            "1996"
+          ],
+          "volume": "334",
+          "issue": "8",
+          "page": "481-487",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      },
+      {
+        "index": 29,
+        "key": "smith2012diagnosis",
+        "bib_doi": "10.1016/j.annemergmed.2012.07.119",
+        "bib_year": "2012",
+        "bib_title": "Diagnosis of {ST}-Elevation Myocardial Infarction in the Presence of Left Bundle Branch Block With the {ST}-Elevation to {S}-Wave Ratio in a Modified {Sgarbossa} Rule",
+        "bib_journal": "Annals of Emergency Medicine",
+        "bib_volume": "60",
+        "bib_number": "6",
+        "bib_pages": "766--776.e1",
+        "bib_author": "Smith, Stephen W. and Dodd, Kenneth W. and Henry, Timothy D. and Dvorak, David M. and Pearce, Lesly A.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/S0196064412013686",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/j.annemergmed.2012.07.119",
+          "title": "Diagnosis of ST-Elevation Myocardial Infarction in the Presence of Left Bundle Branch Block With the ST-Elevation to S-Wave Ratio in a Modified Sgarbossa Rule",
+          "authors": [
+            "Smith, Stephen W.",
+            "Dodd, Kenneth W.",
+            "Henry, Timothy D.",
+            "Dvorak, David M.",
+            "Pearce, Lesly A."
+          ],
+          "journal": "Annals of Emergency Medicine",
+          "year": "2012",
+          "all_years": [
+            "2012"
+          ],
+          "volume": "60",
+          "issue": "6",
+          "page": "766-776",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [
+          "Pages diff: bib='766--776.e1' vs CR page='766-776' artnum=''"
+        ],
+        "verdict": "MINOR_NOTE"
+      },
+      {
+        "index": 30,
+        "key": "aslanger2020new",
+        "bib_doi": "10.1016/j.jelectrocard.2020.04.008",
+        "bib_year": "2020",
+        "bib_title": "A new electrocardiographic pattern indicating inferior myocardial infarction",
+        "bib_journal": "Journal of Electrocardiology",
+        "bib_volume": "61",
+        "bib_number": "",
+        "bib_pages": "41--46",
+        "bib_author": "Aslanger, Emre and Y{\\i}ld{\\i}r{\\i}mt{\\\"u}rk, {\\\"O}zlem and {\\c{S}}im{\\c{s}}ek, Bar{\\i}{\\c{s}} and Sungur, Azmi and Turer Cabbar, Ayca and Bozbeyo{\\u{g}}lu, Emrah and Karabay, Can Y{\\\"u}cel and Smith, Stephen W. and De{\\u{g}}ertekin, Muzaffer M.",
+        "doi_org_status": 302,
+        "doi_org_location": "https://linkinghub.elsevier.com/retrieve/pii/S0022073620302053",
+        "crossref_status": 200,
+        "crossref": {
+          "doi": "10.1016/j.jelectrocard.2020.04.008",
+          "title": "A new electrocardiographic pattern indicating inferior myocardial infarction",
+          "authors": [
+            "Aslanger, Emre",
+            "Y\u0131ld\u0131r\u0131mt\u00fcrk, \u00d6zlem",
+            "\u015eim\u015fek, Bar\u0131\u015f",
+            "Sungur, Azmi",
+            "T\u00fcrer Cabbar, Ay\u00e7a",
+            "Bozbeyo\u011flu, Emrah",
+            "Karabay, Can Y\u00fccel",
+            "Smith, Stephen W.",
+            "De\u011fertekin, Muzaffer"
+          ],
+          "journal": "Journal of Electrocardiology",
+          "year": "2020",
+          "all_years": [
+            "2020"
+          ],
+          "volume": "61",
+          "issue": "",
+          "page": "41-46",
+          "article_number": ""
+        },
+        "mismatches": [],
+        "minor_notes": [],
+        "verdict": "EXACT_MATCH"
+      }
+    ]
+  },
+  "statistical_audit": {
+    "afib_f10_audit": {
+      "ptb_f10": {
+        "n_recordings": 152,
+        "n_rr": 2091,
+        "rr_mean_s": 0.6482687709230034,
+        "rr_sd_s": 0.22447047520233387,
+        "cv_median": 19.630571243907312,
+        "cv_iqr": [
+          14.53840315304641,
+          26.383247134190956
+        ],
+        "rmssd_median_ms": 176.57565583665797,
+        "rmssd_iqr_ms": [
+          123.61078114182735,
+          240.45084313772801
+        ]
+      },
+      "v42_equals_v50_csv": true,
+      "v41": {
+        "n_rr_default": 4926,
+        "n_seeds_default": 250,
+        "n_rr_sweep": 4949,
+        "n_traces_sweep": 300,
+        "rr_mean_s": 0.5205212578156719,
+        "rr_sd_s": 0.14198897959735454,
+        "ks_raw_D": 0.30342294072793846,
+        "ks_raw_p": 7.07266683611035e-120,
+        "ks_norm_default_D": 0.1064727842950852,
+        "ks_norm_default_p": 6.056950945931343e-15,
+        "ks_norm_sweep_D": 0.13970988057140263,
+        "ks_norm_sweep_p": 1.7685040442185269e-25,
+        "cv_default_median": 25.944150516636142,
+        "cv_default_iqr": [
+          23.05104336798233,
+          29.90037304030112
+        ],
+        "cv_default_mw_U": 9868.0,
+        "cv_default_mw_p": 6.303991775698213e-16,
+        "cv_sweep_median": 31.652769395605496,
+        "cv_sweep_iqr": [
+          25.2330287757853,
+          40.17902078586248
+        ],
+        "cv_sweep_mw_U": 7895.0,
+        "cv_sweep_mw_p": 6.61806790397231e-30,
+        "rmssd_default_median_ms": 192.13240431683823,
+        "rmssd_default_mw_p": 0.10251741916205666,
+        "rmssd_sweep_median_ms": 265.1374082678409,
+        "rmssd_sweep_mw_p": 3.5756851218210097e-12,
+        "sd1_default_median_ms": 139.45087553788449,
+        "sd2_default_median_ms": 133.04462901688032
+      },
+      "v42": {
+        "n_rr_default": 3910,
+        "n_seeds_default": 250,
+        "n_rr_sweep": 4968,
+        "n_traces_sweep": 300,
+        "rr_mean_s": 0.657595584910486,
+        "rr_sd_s": 0.14241252816925878,
+        "ks_raw_D": 0.1785602894392116,
+        "ks_raw_p": 2.0052293108432263e-38,
+        "ks_norm_default_D": 0.026182604537042797,
+        "ks_norm_default_p": 0.3011091953136817,
+        "ks_norm_sweep_D": 0.05364519438033258,
+        "ks_norm_sweep_p": 0.0004000091805902716,
+        "cv_default_median": 20.92430507548243,
+        "cv_default_iqr": [
+          17.9967543909246,
+          23.827857740933762
+        ],
+        "cv_default_mw_U": 17234.0,
+        "cv_default_mw_p": 0.11809065195937432,
+        "cv_sweep_median": 19.43145456377338,
+        "cv_sweep_iqr": [
+          14.067063016539414,
+          24.97361115111612
+        ],
+        "cv_sweep_mw_U": 23662.0,
+        "cv_sweep_mw_p": 0.5114250175823267,
+        "rmssd_default_median_ms": 192.3142198841865,
+        "rmssd_default_mw_p": 0.11520309729621636,
+        "rmssd_sweep_median_ms": 163.6499102331344,
+        "rmssd_sweep_mw_p": 0.23699685842252782,
+        "sd1_default_median_ms": 140.46614837644535,
+        "sd2_default_median_ms": 134.33322027278092
+      },
+      "v50": {
+        "n_rr_default": 3910,
+        "n_seeds_default": 250,
+        "n_rr_sweep": 4968,
+        "n_traces_sweep": 300,
+        "rr_mean_s": 0.657595584910486,
+        "rr_sd_s": 0.14241252816925878,
+        "ks_raw_D": 0.1785602894392116,
+        "ks_raw_p": 2.0052293108432263e-38,
+        "ks_norm_default_D": 0.026182604537042797,
+        "ks_norm_default_p": 0.3011091953136817,
+        "ks_norm_sweep_D": 0.05364519438033258,
+        "ks_norm_sweep_p": 0.0004000091805902716,
+        "cv_default_median": 20.92430507548243,
+        "cv_default_iqr": [
+          17.9967543909246,
+          23.827857740933762
+        ],
+        "cv_default_mw_U": 17234.0,
+        "cv_default_mw_p": 0.11809065195937432,
+        "cv_sweep_median": 19.43145456377338,
+        "cv_sweep_iqr": [
+          14.067063016539414,
+          24.97361115111612
+        ],
+        "cv_sweep_mw_U": 23662.0,
+        "cv_sweep_mw_p": 0.5114250175823267,
+        "rmssd_default_median_ms": 192.3142198841865,
+        "rmssd_default_mw_p": 0.11520309729621636,
+        "rmssd_sweep_median_ms": 163.6499102331344,
+        "rmssd_sweep_mw_p": 0.23699685842252782,
+        "sd1_default_median_ms": 140.46614837644535,
+        "sd2_default_median_ms": 134.33322027278092
+      },
+      "ks_norm_sweep_reduction_pct": 61.602433442124585,
+      "ks_raw_reduction_pct": 41.15135493353611,
+      "discrepancies_and_biostat_notes": [
+        "1. v4.2 and v5.0 afib_rr_cohort.csv files are byte-identical (same calibrated shifted-Gamma generator).",
+        "2. Clarification of the two distinct AFib p-values: (a) Default-HR rate-normalized RR KS test: D = 0.0262, p = 0.3011 (reported as p = 0.301 in Section 3.2); (b) Default-HR within-patient CV Mann-Whitney U test (20.92% vs PTB-XL 19.63%): p = 0.1181 (reported as p = 0.118 in Sections 3.2 & 4.2); (c) Multi-rate sweep rate-normalized RR KS test: D = 0.0536, p = 4.0001e-04 (p = 4.00e-4); (d) Multi-rate sweep within-patient CV Mann-Whitney U test (19.43% vs PTB-XL 19.63%): p = 0.5114.",
+        "3. Biostatistical flaw in manuscript Section 3.2 line 176: phrasing 'p = 0.301, statistically indistinguishable from real patients' commits the classic non-significance fallacy (absence of evidence != proof of equivalence). Must replace with 'no statistically significant difference was detected' and note that formal equivalence testing (e.g., TOST) would be required to establish statistical equivalence.",
+        "4. Subtle pairing mismatch in manuscript Section 4.2 line 307: '(sweep CV 19.43%) into near-exact concordance with clinical AFib (19.63%; default-rate Mann-Whitney p = 0.118)' pairs the sweep CV figure with the default-rate Mann-Whitney p-value! Better to state the sweep CV (19.43% vs 19.63%, Mann-Whitney p = 0.511) and/or default-rate CV (20.92% vs 19.63%, Mann-Whitney p = 0.118) cleanly without mixing sweep and default-rate tests!"
+      ]
+    },
+    "ablation_35_audit": {
+      "n_conditions": 35,
+      "sum_n_f10": 1780,
+      "all35": {
+        "mean_r_v41": 0.5756335568407248,
+        "median_r_v41": 0.6508435591006959,
+        "mean_r_v42": 0.6345021696352054,
+        "median_r_v42": 0.6764505437448621,
+        "mean_r_v50": 0.8794128752731172,
+        "median_r_v50": 0.9115533008069914,
+        "mean_rmse_v41": 0.16990360125158882,
+        "median_rmse_v41": 0.16421225260072217,
+        "mean_rmse_v42": 0.15209356391871362,
+        "median_rmse_v42": 0.13943611311757625,
+        "mean_rmse_v50": 0.06180544118182991,
+        "median_rmse_v50": 0.0470641433766647,
+        "rmse_red_v41_to_v50_pct": 63.62323062810775,
+        "rmse_red_v42_to_v50_pct": 59.36353939680063,
+        "rmse_red_v41_to_v42_pct": 10.482436629758396,
+        "improved_r_v42_vs_v41": 28,
+        "improved_r_v50_vs_v42": 34,
+        "improved_r_v50_vs_v41": 34,
+        "improved_rmse_v42_vs_v41": 33,
+        "improved_rmse_v50_vs_v41": 34,
+        "count_r50_ge_090": 18,
+        "count_r50_ge_085": 26,
+        "count_r50_ge_075": 33
+      },
+      "large_n_ge_15": {
+        "n_conditions": 20,
+        "sum_n_f10": 1671,
+        "mean_r_v41": 0.6612148195612049,
+        "mean_r_v42": 0.7056407477501181,
+        "mean_r_v50": 0.9480745778415824,
+        "median_r_v50": 0.9548834584031778,
+        "mean_rmse_v41": 0.14872759280941072,
+        "mean_rmse_v42": 0.13246299043626583,
+        "mean_rmse_v50": 0.04176932237377559,
+        "rmse_red_pct": 71.91555273317606
+      },
+      "small_n_lt_15": {
+        "n_conditions": 15,
+        "sum_n_f10": 109,
+        "mean_r_v41": 0.4615252065467511,
+        "mean_r_v42": 0.5396507321486553,
+        "mean_r_v50": 0.7878639385151637,
+        "median_r_v50": 0.8182254504441794,
+        "mean_rmse_v41": 0.19813827917449298,
+        "mean_rmse_v42": 0.17826766189531065,
+        "mean_rmse_v50": 0.08852026625923569
+      },
+      "wilcoxon_tests": {
+        "r_v42_gt_v41_onesided_p": 3.921828465536237e-06,
+        "r_v42_vs_v41_twosided_p": 7.843656931072474e-06,
+        "r_v50_gt_v42_onesided_p": 2.0372681319713593e-09,
+        "r_v50_vs_v42_twosided_p": 4.0745362639427185e-09,
+        "r_v50_gt_v41_onesided_p": 7.275957614183426e-10,
+        "r_v50_vs_v41_twosided_p": 1.4551915228366852e-09,
+        "rmse_v42_lt_v41_onesided_p": 9.604264050722122e-10,
+        "rmse_v42_vs_v41_twosided_p": 1.9208528101444244e-09,
+        "rmse_v50_lt_v42_onesided_p": 5.820766091346741e-11,
+        "rmse_v50_vs_v42_twosided_p": 1.1641532182693481e-10,
+        "rmse_v50_lt_v41_onesided_p": 5.820766091346741e-11,
+        "rmse_v50_vs_v41_twosided_p": 1.1641532182693481e-10
+      },
+      "table1_csv_matches_json": true
+    },
+    "precordial_rs_audit": {
+      "PURE_NORM": {
+        "n_f10": 655,
+        "r_mae_v41_mv": 0.2448,
+        "r_mae_v42_mv": 0.2509,
+        "r_mae_v50_mv": 0.1946,
+        "r_mae_red_pct_v41_to_v50": 20.51,
+        "s_mae_v41_mv": 0.2844,
+        "s_mae_v42_mv": 0.3064,
+        "s_mae_v50_mv": 0.1342,
+        "s_mae_red_pct_v41_to_v50": 52.81,
+        "sokolow_ptb_mv": 2.161,
+        "sokolow_v41_mv": 2.3325,
+        "sokolow_v42_mv": 2.6807,
+        "sokolow_v50_mv": 2.2179
+      },
+      "LVH": {
+        "n_f10": 175,
+        "r_mae_v41_mv": 0.4049,
+        "r_mae_v42_mv": 0.5322,
+        "r_mae_v50_mv": 0.3163,
+        "r_mae_red_pct_v41_to_v50": 21.87,
+        "s_mae_v41_mv": 0.4223,
+        "s_mae_v42_mv": 0.5208,
+        "s_mae_v50_mv": 0.3084,
+        "s_mae_red_pct_v41_to_v50": 26.97,
+        "sokolow_ptb_mv": 3.4663,
+        "sokolow_v41_mv": 3.8354,
+        "sokolow_v42_mv": 5.3583,
+        "sokolow_v50_mv": 3.3286
+      }
+    }
+  }
+}

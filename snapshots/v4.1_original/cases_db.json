@@ -1,0 +1,2681 @@
+[
+  {
+    "id": "nsr",
+    "nameEn": "Normal Sinus Rhythm (NSR)",
+    "nameAr": "الإيقاع الجيبي الطبيعي",
+    "categoryEn": "Basic Rhythms",
+    "categoryAr": "الإيقاعات الأساسية",
+    "heartRate": 75,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 75,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0,
+      "tAmp": 0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "uAmp": 0,
+      "axisDegrees": 60
+    },
+    "criteriaEn": [
+      "Regular rate: 60 – 100 beats per minute.",
+      "Identical upright P wave before every QRS complex in leads I, II, and aVF; negative in aVR.",
+      "Normal PR interval: 0.12 – 0.20 sec (3 – 5 small squares) and constant.",
+      "Normal narrow QRS duration: < 0.12 sec (< 3 small squares).",
+      "1:1 AV conduction ratio."
+    ],
+    "criteriaAr": [
+      "النبض منتظم بين 60 - 100 ضربة/دقيقة.",
+      "موجة P موجبة تسبق كل مركب QRS في الاتجاهات I, II, aVF، وسالبة دائماً في aVR.",
+      "فترة PR ثابتة وضمن الحدود الطبيعية (120 - 200 ms أي 3 - 5 مربعات صغيرة).",
+      "مركب QRS ضيق وطبيعي (< 120 ms).",
+      "نسبة التوصيل بين الأذين والبطين 1:1."
+    ],
+    "pathophysiologyEn": "Impulses originate intrinsically from the Sinoatrial (SA) node located in the high right atrium. Action potentials propagate symmetrically across both atria (creating the P wave), encounter a physiological delay of 0.09-0.12s at the AV node (PR segment), and rapidly depolarize the ventricles via the His-Purkinje system (QRS complex).",
+    "pathophysiologyAr": "تنشأ السيالة من العقدة الجيبية الأذينية (SA node)، وتنتشر عبر الأذينين وصولاً إلى العقدة AV حيث يحدث تأخير فسيولوجي مقداره 0.09 - 0.12 ثانية لإتاحة الامتلاء البطيني قبل انقباض البطينين السريع عبر جهاز هيس-بوركنجي.",
+    "causesEn": "Normal healthy physiological state in healthy resting individuals.",
+    "causesAr": "الحالة الفسيولوجية الطبيعية السوية لدى الأصحاء أثناء الراحة.",
+    "managementEn": "Normal finding. No medical intervention required.",
+    "managementAr": "موجودة طبيعية ولا تتطلب أي تدبير علاجي."
+  },
+  {
+    "id": "sinus_bradycardia",
+    "nameEn": "Sinus Bradycardia",
+    "nameAr": "بطء القلب الجيبي",
+    "categoryEn": "Basic Rhythms",
+    "categoryAr": "الإيقاعات الأساسية",
+    "heartRate": 46,
+    "axisDegrees": 55,
+    "config": {
+      "heartRate": 46,
+      "prInterval": 0.17,
+      "qrsDuration": 0.085,
+      "stShift": 0,
+      "tAmp": 0.32,
+      "pAmp": 0.16,
+      "rAmp": 1.2,
+      "axisDegrees": 55
+    },
+    "criteriaEn": [
+      "Heart rate < 60 bpm (here 46 bpm).",
+      "Regular rhythm with normal sinus P waves preceding every QRS.",
+      "Normal PR interval (0.12 – 0.20s) and normal QRS duration (< 0.12s).",
+      "Wide R-R intervals (> 25 small squares / > 5 large boxes)."
+    ],
+    "criteriaAr": [
+      "معدل النبض أقل من 60 ضربة في الدقيقة.",
+      "نظم منتظم مع وجود موجات P جيوبية طبيعية قبل كل QRS.",
+      "فترات PR و QRS ضمن الحدود الطبيعية.",
+      "مسافة R-R متباعدة وتتجاوز 5 مربعات كبيرة."
+    ],
+    "pathophysiologyEn": "Decreased automaticity of the SA node, usually due to enhanced parasympathetic (vagal) tone or decreased sympathetic stimulation, prolonging Phase 4 spontaneous diastolic depolarization.",
+    "pathophysiologyAr": "انخفاض تلقائية العقدة الجيبية نتيجة فرط التنبيه المبهمي (Vagal tone) مما يطيل زمن إزالة الاستقطاب الذاتي في الطور الرابع (Phase 4).",
+    "causesEn": "Physiological in well-trained endurance athletes and during deep sleep. Pathological in hypothyroidism, hypothermia, raised intracranial pressure (Cushing reflex), sick sinus syndrome, or drugs (Beta-blockers, CCBs, Digoxin).",
+    "causesAr": "فسيولوجي لدى الرياضيين وأثناء النوم. مرضي في قصور الدرق، ارتفاع الضغط القحفي، متلازمة العقدة الجيبية المريضة، أو تأثير حاصرات بيتا والديجوكسين.",
+    "managementEn": "If asymptomatic: observe, no therapy. If symptomatic (hypotension, syncope, angina): IV Atropine 0.5-1 mg, transcutaneous pacing if refractory.",
+    "managementAr": "إذا كان لا عرضياً: مراقبة دون علاج. إذا كان عرضياً مع دوخة أو هبوط ضغط: أتروبين وريدياً (Atropine) أو ناظمة خطى مؤقتة."
+  },
+  {
+    "id": "sinus_tachycardia",
+    "nameEn": "Sinus Tachycardia",
+    "nameAr": "تسارع القلب الجيبي",
+    "categoryEn": "Basic Rhythms",
+    "categoryAr": "الإيقاعات الأساسية",
+    "heartRate": 130,
+    "axisDegrees": 65,
+    "config": {
+      "heartRate": 130,
+      "prInterval": 0.13,
+      "qrsDuration": 0.08,
+      "stShift": 0,
+      "tAmp": 0.38,
+      "pAmp": 0.22,
+      "rAmp": 1.3,
+      "axisDegrees": 65
+    },
+    "criteriaEn": [
+      "Heart rate > 100 bpm (usually 100 – 160 bpm).",
+      "Regular rhythm with normal morphology P waves.",
+      "Each P wave followed by normal narrow QRS complex.",
+      "Short R-R intervals (< 15 small boxes / < 3 large boxes)."
+    ],
+    "criteriaAr": [
+      "معدل النبض يتجاوز 100 ضربة/دقيقة (عادة 100 - 160 bpm).",
+      "نظم منتظم مع موجات P جيوبية طبيعية.",
+      "كل موجة P يتبعها مركب QRS طبيعي ضيق.",
+      "مسافة R-R ضيقة (< 3 مربعات كبيرة)."
+    ],
+    "pathophysiologyEn": "Enhanced Phase 4 pacemaker depolarization of the SA node secondary to sympathetic Beta-1 receptor stimulation or vagal withdrawal, increasing cardiac output to meet metabolic demand.",
+    "pathophysiologyAr": "تسارع إفراغ العقدة الجيبية بتنبيه المستقبلات الودية (Beta-1) لرفع النتاج القلبي استجابة لزيادة الاحتياج الأيضي للأكسجين.",
+    "causesEn": "Fever, exercise, pain, anxiety, hypovolemia/shock, anemia, thyrotoxicosis, pulmonary embolism, sympathomimetic drugs (caffeine, albuterol, cocaine).",
+    "causesAr": "الحمى، الجهد، الألم، القلق، الصدمة ونقص الحجم، فقر الدم، فرط نشاط الغدة الدرقية، الصمة الرئوية، والمنبهات.",
+    "managementEn": "Treat the underlying cause (IV fluids for dehydration, antipyretics for fever, analgesics for pain). Beta-blockers only in inappropriate sinus tachycardia or hyperthyroidism.",
+    "managementAr": "علاج السبب الكامن (السوائل في الجفاف، خافضات الحرارة في الحمى، حاصرات بيتا في فرط الدرق)."
+  },
+  {
+    "id": "afib",
+    "nameEn": "Atrial Fibrillation (AFib)",
+    "nameAr": "الرجفان الأذيني",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات فوق بطينية",
+    "heartRate": 115,
+    "axisDegrees": 50,
+    "config": {
+      "heartRate": 115,
+      "isAfib": true,
+      "prInterval": 0,
+      "qrsDuration": 0.085,
+      "stShift": -0.05,
+      "tAmp": 0.25,
+      "pAmp": 0,
+      "rAmp": 1.25,
+      "axisDegrees": 50
+    },
+    "criteriaEn": [
+      "Absence of distinct P waves; baseline replaced by irregular, chaotic fibrillatory waves (f-waves at 400-600/min).",
+      "Irregularly irregular ventricular rhythm (chaotic R-R intervals).",
+      "Narrow QRS complexes (unless pre-existing BBB or aberrancy).",
+      "Variable ventricular rate (usually 110-160 bpm if untreated - AFib with RVR)."
+    ],
+    "criteriaAr": [
+      "غياب تام لموجات P المنظمة، واستبدالها بموجات رجفان غير منتظمة (f-waves) بمعدل 400 - 600/دقيقة.",
+      "إيقاع غير منتظم بشكل عشوائي تماماً (Irregularly irregular RR intervals).",
+      "مركبات QRS ضيقة طبيعية.",
+      "معدل استجابة بطينية متغير وسريع."
+    ],
+    "pathophysiologyEn": "Multiple functional micro-reentrant wavelets propagating chaotically through dilated or diseased atria, predominantly triggered by ectopic electrical foci near the pulmonary vein ostia in the left atrium. Atrial mechanical contraction is completely lost (\"atrial kick\" eliminated, decreasing cardiac output by 20-30%). The AV node filters the impulses according to its refractory period, resulting in unpredictable ventricular conduction.",
+    "pathophysiologyAr": "دارات عودة دخول مجهرية متعددة وعشوائية في الأذينين تنشأ غالباً حول مصبات الأوردة الرئوية. يؤدي ذلك لفقدان الانقباض الميكانيكي الفعال للأذينين (فقدان الركلة الأذينية Atrial Kick ونقص النتاج القلبي 20-30%)، وركودة دموية في الزائدة الأذينية تسبب خثرات.",
+    "causesEn": "Hypertension, coronary artery disease (CAD), rheumatic mitral valve disease, heart failure, hyperthyroidism, COPD, alcohol binge (\"Holiday Heart Syndrome\"), post-cardiac surgery.",
+    "causesAr": "ارتفاع ضغط الدم، داء الشرايين الإكليلية، أمراض الصمام الميترالي الرثوية، قصور القلب، فرط الدرق، وتناول الكحول.",
+    "managementEn": "1. Hemodynamically unstable: Urgent synchronized DC cardioversion (100-200 J). 2. Stable: Rate control (Beta-blockers, Diltiazem, Digoxin) or Rhythm control (Amiodarone, Flecainide, DC shock). 3. Anticoagulation: Calculate CHA2DS2-VASc score to prevent thromboembolic stroke (DOACs e.g., Apixaban, Rivaroxaban).",
+    "managementAr": "1. غير مستقر: صدمة كهربائية متزامنة فوراً (Cardioversion). 2. مستقر: ضبط السرعة (حاصرات بيتا أو ديلتيازيم) أو ضبط النظم (أميودارون). 3. مضادات التخثر (DOACs) وفق تقييم CHA2DS2-VASc لمنع السكتات الدماغية الخثارية."
+  },
+  {
+    "id": "aflutter",
+    "nameEn": "Atrial Flutter (AFlutter)",
+    "nameAr": "الرفرفة الأذينية",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات فوق بطينية",
+    "heartRate": 150,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 150,
+      "isAflutter": true,
+      "prInterval": 0.14,
+      "qrsDuration": 0.085,
+      "stShift": 0,
+      "tAmp": 0.25,
+      "pAmp": 0,
+      "rAmp": 1.25,
+      "axisDegrees": 60,
+      "atrialRate": 300,
+      "blockRatio": 2
+    },
+    "criteriaEn": [
+      "Regular \"Sawtooth\" flutter waves (F-waves) best seen in leads II, III, aVF, and V1.",
+      "Atrial rate typically 300 bpm (range 250 - 350 bpm).",
+      "AV block ratio: Most commonly 2:1 conduction, yielding a regular ventricular rate of exactly 150 bpm.",
+      "Absence of flat isoelectric baseline between flutter deflections in inferior leads."
+    ],
+    "criteriaAr": [
+      "موجات رفرفة منتظمة مسننة تشبه أسنان المنشار (Sawtooth F-waves) واضحة في II, III, aVF.",
+      "معدل ضربات الأذين ثابت عند 300 ضربة/دقيقة تقريباً.",
+      "حصار توصيل العقدة AV الأشيع هو 2:1 ليعطي معدل نبض بطيني منتظم بالضبط 150 bpm.",
+      "غياب خط الأساس المتساوي الكهربية بين موجات الرفرفة في الاتجاهات السفلية."
+    ],
+    "pathophysiologyEn": "Macro-reentrant circuit typically rotating counter-clockwise around the tricuspid valve annulus in the right atrium, traversing the cavotricuspid isthmus (CTI). The AV node cannot conduct 300 bpm due to refractory limits, typically conducting every second flutter wave (2:1 block).",
+    "pathophysiologyAr": "دارة عودة دخول كبرى تدور حول حلقة الصمام ثلاثي الشرف في الأذين الأيمن عبر البرزخ الأجوفي ثلاثي الشرف (CTI). تعجز العقدة AV عن تمرير 300 نبضة فتعبر نبضة وتسقط أخرى (حصار 2:1).",
+    "causesEn": "Coronary artery disease, hypertension, pulmonary embolism, mitral/tricuspid valve disease, atrial septal defect (ASD), post-cardiac surgery.",
+    "causesAr": "أمراض الشرايين الإكليلية، ارتفاع الضغط، الصمة الرئوية، أمراض الصمامات، وعيوب الحاجز الأذيني.",
+    "managementEn": "1. Rate control with Beta-blockers or Calcium Channel Blockers. 2. Anticoagulation similar to AFib. 3. Definitive curative treatment: Radiofrequency catheter ablation of the Cavotricuspid Isthmus (CTI ablation > 95% success rate).",
+    "managementAr": "1. ضبط السرعة بحاصرات بيتا. 2. مضادات التخثر كالرجفان الأذيني. 3. العلاج الشافي الجذري: الكي بالقسطرة لحلقة البرزخ الأجوفي ثلاثي الشرف (Ablation بنسبة نجاح > 95%)."
+  },
+  {
+    "id": "vtach",
+    "nameEn": "Ventricular Tachycardia (VTach)",
+    "nameAr": "تسارع القلب البطيني",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات بطينية",
+    "heartRate": 160,
+    "axisDegrees": -120,
+    "config": {
+      "rhythmId": "vtach",
+      "heartRate": 160,
+      "qrsDuration": 0.165,
+      "axisDegrees": -120,
+      "atrialRate": 72,
+      "rAmp": 1.45
+    },
+    "criteriaEn": [
+      "Rapid wide QRS complexes (duration > 0.14s) at a rate of 140 – 220 bpm.",
+      "Regular or semi-regular rhythm with bizarre monomorphic morphology.",
+      "AV Dissociation (independent P waves marching through intermittently).",
+      "Presence of Fusion beats and Capture beats (pathognomonic for VT).",
+      "Extreme axis deviation (\"Northwest axis\", -90° to -180°)."
+    ],
+    "criteriaAr": [
+      "تسارع عريض المركب (Wide QRS > 140 ms) بمعدل 140 - 220 ضربة/دقيقة.",
+      "إيقاع منتظم أو شبه منتظم مع شكل شاذ أحادي المظهر.",
+      "انفصال أذيني بطيني (AV Dissociation) وظهور ضربات ملتقطة Capture وضربات مندمجة Fusion.",
+      "محور كهربي متطرف (Extreme axis deviation)."
+    ],
+    "pathophysiologyEn": "Impulses originate from an ectopic focus or re-entry circuit within the ventricular myocardium, distal to the bifurcation of the bundle of His. Ventricular conduction occurs cell-to-cell rather than via Purkinje fibers, causing prolonged, wide QRS complexes and severe hemodynamic compromise.",
+    "pathophysiologyAr": "تنشأ النبضات من بؤرة شاذة أو دارة عودة دخول داخل عضلات البطين (غالباً عند حواف ندبة احتشاء سابق). تنتشر السيالة عبر الخلايا العضلية العادية ببطء متسببة باتساع QRS وهبوط حاد في النتاج القلبي.",
+    "causesEn": "Acute myocardial infarction (AMI), ischemic cardiomyopathy with previous infarct scar, dilated/hypertrophic cardiomyopathy, severe electrolyte imbalance (hypokalemia, hypomagnesemia), QT prolongation (Torsades).",
+    "causesAr": "احتشاء العضلة القلبية الحاد، ندبات الاحتشاء السابق، اعتلال العضلة القلبية، اضطرابات الشوارد الشديدة (نقص البوتاسيوم والمغنيسيوم).",
+    "managementEn": "1. Unstable (hypotension, altered mental status, chest pain, pulmonary edema): Immediate Synchronized DC Cardioversion (100-200 J). 2. Stable: IV Amiodarone 150 mg over 10 min, or Lidocaine. 3. Pulseless VT: Immediate Defibrillation and CPR (ACLS protocol).",
+    "managementAr": "1. غير مستقر (هبوط ضغط، غياب وعي): صدمة كهربائية متزامنة فوراً (Cardioversion). 2. مستقر: أميودارون وريدياً (Amiodarone). 3. بدون نبض: معاملة الرجفان البطيني بالصدمة غير المتزامنة والإنعاش CPR."
+  },
+  {
+    "id": "vfib",
+    "nameEn": "Ventricular Fibrillation (VFib)",
+    "nameAr": "الرجفان البطيني",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات بطينية",
+    "heartRate": 300,
+    "axisDegrees": 0,
+    "config": {
+      "rhythmId": "vfib",
+      "heartRate": 300,
+      "hasPulse": false
+    },
+    "criteriaEn": [
+      "Chaotic, completely irregular undulating baseline with no identifiable P waves, QRS complexes, or T waves.",
+      "Variable amplitude and frequency (classified as Coarse VF or Fine VF).",
+      "Absence of coordinated ventricular contraction → immediate loss of pulse and cardiac output.",
+      "Lethal cardiac arrest rhythm."
+    ],
+    "criteriaAr": [
+      "فوضى كهربية تامة وغياب أي مركب QRS أو موجة P أو T يمكن تمييزها.",
+      "تموجات غير منتظمة في السعة والشكل والتردد (رجفان خشن Coarse أو ناعم Fine).",
+      "غياب تام لأي انقباض ميكانيكي موحد → هبوط فوري للنبض والضغط إلى الصفر.",
+      "نظم توقف قلب تنفسي قاتل (Cardiac Arrest)."
+    ],
+    "pathophysiologyEn": "Multiple wavelets of chaotic, disorganized electrical activity fire simultaneously across ventricular myocytes, causing the ventricles to merely quiver rather than contract synchronously. Cardiac output drops to zero, producing immediate cerebral ischemia within 6-10 seconds and biological death within minutes.",
+    "pathophysiologyAr": "نشاط كهربي عشوائي متعدد البؤر يجعل البطينين يرتعشان ككتلة رخوة دون ضخ أي دم للأعضاء الحيوية، مما يؤدي للغيبوبة خلال 10 ثوانٍ وتلف الدماغ والموت خلال دقائق.",
+    "causesEn": "Acute myocardial infarction / ischemia, severe hypoxia, electrocution, antiarrhythmic drug toxicity (proarrhythmia), end-stage heart failure.",
+    "causesAr": "احتشاء العضلة القلبية الحاد، نقص الأكسجة الشديد، الصعق الكهربائي، تسمم الأدوية المضادة لاضطراب النظم.",
+    "managementEn": "EMERGENCY CARDIAC ARREST: 1. Immediate high-quality CPR. 2. Immediate Asynchronous Defibrillation (120-200 J biphasic). 3. Epinephrine 1 mg IV every 3-5 min + Amiodarone 300 mg IV push after 3rd shock.",
+    "managementAr": "حالة طوارئ قصوى: 1. إنعاش قلبي رئوي فوري (CPR). 2. صدمة كهربائية غير متزامنة (Defibrillation) فوراً. 3. إبينفرين (Adrenaline 1mg) كل 3-5 دقائق مع أميودارون 300mg بعد الصدمة الثالثة."
+  },
+  {
+    "id": "av_block_1",
+    "nameEn": "1st Degree AV Block",
+    "nameAr": "إحصار أذيني بطيني من الدرجة الأولى",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 70,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 70,
+      "prInterval": 0.28,
+      "qrsDuration": 0.085,
+      "stShift": 0,
+      "tAmp": 0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 60
+    },
+    "criteriaEn": [
+      "Prolonged PR interval > 0.20 sec (> 200 ms / > 5 small squares) that is constant from beat to beat.",
+      "Every P wave is conducted to a QRS complex (1:1 conduction ratio).",
+      "No dropped QRS complexes.",
+      "Regular rhythm with normal QRS duration."
+    ],
+    "criteriaAr": [
+      "فترة PR مستطالة وتتجاوز 200 ms (> 5 مربعات صغيرة) بشكل ثابت في كل نبضة.",
+      "كل موجة P يتبعها مركب QRS بنسبة توصيل 1:1 دون أي سقوط للنبضات.",
+      "نظم منتظم وعرض مركب QRS طبيعي."
+    ],
+    "pathophysiologyEn": "Consistent, fixed delay in electrical conduction through the AV node (slow Ca2+ channel conduction) or His bundle, without actual blockage of conduction.",
+    "pathophysiologyAr": "تأخير غير طبيعي في زمن التوصيل عبر العقدة AV (قنوات الكالسيوم البطيئة) دون حدوث انقطاع فعلي للسيالة.",
+    "causesEn": "High vagal tone (athletes), degenerative conduction disease (Lenegre disease), inferior wall MI, drugs delaying AV node (Digoxin, Beta-blockers, Verapamil/Diltiazem).",
+    "causesAr": "فرط التنبيه المبهمي لدى الرياضيين، التنكس التليفي للجهاز الناقل، احتشاء الجدار السفلي، وأدوية حاصرات بيتا والديجوكسين.",
+    "managementEn": "Benign condition. Generally requires no treatment. Review and adjust offending AV-nodal blocking medications.",
+    "managementAr": "حالة سليمة لا تتطلب علاجاً عادة. مراجعة الأدوية المسببة وإيقافها أو تعديل جرعاتها."
+  },
+  {
+    "id": "mobitz_1",
+    "nameEn": "2nd Degree AV Block Mobitz I (Wenckebach)",
+    "nameAr": "إحصار من الدرجة الثانية نمط موبيتز 1 (فينكيباخ)",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 57,
+    "axisDegrees": 55,
+    "config": {
+      "heartRate": 57,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0,
+      "tAmp": 0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 55,
+      "avBlockType": "mobitz_1",
+      "atrialRate": 76,
+      "blockRatio": 4
+    },
+    "criteriaEn": [
+      "Progressive lengthening of the PR interval until a single P wave fails to conduct (dropped QRS).",
+      "The PR interval following the dropped beat is the shortest in the cycle.",
+      "Progressive shortening of the R-R interval before the pause.",
+      "Cycle repeats predictably (grouped beating)."
+    ],
+    "criteriaAr": [
+      "استطالة تدريجية في فترة PR من نبضة لأخرى حتى تسقط موجة P واحدة ولا يعقبها QRS.",
+      "فترة PR التالية للضربة الساقطة تكون الأقصر في الدورة.",
+      "تكرار الدورة بانتظام على شكل مجموعات ضربات (Grouped beating)."
+    ],
+    "pathophysiologyEn": "Decremental conduction in the AV node: with each successive beat, the AV nodal cells take longer to recover from their refractory state until an impulse arrives during absolute refractory period and is completely blocked.",
+    "pathophysiologyAr": "تناقص تدريجي في القدرة التوصيلية لخلايا العقدة AV (Decremental conduction) حيث تستغرق الخلايا وقتاً أطول للتعافي في كل نبضة حتى تصادف السيالة طور الجموح المطلق فتسقط النبضة وتستريح العقدة.",
+    "causesEn": "Acute inferior myocardial infarction (ischemia of AV nodal artery from RCA), digoxin toxicity, post-cardiac surgery, normal variant in endurance athletes.",
+    "causesAr": "احتشاء الجدار السفلي الحاد (نقص تروية شريان العقدة AV من الشريان الإكليلي الأيمن RCA)، تسمم الديجوكسين، أو تباين فسيولوجي عند الرياضيين.",
+    "managementEn": "Usually asymptomatic and transient. Rarely progresses to complete heart block. If symptomatic with bradycardia, give IV Atropine.",
+    "managementAr": "عادة حميد ومؤقت ونادراً ما يتطور لإحصار تام. يعطى الأتروبين إذا ترافق مع بطء قلب عرضي."
+  },
+  {
+    "id": "av_block_3",
+    "nameEn": "3rd Degree Complete Heart Block (CHB)",
+    "nameAr": "إحصار أذيني بطيني تام من الدرجة الثالثة",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 38,
+    "axisDegrees": -40,
+    "config": {
+      "heartRate": 38,
+      "prInterval": 0.2,
+      "qrsDuration": 0.14,
+      "stShift": 0,
+      "tAmp": 0.4,
+      "pAmp": 0.2,
+      "rAmp": 1.1,
+      "axisDegrees": -40,
+      "avBlockType": "chb",
+      "atrialRate": 78
+    },
+    "criteriaEn": [
+      "Complete AV dissociation: P waves and QRS complexes beat entirely independently.",
+      "Atrial rate (P-P interval) is faster and regular (typically 60-90 bpm); P waves march through.",
+      "Ventricular escape rate is slow and regular (typically 30-45 bpm).",
+      "Variable PR intervals with no physiological relationship between P and QRS."
+    ],
+    "criteriaAr": [
+      "انفصال أذيني بطيني تام: موجات P ومركبات QRS تعمل بشكل مستقل تماماً.",
+      "معدل الأذين منتظم وسريع (60 - 90 bpm) وتسير موجات P مستقلة تماماً.",
+      "معدل الإفلات البطيني بطيء جداً ومنتظم (30 - 45 bpm).",
+      "فترات PR متغيرة عشوائياً دون أي علاقة فسيولوجية ثابتة."
+    ],
+    "pathophysiologyEn": "Complete anatomic or functional interruption of electrical conduction between atria and ventricles at the AV node or infra-Hisian conduction system. A subsidiary, slow ventricular escape pacemaker takes over to preserve life, but produces inadequate cardiac output.",
+    "pathophysiologyAr": "انقطاع تشريحي أو وظيفي كامل لتوصيل النبضات من الأذينين إلى البطينين. يولد البطين نظم إفلات ذاتي بطيء للحفاظ على الحياة ولكنه غير كافٍ للتروية الدماغية الطبيعية.",
+    "causesEn": "Extensive anterior/inferior MI, degenerative idiopathic fibrosis of conduction system (Lenegre / Lev disease), Lyme disease, severe hyperkalemia, iatrogenic after aortic valve surgery.",
+    "causesAr": "احتشاء عضلة قلبية واسع، تليف تنكسي في جهاز التوصيل (Lev disease)، داء لايم، فرط البوتاسيوم الشديد، أو بعد جراحة الصمام الأبهري.",
+    "managementEn": "URGENT: 1. Temporary Transcutaneous or Transvenous Pacing + IV Atropine/Isoproterenol as a bridge. 2. Definitive therapy: Permanent Pacemaker (PPM) implantation.",
+    "managementAr": "حالة إسعافية: 1. ناظمة خطى مؤقتة عبر الجلد أو الوريد مع الأتروبين كجسر علاجي. 2. العلاج الدائم الحاسم: زراعة ناظمة خطى قلبية دائمة (Permanent Pacemaker - PPM)."
+  },
+  {
+    "id": "rbbb",
+    "nameEn": "Right Bundle Branch Block (RBBB)",
+    "nameAr": "إحصار حزمة الغصن الأيمن",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 72,
+    "axisDegrees": 75,
+    "config": {
+      "heartRate": 72,
+      "isRbbb": true,
+      "prInterval": 0.16,
+      "qrsDuration": 0.135,
+      "stShift": -0.04,
+      "tAmp": -0.25,
+      "pAmp": 0.18,
+      "rAmp": 1.3,
+      "axisDegrees": 75
+    },
+    "criteriaEn": [
+      "Wide QRS duration ≥ 0.12 sec (≥ 120 ms).",
+      "rsR' or \"M-shaped\" rabbit ears pattern in right precordial leads (V1 and V2).",
+      "Wide, slurred S wave in lateral leads (I, aVL, V5, V6).",
+      "Secondary ST-T changes: T-wave inversion in right precordial leads (V1-V3)."
+    ],
+    "criteriaAr": [
+      "اتساع مركب QRS لأكثر من 120 ms (≥ 3 مربعات صغيرة).",
+      "مظهر أذني الأرنب rsR' أو M-shaped في الاتجاهين الصدريين الأيمنين V1 و V2.",
+      "موجة S عريضة وثلمة في الاتجاهات الجانبية I, aVL, V5, V6.",
+      "انقلاب ثانوي لموجة T في V1-V3 يعاكس اتجاه القمة الرئيسية."
+    ],
+    "pathophysiologyEn": "Interruption of conduction through the right bundle branch. The left ventricle depolarizes normally first via the left bundle. Depolarization of the right ventricle is delayed and travels slowly via non-specialized myocytes from left to right, creating the delayed, prominent R' wave in lead V1 pointing directly at the right chest.",
+    "pathophysiologyAr": "انقطاع التوصيل في الغصن الأيمن. يزيل البطين الأيسر استقطابه أولاً وبشكل سوي، ثم تنتقل السيالة ببطء عبر خلايا العضلة لتزيل استقطاب البطين الأيمن متأخرة، مما يصنع القمة R' العريضة الموجهة نحو V1.",
+    "causesEn": "Can be an isolated normal variant in healthy individuals. Pathological in pulmonary embolism, cor pulmonale, right ventricular hypertrophy, ASD, ischemic heart disease.",
+    "causesAr": "قد يظهر كحالة سوية عند الأصحاء. مرضياً يرافق الصمة الرئوية، ارتفاع الضغط الرئوي، ضخامة البطين الأيمن، وعيب الحاجز الأذيني.",
+    "managementEn": "Evaluate for underlying cardiopulmonary pathology (e.g. rule out PE in acute onset). Isolated asymptomatic RBBB requires no specific treatment.",
+    "managementAr": "فحص القلب والرئتين لنفي الأسباب الكامنة (كالصمة الرئوية). لا يحتاج علاجاً بحد ذاته إذا كان معزولاً."
+  },
+  {
+    "id": "lbbb",
+    "nameEn": "Left Bundle Branch Block (LBBB)",
+    "nameAr": "إحصار حزمة الغصن الأيسر",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 75,
+    "axisDegrees": -15,
+    "config": {
+      "heartRate": 75,
+      "isLbbb": true,
+      "prInterval": 0.17,
+      "qrsDuration": 0.145,
+      "stShift": 0.05,
+      "tAmp": -0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.4,
+      "axisDegrees": -15
+    },
+    "criteriaEn": [
+      "Broad, prolonged QRS duration ≥ 0.12 sec (≥ 120 ms).",
+      "Broad, notched, or slurred R wave in lateral leads (I, aVL, V5, V6) with absence of normal septal q waves.",
+      "Deep, broad QS or rS complex in right precordial leads (V1, V2).",
+      "Discordant ST-T changes (ST depression and T-wave inversion opposite to main QRS deflection)."
+    ],
+    "criteriaAr": [
+      "اتساع مركب QRS لأكثر من 120 ms.",
+      "موجة R عريضة ومثلومة في الاتجاهات الجانبية I, aVL, V5, V6 وغياب موجات q الحاجزية.",
+      "مركب QS عميق وعريض جداً في V1 و V2.",
+      "تغيرات ST-T متضاربة تعاكس اتجاه المحصلة الرئيسية لـ QRS."
+    ],
+    "pathophysiologyEn": "Block of the left bundle branch completely reverses normal septal depolarization (which normally proceeds left-to-right; now it proceeds right-to-left). Left ventricular depolarization is delayed and dyssynchronous, impairing left ventricular ejection fraction and cardiac output.",
+    "pathophysiologyAr": "إحصار الغصن الأيسر يعكس اتجاه نزع استقطاب الحاجز الطبيعي ليصبح من اليمين لليسار، مما يؤخر انقباض البطين الأيسر ويحدث عدم تزامن ميكانيكي واعتلالاً في وظيفة الضخ.",
+    "causesEn": "Almost ALWAYS signifies organic structural heart disease: Longstanding hypertension, aortic stenosis, dilated cardiomyopathy, ischemic heart disease. A new-onset LBBB in a patient with chest pain is considered an acute STEMI equivalent until proven otherwise!",
+    "causesAr": "دائماً مرضي ويدل على مرض قلبي هيكلي (ارتفاع الضغط طويل الأمد، تضيق الصمام الأبهري، اعتلال العضلة، ونقص التروية). ظهور LBBB حديث مع ألم صدري يعامل كاحتشاء STEMI إسعافي!",
+    "managementEn": "Evaluate left ventricular function with echocardiogram. Rule out acute MI. In symptomatic heart failure with reduced ejection fraction (EF < 35\\%) and broad LBBB, Cardiac Resynchronization Therapy (CRT biventricular pacemaker) is indicated.",
+    "managementAr": "إيكو القلب لتقييم وظيفة البطين الأيسر. نفي الاحتشاء الحاد. في قصور القلب الشديد يستطب تركيب ناظمة إعادة التزامن القلبي (CRT)."
+  },
+  {
+    "id": "stemi_anterior",
+    "nameEn": "Acute Anterior STEMI",
+    "nameAr": "احتشاء الجدار الأمامي الحاد مع ارتفاع ST",
+    "categoryEn": "Ischemia & Infarction",
+    "categoryAr": "نقص تروية واحتشاء",
+    "heartRate": 88,
+    "axisDegrees": 45,
+    "config": {
+      "heartRate": 88,
+      "stemiLocation": "anterior",
+      "prInterval": 0.15,
+      "qrsDuration": 0.09,
+      "stShift": 0.45,
+      "tAmp": 0.55,
+      "pAmp": 0.18,
+      "rAmp": 1.1,
+      "axisDegrees": 45,
+      "coronaryVessel": "mid_lad",
+      "miPhase": "acute"
+    },
+    "criteriaEn": [
+      "Convex (\"Tombstone\") ST-segment elevation ≥ 2 mm in leads V2-V3, and ≥ 1 mm in V1, V4.",
+      "Reciprocal ST depression in inferior leads (II, III, aVF).",
+      "Hyperacute tall T waves in early phase, followed by development of pathological Q waves and loss of R-wave progression across V1-V4."
+    ],
+    "criteriaAr": [
+      "ارتفاع قطعة ST المحدب كشاهد القبر بمقدار ≥ 2 mm في V2-V3 و ≥ 1 mm في V1, V4.",
+      "انخفاض متبادل (Reciprocal depression) في الاتجاهات السفلية II, III, aVF.",
+      "موجات T مفرطة الحدة في البداية يعقبها تشكل موجات Q المرضية وفقدان صعود موجة R."
+    ],
+    "pathophysiologyEn": "Acute total thrombotic occlusion of the Left Anterior Descending (LAD) coronary artery (\"the widow-maker\"). Causes transmural ischemia of the anterior wall and interventricular septum. Incomplete cellular repolarization creates a systolic/diastolic \"Current of Injury\" vector pointing anteriorly toward V1-V4.",
+    "pathophysiologyAr": "انسداد خثاري حاد وتام في الشريان الإكليلي الأيسر الأمامي النازل (LAD) مسبباً إقفاراً عبر كامل جدار البطين والحاجز وتوليد تيار إصابة يتجه نحو الأقطاب الصدرية V1-V4.",
+    "causesEn": "Atherosclerotic plaque rupture with superimposed occlusive platelet-fibrin thrombus.",
+    "causesAr": "تمزق لويحة تصلب عصيدي وتكون خثرة سادة تماماً للشريان الإكليلي.",
+    "managementEn": "MEDICAL EMERGENCY: Immediate reperfusion therapy! 1. Primary PCI (Percutaneous Coronary Intervention) within 90 minutes (door-to-balloon). 2. If PCI unavailable within 120 min: IV Thrombolytic therapy (Tenecteplase/Alteplase). 3. Dual antiplatelet therapy (Aspirin + Ticagrelor/Clopidogrel) + Heparin + High-intensity Statin + Glyceryl trinitrate (if no hypotension).",
+    "managementAr": "طوارئ قلبية فورية: 1. إعادة التروية بالقسطرة الإكليلية الأولية (Primary PCI) خلال 90 دقيقة. 2. إذا تعذرت القسطرة: إعطاء حالات الخثرة (Thrombolytics). 3. مميعات الدم ومضادات الصفيحات (Aspirin + Ticagrelor) والهيبارين والستاتين."
+  },
+  {
+    "id": "stemi_inferior",
+    "nameEn": "Acute Inferior STEMI",
+    "nameAr": "احتشاء الجدار السفلي الحاد مع ارتفاع ST",
+    "categoryEn": "Ischemia & Infarction",
+    "categoryAr": "نقص تروية واحتشاء",
+    "heartRate": 78,
+    "axisDegrees": 110,
+    "config": {
+      "heartRate": 78,
+      "stemiLocation": "inferior",
+      "prInterval": 0.16,
+      "qrsDuration": 0.09,
+      "stShift": 0.35,
+      "tAmp": 0.45,
+      "pAmp": 0.18,
+      "rAmp": 1.2,
+      "axisDegrees": 110,
+      "coronaryVessel": "dist_rca",
+      "miPhase": "acute"
+    },
+    "criteriaEn": [
+      "ST-segment elevation ≥ 1 mm in at least two anatomically contiguous inferior leads: II, III, aVF.",
+      "Prominent reciprocal ST depression in high lateral leads (I and aVL).",
+      "ST elevation in lead III greater than in lead II strongly suggests Right Coronary Artery (RCA) occlusion.",
+      "Frequently associated with sinus bradycardia or AV nodal blocks."
+    ],
+    "criteriaAr": [
+      "ارتفاع قطعة ST بمقدار ≥ 1 mm في اتجاهين سفليين متجاورين على الأقل: II, III, aVF.",
+      "انخفاض متبادل مميز جداً في الاتجاهين الجانبيين العاليين I و aVL.",
+      "ارتفاع ST في III أكبر من II يرجح انسداد الشريان الإكليلي الأيمن (RCA).",
+      "ترافق متكرر مع بطء القلب الجيبي وإحصارات العقدة AV لأن الشريان RCA يغذيها."
+    ],
+    "pathophysiologyEn": "Acute thrombotic occlusion of the Right Coronary Artery (RCA in 85%) or Left Circumflex artery (LCx in 15%), producing transmural necrosis of the diaphragmatic surface of the left ventricle.",
+    "pathophysiologyAr": "انسداد في الشريان الإكليلي الأيمن (RCA) بنسبة 85% أو الشريان المنعطف (LCx)، مما يسبب نخراً عبر الجدار في الوجه السفلي المستند على الحجاب الحاجز للبطين الأيسر.",
+    "causesEn": "Atherosclerosis with acute plaque rupture in the RCA or LCx.",
+    "causesAr": "تصلب الشرايين مع تمزق لويحة عصيدية في الشريان RCA.",
+    "managementEn": "1. Primary PCI or Thrombolysis. 2. CRITICAL WARNING: Check right-sided leads (V4R) for Right Ventricular Infarction! In RV infarction, Nitrates, Morphine, and Diuretics are CONTRAINDICATED as they precipitate catastrophic hypotension by abolishing preload; give IV saline boluses instead!",
+    "managementAr": "1. قسطرة أولية فورية. 2. تحذير سريري حاسم: فحص الاتجاهات اليمنى (V4R) لنفي احتشاء البطين الأيمن! إذا وجد احتشاء أيمن، يمنع إعطاء النترات والمدرات تماماً لتجنب هبوط الضغط القاتل، وتعطى السوائل الوريدية لزيادة الحمل القبلي (Preload)."
+  },
+  {
+    "id": "hyperkalemia",
+    "nameEn": "Severe Hyperkalemia",
+    "nameAr": "فرط بوتاسيوم الدم الشديد",
+    "categoryEn": "Electrolytes & Drugs",
+    "categoryAr": "كهارل وتأثيرات دوائية",
+    "heartRate": 70,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 70,
+      "isHyperkalemia": true,
+      "prInterval": 0.24,
+      "qrsDuration": 0.13,
+      "stShift": 0,
+      "tAmp": 0.85,
+      "pAmp": 0.06,
+      "rAmp": 1.05,
+      "axisDegrees": 60
+    },
+    "criteriaEn": [
+      "Tall, narrow, symmetrical, \"tented\" or peaked T waves (earliest sign, K⁺ > 5.5 mEq/L).",
+      "Prolonged PR interval and progressive flattening / disappearance of P waves (K⁺ > 6.5 mEq/L).",
+      "Widening of QRS complex merging into the T wave (K⁺ > 7.0 mEq/L).",
+      "Terminal \"Sine wave\" pattern, leading to ventricular fibrillation or asystole (K⁺ > 8.0 mEq/L)."
+    ],
+    "criteriaAr": [
+      "موجات T خيمية متناظرة وقاعدتها ضيقة ومرتفعة جداً (Tall peaked / tented T waves).",
+      "استطالة فترة PR وتسطح تدريجي لموجة P حتى تختفي.",
+      "اتساع تدريجي في مركب QRS مع اندماجه بموجة T.",
+      "في الحالات القاتلة يتشكل مظهر الموجة الجيبية (Sine wave) الذي يسبق توقف القلب مباشرة."
+    ],
+    "pathophysiologyEn": "Elevated extracellular potassium alters the electrochemical gradient across cardiac myocytes: 1. Accelerates Phase 3 repolarization via delayed rectifier K+ channels (producing peaked T waves). 2. Depolarizes resting membrane potential closer to threshold, which inactivates fast voltage-gated Na+ channels, severely slowing intraventricular conduction velocity (producing wide QRS and loss of P waves).",
+    "pathophysiologyAr": "ارتفاع البوتاسيوم خارج الخلايا ينقص مدروج التركيز، فيسرع الطور 3 لعودة الاستقطاب (موجات T خيمية)، ويزيل جزئياً جهد الراحة مما يعطل قنوات الصوديوم السريعة ويبطئ التوصيل بشدة مؤدياً لاتساع QRS واختفاء P.",
+    "causesEn": "Acute or chronic kidney disease (missed dialysis), acidosis, potassium-sparing diuretics (Spironolactone), ACE inhibitors / ARBs, massive hemolysis, rhabdomyolysis.",
+    "causesAr": "القصور الكلوي الحاد والمزمن (تخلف عن الغسيل)، الحماض الاستقلابي، مدرات البوتاسيوم، أدوية الضغط (ACEi)، وانحلال الربيدات العضلية.",
+    "managementEn": "METABOLIC EMERGENCY: 1. Membrane stabilization (IMMEDIATE): IV Calcium Gluconate (10 ml of 10% solution over 2-3 min) to protect myocardium from lethal arrhythmias. 2. Shift K+ into cells: IV Regular Insulin (10 units) + 50 ml of 50% Dextrose + Nebulized Albuterol. 3. Eliminate K+ from body: Hemodialysis (definitive), Loop diuretics (Furosemide), Sodium zirconium cyclosilicate (Lokelma).",
+    "managementAr": "طوارئ استقلابية: 1. حماية الغشاء القلبي فوراً: غلوكونات الكالسيوم وريدياً (Calcium Gluconate). 2. إدخال البوتاسيوم للخلايا: إنسولين سريع وريدياً مع غلوكوز مركز 50%، واستنشاق سالبوتامول. 3. إخراج البوتاسيوم: الغسيل الكلوي العاجل، ومدرات العروة."
+  },
+  {
+    "id": "hypokalemia",
+    "nameEn": "Hypokalemia",
+    "nameAr": "نقص بوتاسيوم الدم",
+    "categoryEn": "Electrolytes & Drugs",
+    "categoryAr": "كهارل وتأثيرات دوائية",
+    "heartRate": 76,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 76,
+      "prInterval": 0.17,
+      "qrsDuration": 0.085,
+      "stShift": -0.14,
+      "tAmp": 0.08,
+      "uAmp": 0.28,
+      "pAmp": 0.2,
+      "rAmp": 1.25,
+      "axisDegrees": 60
+    },
+    "criteriaEn": [
+      "Prominent U waves following the T wave (U wave amplitude > 1 mm or > T wave).",
+      "Flattening, sagging, or inversion of T waves.",
+      "ST-segment depression.",
+      "Apparent prolongation of the QT interval (actually a QU interval due to T-U wave fusion)."
+    ],
+    "criteriaAr": [
+      "ظهور موجة U بارزة تتبع موجة T وتتجاوز 1 mm.",
+      "تسطح أو تدلي أو انقلاب في موجة T.",
+      "انخفاض في قطعة ST (ST depression).",
+      "استطالة ظاهرية في فترة QT (في الواقع هي فترة QU نتيجة اندماج T مع U)."
+    ],
+    "pathophysiologyEn": "Low extracellular K+ hyperpolarizes the resting membrane potential and prolongs the action potential duration in Mid-myocardial M-cells and Purkinje fibers, creating delayed repolarization manifests as prominent U waves and predisposing to triggered activity (Torsades de Pointes).",
+    "pathophysiologyAr": "انخفاض K+ خارج الخلية يفرط في استقطاب الغشاء ويؤخر عودة الاستقطاب في ألياف بوركنجي والخلايا المتوسطة في جدار البطين، مما يظهر موجة U واضحة ويهيئ القلب لتسرعات بطينية مميتة (Torsades).",
+    "causesEn": "Loop / Thiazide diuretics (e.g. Furosemide), vomiting, severe diarrhea, hyperaldosteronism (Conn syndrome), renal tubular acidosis, alkalosis.",
+    "causesAr": "مدرات البول (Furosemide)، الإقياء والإسهال الشديد، فرط الألدوستيرون، والحماض الأنبوبي الكلوي.",
+    "managementEn": "Potassium replacement (oral if mild; IV KCl infused at < 10-20 mEq/hr with cardiac monitoring if severe). ALWAYS check and replete Magnesium concurrently, as hypomagnesemia impairs renal potassium reabsorption.",
+    "managementAr": "تعويض البوتاسيوم فموياً أو وريدياً ببطء مع مراقبة التخطيط. فحص وتعويض المغنيسيوم بالتزامن دائماً لأن نقص المغنيسيوم يمنع تصحيح البوتاسيوم."
+  },
+  {
+    "id": "wpw",
+    "nameEn": "Wolff-Parkinson-White (WPW) Syndrome",
+    "nameAr": "متلازمة وولف باركنسون وايت",
+    "categoryEn": "Pre-excitation Syndromes",
+    "categoryAr": "متلازمات خاصة",
+    "heartRate": 78,
+    "axisDegrees": 30,
+    "config": {
+      "heartRate": 78,
+      "isWpw": true,
+      "prInterval": 0.09,
+      "qrsDuration": 0.13,
+      "stShift": -0.05,
+      "tAmp": 0.3,
+      "pAmp": 0.18,
+      "rAmp": 1.35,
+      "axisDegrees": 30
+    },
+    "criteriaEn": [
+      "Short PR interval: < 0.12 sec (< 120 ms / < 3 small squares).",
+      "Delta Wave: Slurred upstroke of the initial portion of the QRS complex.",
+      "Broad, prolonged QRS complex (> 0.11 sec).",
+      "Secondary ST-T segment changes opposite to the delta wave."
+    ],
+    "criteriaAr": [
+      "قصر ملحوظ في فترة PR لأقل من 120 ms (< 3 مربعات صغيرة).",
+      "موجة دلتا (Delta wave): صعود مائل وثلم في بداية الضلع الصاعد لمركب QRS.",
+      "اتساع مركب QRS الكلي لأكثر من 110 ms.",
+      "تغيرات ثانوية في ST و T تعاكس اتجاه موجة دلتا."
+    ],
+    "pathophysiologyEn": "Presence of an anomalous congenital accessory pathway (Bundle of Kent) directly connecting the atrium and ventricle, bypassing the physiologic delay of the AV node. Part of the ventricle is prematurely excited (\"pre-excitation\"), causing the slurred delta wave and short PR interval.",
+    "pathophysiologyAr": "وجود حزمة توصيل خلقية شاذة إضافية (حزمة كينت Bundle of Kent) تصل الأذين بالبطين متجاوزة العقدة AV دون تأخير فسيولوجي، مما يزيل استقطاب جزء من البطين مبكراً (Pre-excitation) صانعاً موجة دلتا.",
+    "causesEn": "Congenital presence of accessory atrioventricular pathway.",
+    "causesAr": "عيب ولادي بوجود مسلك ناقل شاذ إضافي بين الأذين والبطين.",
+    "managementEn": "1. Definitive curative treatment: Radiofrequency Catheter Ablation of the accessory pathway. 2. Hemodynamically unstable tachyarrhythmia: Synchronized DC cardioversion. 3. CRITICAL PHARMACOLOGY WARNING: In WPW with Atrial Fibrillation, AV-nodal blocking drugs (Adenosine, Digoxin, Verapamil, Diltiazem, Beta-blockers) are STRICTLY CONTRAINDICATED as they force all impulses down the fast accessory pathway, precipitating Ventricular Fibrillation and death! Use IV Procainamide or Ibutilide instead.",
+    "managementAr": "1. العلاج الشافي الجذري: الكي بالقسطرة (Catheter Ablation) للمسلك الشاذ. 2. تحذير دوائي قاتل: في حال ترافق WPW مع رجفان أذيني، يمنع إعطاء حاصرات العقدة AV (كالديجوكسين، الفيراباميل، الأدينوزين، وحاصرات بيتا) لأنها توجه جميع الشحنات للمسلك الشاذ محولة الحالة لرجفان بطيني قاتل! يعطى البروكائيناميد (Procainamide) أو الصدمة الكهربائية."
+  },
+  {
+    "id": "asystole",
+    "nameEn": "Asystole (Flatline)",
+    "nameAr": "توقف القلب التام (الخط المسطح)",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات بطينية",
+    "heartRate": 0,
+    "axisDegrees": 0,
+    "config": {
+      "rhythmId": "asystole",
+      "heartRate": 0,
+      "hasPulse": false
+    },
+    "criteriaEn": [
+      "Flat isoelectric line with total absence of ventricular electrical activity (P waves may rarely be present).",
+      "Must be confirmed in at least two orthogonal ECG leads to rule out loose lead or equipment error.",
+      "Confirm absence of pulse and unresponsiveness (cardiac arrest)."
+    ],
+    "criteriaAr": [
+      "خط مستوٍ أفقي تماماً مع غياب أي نشاط كهربي بطيني.",
+      "يجب تأكيده في اتجاهين متعامدين على الأقل لنفي انفصال أحد أسلاك الجهاز.",
+      "تأكيد غياب النبض وفقدان الوعي التام (Cardiac arrest)."
+    ],
+    "pathophysiologyEn": "Complete cessation of all electrical and mechanical cardiac activity; zero transmembrane ion fluxes or pacemaker depolarization.",
+    "pathophysiologyAr": "توقف كامل ومطلق لأي نشاط كهربي أو ميكانيكي في القلب وانعدام توليد النبض في كافة النواظم.",
+    "causesEn": "End-stage untreated cardiac arrest, massive myocardial infarction, asphyxia, hypothermia, massive drug overdose, severe acidosis.",
+    "causesAr": "المرحلة النهائية لتوقف القلب غير المعالج، الاختناق الشديد، انخفاض الحرارة القاتل، والجرعات الزائدة من الأدوية.",
+    "managementEn": "NON-SHOCKABLE RHYTHM (Defibrillation is harmful and contraindicated!). 1. High-quality CPR without interruption. 2. Epinephrine 1 mg IV every 3-5 minutes. 3. Search and treat reversible causes (5 Hs: Hypovolemia, Hypoxia, Hydrogen ion/acidosis, Hypo/Hyperkalemia, Hypothermia; 5 Ts: Tension pneumothorax, Tamponade, Toxins, Thrombosis PE, Thrombosis MI).",
+    "managementAr": "نظم غير قابل للصدمة الكهربائية (الصدمة الكهربائية ممنوعة ومؤذية هنا!). 1. إنعاش قلبي رئوي مستمر (CPR). 2. إبينفرين 1 mg وريدياً كل 3-5 دقائق. 3. البحث الفوري عن الأسباب القابلة للعكس وعلاجها (5Hs & 5Ts كالحماض، ونقص الأكسجة، والصمة، والريح الصدرية)."
+  },
+  {
+    "id": "mobitz_2",
+    "nameEn": "2nd Degree AV Block Mobitz II",
+    "nameAr": "الإحصار الأذيني البطيني الثاني (موبيتز 2)",
+    "categoryEn": "AV Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل الأذيني البطيني",
+    "heartRate": 50,
+    "axisDegrees": 55,
+    "config": {
+      "heartRate": 50,
+      "atrialRate": 75,
+      "avBlockType": "mobitz_2",
+      "blockRatio": 3,
+      "prInterval": 0.18,
+      "qrsDuration": 0.125,
+      "tAmp": 0.3,
+      "pAmp": 0.18,
+      "rAmp": 1.2,
+      "axisDegrees": 55
+    },
+    "criteriaEn": [
+      "Fixed, constant PR interval across all conducted beats (no progressive prolongation).",
+      "Intermittent non-conducted P wave resulting in sudden dropped QRS complex (e.g., 3:2 or 4:3).",
+      "Usually infranodal (His-Purkinje) disease → QRS is frequently wide (≥ 120 ms).",
+      "High risk of sudden progression to Complete Heart Block (3rd Degree) or ventricular standstill."
+    ],
+    "criteriaAr": [
+      "ثبات فترة PR تماماً في كل الضربات الموصلة دون إطالة تدريجية.",
+      "سقوط مفاجئ لمركب QRS بعد موجة P طبيعية في موعدها (مثل توصيل 3:2).",
+      "غالباً ما يكون العطب تحت العقدة في حزمة هيس/بيركنجي لذا قد يكون مركب QRS عريضاً.",
+      "حالة خطيرة قد تتطور فجأة إلى إحصار قلبي كامل أو توقف بطيني."
+    ],
+    "pathophysiologyEn": "Structural pathology below the AV node (Bundle of His or bilateral bundle branches) causes all-or-none intermittent impulse conduction failure without preceding AV nodal decrement.",
+    "pathophysiologyAr": "تلف هيكلي في حزمة هيس أو الفروع السفلى يؤدي لفشل توصيل مفاجئ بنظام الكل أو لا شيء دون تأخير تدريجي مسبق.",
+    "causesEn": "Anterior MI (septal necrosis), idiopathic fibrosis (Lev/Lenegre disease), post-TAVR/cardiac surgery, myocarditis.",
+    "causesAr": "جلطة أمامية حادة، تليف جهاز التوصيل المرتبط بالعمر، ما بعد جراحات الصمامات، التهاب عضلة القلب.",
+    "managementEn": "Immediate transcutaneous pacing pads ready, cardiology consultation, urgent permanent pacemaker implantation; atropine is often ineffective in infranodal block.",
+    "managementAr": "تجهيز منظم ضربات قلب خارجي فوراً مع استشارة القلب لزراعة منظم دائم عاجل (الأتروبين غالباً غير فعال تحت العقدة)."
+  },
+  {
+    "id": "stemi_lateral",
+    "nameEn": "Acute High Lateral STEMI",
+    "nameAr": "احتشاء جانبي علوي حاد (Lateral STEMI)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمة الشريان التاجي الحادة",
+    "heartRate": 92,
+    "axisDegrees": -20,
+    "config": {
+      "heartRate": 92,
+      "stemiLocation": "lateral",
+      "prInterval": 0.16,
+      "qrsDuration": 0.09,
+      "stShift": 0.4,
+      "tAmp": 0.45,
+      "pAmp": 0.18,
+      "rAmp": 1.2,
+      "axisDegrees": -20,
+      "coronaryVessel": "om1",
+      "miPhase": "acute"
+    },
+    "criteriaEn": [
+      "ST-segment elevation ≥ 1 mm in lateral leads I, aVL (high lateral), V5, and V6.",
+      "Prominent reciprocal ST depression in inferior leads II, III, and aVF.",
+      "Often caused by occlusion of Left Circumflex (LCx) or Diagonal branch of LAD.",
+      "Look closely at lead aVL as the earliest sentinel marker of high lateral ischemia."
+    ],
+    "criteriaAr": [
+      "ارتفاع قطعة ST بمقدار ≥ 1 مم في الاتجاهات الجانبية I و aVL و V5 و V6.",
+      "انخفاض عكسي متقابل في قطعة ST في الاتجاهات السفلية II و III و aVF.",
+      "ينجم غالباً عن انسداد الشريان المنعطف الأيسر (LCx) أو الفرع القُطري الأول.",
+      "مراقبة الاتجاه aVL مهمة جداً لالتقاط الجلطة الجانبية العلوية مبكراً."
+    ],
+    "pathophysiologyEn": "Transmural injury of the high lateral and apical-lateral left ventricular myocardium directs an outward electrical injury vector toward I, aVL (-30 deg), V5, and V6.",
+    "pathophysiologyAr": "نقص التروية عبر كامل الجدار الجانبي الأيسر يولد متجه إصابة كهربائي يتجه يساراً وللأعلى نحو I و aVL و V5-V6.",
+    "causesEn": "Acute plaque rupture/thrombosis in proximal LCx or D1 coronary artery.",
+    "causesAr": "تمزق صفيحة دهنية وتخثر حاد في الشريان التاجي المنعطف الأيسر أو القُطري الأول.",
+    "managementEn": "Activate Cath Lab for emergency Primary PCI, Dual Antiplatelet Therapy (Aspirin + P2Y12 inhibitor), anticoagulation.",
+    "managementAr": "تفعيل القسطرة القلبية العاجلة فوراً مع مضادات الصفائح المزدوجة ومضادات التخثر حسب البروتوكول."
+  },
+  {
+    "id": "stemi_posterior",
+    "nameEn": "Acute True Posterior STEMI",
+    "nameAr": "احتشاء خلفي حاد (Posterior STEMI)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمة الشريان التاجي الحادة",
+    "heartRate": 86,
+    "axisDegrees": 70,
+    "config": {
+      "heartRate": 86,
+      "stemiLocation": "posterior",
+      "prInterval": 0.16,
+      "qrsDuration": 0.09,
+      "stShift": 0.42,
+      "tAmp": 0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 70,
+      "coronaryVessel": "pda",
+      "miPhase": "acute"
+    },
+    "criteriaEn": [
+      "Horizontal ST-segment depression ≥ 0.5–1 mm in anterior leads V1, V2, and V3 (mirror image of posterior STE).",
+      "Tall, broad R waves in V1 and V2 (mirror image of posterior pathological Q waves, R/S ratio > 1).",
+      "Upright T waves in V1–V3 following ST depression.",
+      "Confirm with posterior chest leads V7, V8, V9 showing ≥ 0.5 mm ST elevation."
+    ],
+    "criteriaAr": [
+      "انخفاض أفقي في قطعة ST في الاتجاهات الأمامية V1 و V2 و V3 (صورة مرآة لارتفاع الجدار الخلفي).",
+      "موجات R طويلة وعريضة غير طبيعية في V1 و V2 (تمثل انعكاس موجات Q الخلفية المرضية).",
+      "موجات T موجبة في V2-V3، ويتم تأكيد التشخيص بعمل وصلات خلفية V7-V9.",
+      "ممنوع معاملتها كنقص تروية أمامي فقط لأنها STEMI حقيقي يحتاج قسطرة عاجلة!"
+    ],
+    "pathophysiologyEn": "Acute posterior LV wall transmural infarction directs its injury current vector posteriorly (-Z), away from anterior chest leads V1–V3, producing anterior mirror-image ST depression and tall R waves.",
+    "pathophysiologyAr": "يتجه متجه الإصابة في الجدار الخلفي للبطين الأيسر للخلف مبتعداً عن V1-V3، فتظهر كمرآة معكوسة (انخفاض ST وموجة R عالية في V1-V2).",
+    "causesEn": "Occlusion of dominant LCx or posterior descending branch of RCA (often concurrent with inferior MI).",
+    "causesAr": "انسداد الشريان المنعطف الأيسر أو الفرع الخلفي للشريان التاجي الأيمن.",
+    "managementEn": "Immediate Primary PCI (STEMI equivalent! Never delay for troponins once V7–V9 confirm); cautious nitrates if RV involved.",
+    "managementAr": "قسطرة قلبية أولية فورية كحالة STEMI عاجلة وتأكيد سريع بوصلات V7-V9."
+  },
+  {
+    "id": "pericarditis",
+    "nameEn": "Acute Pericarditis (Stage I)",
+    "nameAr": "التهاب التامور الحاد (Pericarditis)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "أمراض غشاء التامور والبنية",
+    "heartRate": 102,
+    "axisDegrees": 55,
+    "config": {
+      "heartRate": 102,
+      "stemiLocation": "pericarditis",
+      "prInterval": 0.15,
+      "prShift": -0.09,
+      "qrsDuration": 0.085,
+      "stShift": 0.28,
+      "tAmp": 0.42,
+      "pAmp": 0.19,
+      "rAmp": 1.25,
+      "axisDegrees": 55
+    },
+    "criteriaEn": [
+      "Diffuse, concave upward ('saddle-shaped') ST elevation across multiple territories (I, II, aVL, aVF, V2–V6).",
+      "PR-segment depression across limb/precordial leads (most diagnostic early feature!).",
+      "Reciprocal ST depression AND PR-segment elevation in lead aVR (and often V1).",
+      "Absence of reciprocal ST depression in other leads (helps differentiate from STEMI) and no pathological Q waves."
+    ],
+    "criteriaAr": [
+      "ارتفاع مقعّر للأعلى ومنتشر في قطعة ST لا يتقيد بشريان تاجي واحد (I, II, V2-V6).",
+      "انخفاض واضح في قطعة PR (PR Depression) وهي العلامة المميزة لالتهاب التامور.",
+      "انخفاض ST وارتفاع PR عكسيان في الاتجاه aVR فقط.",
+      "لا توجد موجات Q مرضية ولا انخفاض ST متقابل في باقي الاتجاهات."
+    ],
+    "pathophysiologyEn": "Superficial subepicardial myocardial and atrial outer-layer inflammation produces a uniform global injury vector plus atrial repolarization shift (PR depression).",
+    "pathophysiologyAr": "التهاب الطبقة السطحية للتامور وشغاف الأذين يسبب تغيرات عامة شاملة غير متمركزة في شريان واحد.",
+    "causesEn": "Viral (Coxsackie, Echovirus, COVID-19), post-MI (Dressler syndrome), uremia, autoimmune (SLE), tuberculosis.",
+    "causesAr": "التهاب فيروسي، متلازمة ما بعد الجلطة، الفشل الكلوي، الذئبة الحمراء أو العدوى.",
+    "managementEn": "High-dose NSAIDs (Ibuprofen) + Colchicine (first-line combination to prevent recurrence); treat underlying cause.",
+    "managementAr": "مضادات الالتهاب بجرعات مناسبة مع الكولشيسين كخط علاج أول وتجنب مضادات التخثر لتفادي النزف التاموري."
+  },
+  {
+    "id": "brugada",
+    "nameEn": "Brugada Syndrome (Type 1)",
+    "nameAr": "متلازمة بروجادا (النوع الأول)",
+    "categoryEn": "Channelopathies & Inherited",
+    "categoryAr": "أمراض القنوات الأيونية الوراثية",
+    "heartRate": 74,
+    "axisDegrees": 45,
+    "config": {
+      "heartRate": 74,
+      "isBrugada": true,
+      "prInterval": 0.17,
+      "qrsDuration": 0.11,
+      "stShift": 0.25,
+      "tAmp": 0.3,
+      "pAmp": 0.18,
+      "rAmp": 1.2,
+      "axisDegrees": 45
+    },
+    "criteriaEn": [
+      "Diagnostic Type 1 'Coved' ST-segment elevation ≥ 2 mm (0.2 mV) in right precordial leads V1–V2.",
+      "ST segment descends smoothly into a symmetric inverted T wave in V1–V2.",
+      "RBBB-like rSr' morphology localized to V1–V2 WITHOUT wide lateral S waves in V6 or I (pseudo-RBBB).",
+      "High risk for polymorphic ventricular tachycardia / sudden cardiac death (especially during fever or sleep)."
+    ],
+    "criteriaAr": [
+      "ارتفاع مقوس محدد (Coved ST Elevation ≥ 2 مم) في الاتجاهات الأمامية اليمنى V1 و V2.",
+      "ينحدر الارتفاع تدريجياً ليتصل بموجة T مقلوبة متناظرة في V1-V2.",
+      "يشبه إحصار الحزمة اليمنى لكن بدون موجة S عريضة في I و V6.",
+      "متلازمة وراثية مرتبطة بموت قلبي مفاجئ خصوصاً أثناء الحمى أو الراحة الليلية."
+    ],
+    "pathophysiologyEn": "Loss-of-function mutations in cardiac Na⁺ channels (SCN5A) create marked transmural voltage gradient (Phase 1 notch via unopposed I_to) in RV epicardium.",
+    "pathophysiologyAr": "طفرة في قنوات الصوديوم (SCN5A) تخلق فرق جهد حاد في جدار البطين الأيمن الخارجي وتظهر شكل بروجادا المميز.",
+    "causesEn": "Autosomal dominant SCN5A mutation; unmasked by fever, sodium-channel blockers, alcohol, or heavy meals.",
+    "causesAr": "طفرة جينية وراثية تظهر بقوة مع ارتفاع درجة الحرارة أو بعض الأدوية الحاصرة للصوديوم.",
+    "managementEn": "Aggressive antipyretics during fever, strict avoidance of triggering drugs (BrugadaDrugs.org), ICD implantation in symptomatic patients.",
+    "managementAr": "خفض الحرارة فوراً وتجنب الأدوية المحفزة وزراعة صاعق داخلي (ICD) عند وجود أعراض أو إغماء."
+  },
+  {
+    "id": "torsades",
+    "nameEn": "Torsades de Pointes (TdP)",
+    "nameAr": "تورساد دي بوانت (تذبذب الذروة)",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم البطينية",
+    "heartRate": 220,
+    "axisDegrees": 90,
+    "config": {
+      "heartRate": 220,
+      "rhythmId": "torsades",
+      "qrsDuration": 0.16,
+      "tAmp": 0.25,
+      "pAmp": 0.0,
+      "rAmp": 1.35,
+      "axisDegrees": 90
+    },
+    "criteriaEn": [
+      "Polymorphic wide-QRS tachycardia at 180–250 bpm in a patient with prolonged baseline QTc.",
+      "Classic waxing and waning spindle morphology where QRS peaks gradually 'twist' around the isoelectric baseline.",
+      "Initiated by a classic 'short-long-short' R-on-T premature ventricular beat.",
+      "May self-terminate causing syncope OR degenerate into Ventricular Fibrillation."
+    ],
+    "criteriaAr": [
+      "تسارع بطيني متعدد الأشكال (180–250 نبضة/دقيقة) غالباً على خلفية إطالة فترة QT.",
+      "التفاف محاور مركبات QRS صعوداً وهبوطاً حول خط الأساس بشكل مغزلي مميز (Twisting of Points).",
+      "يبدأ غالباً بضربة مبكرة تسقط على موجة T (R-on-T).",
+      "قد يتوقف تلقائياً مسبباً إغماءً أو يتدهور إلى رجفان بطيني قاتل."
+    ],
+    "pathophysiologyEn": "Prolonged Phase 2/3 repolarization (long QTc) enables L-type Ca²⁺ early afterdepolarizations (EADs) launching rotating reentrant wavelets shifting electrical axis 360 deg.",
+    "pathophysiologyAr": "طول فترة إعادة الاستقطاب يولد شحنات تالية مبكرة (EADs) تدور حول البطين فتدور المحاور الكهربائية باستمرار.",
+    "causesEn": "Congenital Long QT Syndrome, QT-prolonging drugs (amiodarone, sotalol, haloperidol, macrolides), hypokalemia, hypomagnesemia, severe bradycardia.",
+    "causesAr": "متلازمة QT الطويلة الوراثية أو الدوائية، نقص المغنيسيوم أو البوتاسيوم، وبطء القلب الشديد.",
+    "managementEn": "Hemodynamically unstable → immediate unsynchronized cardioversion; Stable → IV Magnesium Sulfate (2 g IV) + correct K⁺/Mg²⁺, stop QT drugs, overdrive pacing if pause-dependent.",
+    "managementAr": "صدمة كهربائية فورية إذا كان المريض غير مستقر، وإعطاء سلفات المغنيسيوم وريدياً (2 جم) مع تصحيح البوتاسيوم وإيقاف الأدوية المسببة."
+  },
+  {
+    "id": "pvc_bigeminy",
+    "nameEn": "Ventricular Bigeminy (PVCs)",
+    "nameAr": "ازدواج الضربات البطينية المبكرة (Bigeminy)",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم البطينية",
+    "heartRate": 76,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 76,
+      "isPvcBigeminy": true,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 60
+    },
+    "criteriaEn": [
+      "Every normal sinus beat alternates 1:1 with a Premature Ventricular Contraction (PVC).",
+      "PVC exhibits wide, bizarre QRS morphology (≥ 120 ms) with NO preceding P wave and discordant T wave.",
+      "Followed by a full compensatory pause (2x normal R-R spacing across the couplet).",
+      "Can cut effective arterial pulse rate in half ('pulse deficit' if PVC poorly perfuses)."
+    ],
+    "criteriaAr": [
+      "تناوب مستمر (1:1) بين ضربة جيبية طبيعية وضربة بطينية مبكرة عريضة (PVC).",
+      "الضربة المبكرة خالية من موجة P سابقة، وذات شكل بطيني عريض مع موجة T معكوسة الاتجاه.",
+      "تتبعها فترة توقف تعويضية كاملة (Compensatory Pause).",
+      "قد تسبب تفاوتاً بين نبض القلب السماعي والنبض الكعبري (Pulse Deficit)."
+    ],
+    "pathophysiologyEn": "An irritable ventricular ectopic focus discharges early right after each sinus T wave, creating coupled bigeminal rhythm with retrograde concealed AV block causing compensatory pause.",
+    "pathophysiologyAr": "بؤرة بطينية مستثارة تطلق شحنة مبكرة بعد كل ضربة طبيعية مسببة إيقاعاً مزدوجاً وفترة توقف تعويضية.",
+    "causesEn": "Myocardial ischemia, hypokalemia, hypomagnesemia, digoxin toxicity, high catecholamines/caffeine, structural heart disease.",
+    "causesAr": "نقص تروية القلب، نقص البوتاسيوم والمغنيسيوم، سمية الديجوكسين، الكافيين والتوتر، أو أمراض العضلة القلبية.",
+    "managementEn": "Check electrolytes (K⁺, Mg²⁺) and rule out acute ischemia; beta-blockers or calcium channel blockers if symptomatic; treat underlying cause.",
+    "managementAr": "فحص الأملاح (البوتاسيوم والمغنيسيوم) واستبعاد الجلطة القلبية؛ حاصرات بيتا عند اللزوم ومعالجة السبب الأساسي."
+  },
+  {
+    "id": "lvh_strain",
+    "nameEn": "LV Hypertrophy (LVH) with Strain",
+    "nameAr": "تضخم البطين الأيسر مع علامات الإجهاد",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "أمراض غشاء التامور والبنية",
+    "heartRate": 74,
+    "axisDegrees": -25,
+    "config": {
+      "heartRate": 74,
+      "isLvh": true,
+      "prInterval": 0.17,
+      "qrsDuration": 0.105,
+      "stShift": -0.08,
+      "tAmp": 0.3,
+      "pAmp": 0.18,
+      "rAmp": 1.65,
+      "axisDegrees": -25
+    },
+    "criteriaEn": [
+      "Sokolow-Lyon Voltage Criteria: Deep S in V1 + tall R in V5 or V6 ≥ 35 mm (3.5 mV).",
+      "Cornell Criteria / High R in aVL (≥ 11 mm) often accompanied by Left Axis Deviation.",
+      "LV 'Strain' Pattern: Downsloping ST depression and asymmetric T-wave inversion in lateral leads (I, aVL, V5, V6).",
+      "Often associated with Left Atrial Enlargement (deep negative terminal P component in V1)."
+    ],
+    "criteriaAr": [
+      "معيار سوكولوف-ليون: عمق S في V1 + طول R في V5 أو V6 ≥ 35 مم.",
+      "زيادة جهد R في aVL (≥ 11 مم) مع ميل لمحور القلب نحو اليسار (LAD).",
+      "نمط إجهاد البطين الأيسر (LV Strain): انخفاض ST وانقلاب غير متناظر لموجة T في I و aVL و V5 و V6.",
+      "غالباً يصاحبه تضخم الأذين الأيسر (موجة P سلبية عميقة في الجزء الثاني بـ V1)."
+    ],
+    "pathophysiologyEn": "Chronic pressure overload hypertrophies LV wall thickness, greatly increasing leftward-posterior depolarization dipole amplitude and delaying subendocardial repolarization (strain).",
+    "pathophysiologyAr": "فرط الضغط المزمن يضخم عضلة البطين الأيسر فيرفع الجهد الكهربائي بقوة ويؤخر إعادة الاستقطاب مسبباً علامات الإجهاد.",
+    "causesEn": "Long-standing systemic hypertension, aortic stenosis, hypertrophic cardiomyopathy, aortic regurgitation.",
+    "causesAr": "ارتفاع ضغط الدم المزمن، ضيق الصمام الأورطي، اعتلال العضلة القلبية الضخامي.",
+    "managementEn": "Echocardiogram to quantify LV mass/valves; aggressive blood pressure control (ACEi/ARB), treat aortic stenosis or HCM.",
+    "managementAr": "عمل إيكو للقلب لتقييم العضلة والصمامات وضبط ضغط الدم بصرامة وعلاج السبب."
+  },
+  {
+    "id": "lbbb_sgarbossa",
+    "nameEn": "Anterior STEMI in LBBB (Sgarbossa +)",
+    "nameAr": "جلطة أمامية فوق إحصار الغصن الأيسر (سغاربوسا)",
+    "categoryEn": "Acute Coronary Syndrome",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 88,
+    "axisDegrees": -20,
+    "criteriaEn": [
+      "Wide QRS ≥ 120 ms with LBBB morphology (broad monophasic R in I, aVL, V5–V6; deep rS/QS in V1–V3).",
+      "Concordant ST elevation ≥ 1 mm in leads with positive QRS (I, aVL, V5–V6) — 5 Sgarbossa points.",
+      "Excessive discordant ST elevation (ST/S ratio ≥ 0.25) or concordant ST depression in V1–V3.",
+      "Modified Smith-Sgarbossa rule flags acute LAD coronary occlusion even behind LBBB."
+    ],
+    "criteriaAr": [
+      "مركب QRS عريض ≥ 120 مللي ثانية بنمط إحصار الغصن الأيسر LBBB.",
+      "ارتفاع ST متوافق الاتجاه (Concordant STE ≥ 1 مم) في الوصلات الموجبة I وaVL وV5–V6 (5 نقاط سغاربوسا).",
+      "ارتفاع ST مفرط التنافر ≥ 25% من عمق موجة S في V1–V3 (معيار سميث المعدل).",
+      "يكشف عن انسداد حاد في الشريان التاجي الأمامي النازل LAD رغم وجود LBBB."
+    ],
+    "pathophysiologyEn": "Pre-existing left bundle branch block masks depolarization Q waves, but acute transmural anterior-lateral injury injects an independent systolic/diastolic injury dipole exceeding discordant repolarization.",
+    "pathophysiologyAr": "وجود إحصار الغصن الأيسر يُخفي موجات Q المرضية، لكن الإصابة التاجية الحادة تُولّد متجه إصابة إقفاري يتغلب على انحراف ST المعتاد فيُنتج علامات سغاربوسا الموجبة.",
+    "causesEn": "Acute proximal LAD occlusion in a patient with pre-existing cardiomyopathy or chronic LBBB.",
+    "causesAr": "انسداد حاد في الشريان التاجي الأمامي لدى مريض لديه إحصار غصن أيسر مسبق.",
+    "managementEn": "Activate emergent Cath Lab (PCI) / fibrinolysis immediately — treat identically to STEMI.",
+    "managementAr": "تفعيل فوري لقسطرة القلب التداخلية الطارئة (Primary PCI) دون تأخير كجلطة STEMI مؤكدة.",
+    "config": {
+      "heartRate": 88,
+      "prInterval": 0.16,
+      "qrsDuration": 0.14,
+      "stShift": 0.42,
+      "tAmp": 0.42,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "qAmp": -0.05,
+      "sAmp": -0.35,
+      "axisDegrees": -20,
+      "isLbbb": true,
+      "stemiLocation": "anterior",
+      "coronaryVessel": "prox_lad",
+      "miPhase": "acute"
+    }
+  },
+  {
+    "id": "la_ra_reversal",
+    "nameEn": "LA / RA Limb Lead Reversal",
+    "nameAr": "خطأ عكس أقطاب اليدين (LA/RA Reversal)",
+    "categoryEn": "Technical Artifacts & Pitfalls",
+    "categoryAr": "أخطاء التوصيل والمحاكاة الفيزيائية",
+    "heartRate": 74,
+    "axisDegrees": 60,
+    "criteriaEn": [
+      "Inverted P wave, QRS complex, and T wave in Lead I (mirror image compared to NSR).",
+      "Positive P, QRS, and T waves in Lead aVR (swap between aVR and aVL; Leads II and III swap).",
+      "CRITICAL DIFFERENTIATOR: Normal R-wave progression across V1 → V6 distinguishes lead swap from true Dextrocardia."
+    ],
+    "criteriaAr": [
+      "انقلاب كامل لموجة P ومركب QRS وموجة T في الوصلة Lead I.",
+      "موجات موجبة غير طبيعية في الوصلة aVR (تبادل فيزيائي بين aVR وaVL، وتبادل بين II وIII).",
+      "الفارق القاطع: تدرّج موجة R طبيعي تماماً عبر الوصلات الصدرية V1 ← V6 مما يفرّقها عن انقلاب القلب Dextrocardia."
+    ],
+    "pathophysiologyEn": "Swapping Left Arm (LA) and Right Arm (RA) electrodes mathematically flips Lead I polarity (I' = -I) while preserving precordial chest vector projection relative to Wilson Central Terminal.",
+    "pathophysiologyAr": "تبديل قطبي الذراع الأيمن والأيسر يعكس قطبية الوصلة I رياضياً دون أن يمس مسار التدرج الطبيعي عبر الوصلات الصدرية الأمامية.",
+    "causesEn": "Misplaced limb ECG cables during patient hookup.",
+    "causesAr": "تركيب خاطئ لأسلاك الذراعين الأيمن والأيسر.",
+    "managementEn": "Verify and re-connect limb electrodes properly before repeating ECG — do NOT treat as ischemia or dextrocardia.",
+    "managementAr": "مراجعة وإعادة توصيل أسلاك الأطراف وإعادة التخطيط فوراً دون أي تدخل دوائي خاطئ.",
+    "config": {
+      "heartRate": 74,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.35,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "qAmp": -0.12,
+      "sAmp": -0.25,
+      "axisDegrees": 60,
+      "leadReversal": "la_ra"
+    }
+  },
+  {
+    "id": "dextrocardia",
+    "nameEn": "True Dextrocardia (Situs Inversus)",
+    "nameAr": "انقلاب موضع القلب الحقيقي (Dextrocardia)",
+    "categoryEn": "Electrolytes & Structural",
+    "categoryAr": "اضطرابات الشوارد والتشريح القلبي",
+    "heartRate": 76,
+    "axisDegrees": 125,
+    "criteriaEn": [
+      "Inverted P wave, QRS complex, and T wave in Lead I with positive upright QRS in aVR.",
+      "Right-axis deviation (+110° to +150°) because the anatomical cardiac apex points to the right hemithorax.",
+      "Reverse precordial R-wave progression: R amplitude falls progressively from V1 → V6 (QS or tiny r in V5–V6)."
+    ],
+    "criteriaAr": [
+      "انقلاب P وQRS وT في الوصلة Lead I مع ارتفاع في aVR.",
+      "انحراف محور القلب لليمين (+125°) لاتجاه قمة القلب نحو الجانب الأيمن للصدر.",
+      "تدرج عكسي في الوصلات الصدرية: موجات R عالية في V1 وتتناقص تدريجياً حتى تختفي في V5–V6."
+    ],
+    "pathophysiologyEn": "Mirror-image embryonic rotation places atrial SA pacemaker leftward and ventricular apex rightward/anterior-inferior, reversing both the frontal P/QRS vector and horizontal left-chest R-wave progression.",
+    "pathophysiologyAr": "الانعكاس التشريحي لموضع القلب يجعل القمة البطينية تتجه نحو اليمين فتتناقص الفولتية الصدرية كلما تحركنا يساراً نحو V6.",
+    "causesEn": "Congenital Dextrocardia / Kartagener Syndrome (situs inversus totalis).",
+    "causesAr": "حالة خلقية لانعكاس موضع القلب (غالباً ضمن متلازمة انعكاس الأحشاء الكلي).",
+    "managementEn": "Repeat ECG using right-sided precordial leads (V1R–V6R) if evaluating ischemia; document anatomy in medical record.",
+    "managementAr": "إعادة التخطيط باستخدام الوصلات الصدرية اليمنى المعكوسة V1R–V6R عند تقييم آلام الصدر، وتوثيق الحالة بالملف الطبي.",
+    "config": {
+      "heartRate": 76,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.34,
+      "pAmp": 0.18,
+      "rAmp": 1.2,
+      "qAmp": -0.1,
+      "sAmp": -0.22,
+      "axisDegrees": 125,
+      "isDextrocardia": true
+    }
+  },
+  {
+    "id": "svt_avnrt",
+    "nameEn": "Supraventricular Tachycardia (AVNRT)",
+    "nameAr": "تسرّع القلب فوق البطيني (SVT / AVNRT)",
+    "categoryEn": "Arrhythmias",
+    "categoryAr": "اضطرابات النظم",
+    "heartRate": 185,
+    "axisDegrees": 65,
+    "criteriaEn": [
+      "Very regular narrow-complex tachycardia (150–250 bpm; QRS < 120 ms).",
+      "Atrial P waves hidden inside QRS or producing retrograde pseudo-r' in V1 / pseudo-S in II, III, aVF.",
+      "Abrupt onset and offset via AV nodal dual-pathway reentry circuit."
+    ],
+    "criteriaAr": [
+      "تسرّع قلب منتظم جداً وبمركب ضيق (150–250 نبضة/دقيقة؛ QRS < 120 مللي ثانية).",
+      "موجات P مدفونة أو مرتدة تظهر كـ r' كاذبة في V1 أو S كاذبة في الوصلات السفلية.",
+      "يعتمد على دائرة إعادة دخول داخل العقدة الأذينية البطينية AV Node."
+    ],
+    "pathophysiologyEn": "Dual fast/slow AV nodal pathways trigger rapid retrograde atrial activation nearly simultaneously with antegrade His-Purkinje ventricular excitation.",
+    "pathophysiologyAr": "دائرة كهربائية دائرية سريعة داخل العقدة الأذينية البطينية تُنشط البطينين للأمام والأذينين للخلف في نفس اللحظة تقريباً.",
+    "causesEn": "Dual AV nodal physiology, caffeine, stress, hyperthyroidism, pre-excitation.",
+    "causesAr": "ازدواجية مسارات العقدة AV، المنبهات، التوتر، أو فرط نشاط الغدة الدرقية.",
+    "managementEn": "Try Adenosine / Vagal button in simulator! Clinically: Modified Valsalva → IV Adenosine 6mg/12mg rapid push → Synchronized Cardioversion if unstable.",
+    "managementAr": "جرّب زر Adenosine / Vagal في المحاكي! سريرياً: مناورات المبهم (Valsalva) ← أدينوزين وريدي سريع 6/12 ملغ ← تقويم نظم متزامن عند عدم الاستقرار.",
+    "config": {
+      "heartRate": 185,
+      "prInterval": 0.0,
+      "qrsDuration": 0.075,
+      "stShift": -0.05,
+      "tAmp": 0.25,
+      "pAmp": 0.0,
+      "rAmp": 1.15,
+      "qAmp": -0.06,
+      "sAmp": -0.25,
+      "axisDegrees": 65,
+      "rhythmId": "svt"
+    }
+  },
+  {
+    "id": "vvi_pacemaker",
+    "nameEn": "Ventricular Paced Rhythm (VVI Pacemaker)",
+    "nameAr": "نظم منظم ضربات البطين الصناعي (VVI Pacemaker)",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصار التوصيل القلبي",
+    "heartRate": 70,
+    "axisDegrees": -35,
+    "criteriaEn": [
+      "Sharp, vertical high-frequency pacing stimulus spike immediately preceding every QRS complex.",
+      "Wide LBBB-morphology QRS (≥ 120 ms) reflecting right ventricular apical capture spreading slowly leftwards.",
+      "Appropriate discordant ST-segment and T-wave polarity opposite the terminal QRS deflection."
+    ],
+    "criteriaAr": [
+      "شوكة تحفيز كهربائية عمودية حادة (Pacemaker Spike) تسبق كل مركب QRS مباشرة.",
+      "مركب QRS عريض بنمط شبيه بـ LBBB نتيجة بدء التنبيه من قمة البطين الأيمن.",
+      "تغيرات ST/T عكسية متوافقة مع البطء الكهربائي الصناعي."
+    ],
+    "pathophysiologyEn": "An artificial endocardial lead anchored in the RV apex emits a brief bipolar/unipolar DC pulse captured across myocardium outside the fast His-Purkinje system.",
+    "pathophysiologyAr": "سلك جهاز تنظيم ضربات القلب في البطين الأيمن يطلق نبضة كهربائية خارج شبكة بوركينجي السريعة مما يُوسّع مركب QRS.",
+    "causesEn": "Permanent VVI pacemaker implanted for Complete Heart Block, Sick Sinus Syndrome, or slow AFib.",
+    "causesAr": "منظم ضربات دائم مزروع لعلاج الإحصار القلبي التام أو متلازمة العقدة الجيبية المريضة.",
+    "managementEn": "Confirm reliable sensing and 1:1 ventricular capture; verify no Sgarbossa concordance if chest pain develops.",
+    "managementAr": "التأكد من سلامة الالتقاط البطيني (Capture) وعدم وجود شوكات مفقودة، وتطبيق معايير سغاربوسا عند الشك بجلطة.",
+    "config": {
+      "heartRate": 70,
+      "prInterval": 0.0,
+      "qrsDuration": 0.145,
+      "stShift": 0.0,
+      "tAmp": 0.35,
+      "pAmp": 0.0,
+      "rAmp": 1.25,
+      "qAmp": -0.05,
+      "sAmp": -0.35,
+      "axisDegrees": -35,
+      "isLbbb": true,
+      "pacerMode": "vvi"
+    }
+  },
+  {
+    "id": "hypothermia_osborn",
+    "nameEn": "Hypothermia (Osborn J-Waves)",
+    "nameAr": "انخفاض الحرارة الشديد (موجات أوزبورن J)",
+    "categoryEn": "Electrolytes & Structural",
+    "categoryAr": "اضطرابات الشوارد والتشريح القلبي",
+    "heartRate": 44,
+    "axisDegrees": 55,
+    "criteriaEn": [
+      "Sinus bradycardia with prolonged PR, QRS, and QTc intervals (all intervals slow with low temperature).",
+      "Prominent convex positive deflection at the J-point ('Osborn J-Wave' / Camel-hump sign) in V3–V6 & inferior leads.",
+      "Fine somatic shivering tremor artifact superimposed across isoelectric baseline."
+    ],
+    "criteriaAr": [
+      "بطء قلب جيبي واضح مع تطاول كافة الفواصل (PR وQRS وQTc).",
+      "موجة محدبة إيجابية بارزة عند نقطة J تُسمى موجة أوزبورن (Osborn J-Wave) في الوصلات الجانبية والسفلية.",
+      "اهتزاز دقيق في خط الأساس ناتج عن الارتجاف العضلي."
+    ],
+    "pathophysiologyEn": "Hypothermia below 32°C accentuates epicardial Ito potassium current notch during Phase 1–2 action potential, creating an acute transmural voltage gradient appearing as the J wave.",
+    "pathophysiologyAr": "انخفاض حرارة الجسم دون 32° مئوية يُعمّق فارق تيار البوتاسيوم Ito بين طبقتَي القلب الخارجية والداخلية مما يُبرز موجة أوزبورن.",
+    "causesEn": "Severe environmental hypothermia, sepsis, hypothyroidism/myxedema coma, CNS injury.",
+    "causesAr": "التعرض للبرد الشديد، تسمم الدم، غيبوبة قصور الغدة الدرقية الحاد، أو إصابات جذع الدماغ.",
+    "managementEn": "Gentle active core rewarming; handle carefully (rough movement precipitates refractory VFib below 30°C).",
+    "managementAr": "التدفئة المركزية النشطة واللطيفة وتجنب التحريك العنيف للمريض لتفادي تحفيز الرجفان البطيني.",
+    "config": {
+      "heartRate": 44,
+      "prInterval": 0.22,
+      "qrsDuration": 0.11,
+      "stShift": 0.0,
+      "tAmp": 0.3,
+      "pAmp": 0.16,
+      "rAmp": 1.15,
+      "qAmp": -0.1,
+      "sAmp": -0.22,
+      "axisDegrees": 55,
+      "hasOsbornJ": true
+    }
+  },
+  {
+    "id": "pulmonary_embolism",
+    "nameEn": "Acute Pulmonary Embolism (S1Q3T3)",
+    "nameAr": "الانصمام الرئوي الحاد (علامة S1Q3T3)",
+    "categoryEn": "Electrolytes & Structural",
+    "categoryAr": "اضطرابات الشوارد والتشريح القلبي",
+    "heartRate": 118,
+    "axisDegrees": 105,
+    "criteriaEn": [
+      "Sinus tachycardia (most common ECG sign in acute PE) with rightward axis shift (+105°).",
+      "Classic McGinn-White S1Q3T3 pattern: deep S wave in Lead I, Q wave and inverted T wave in Lead III.",
+      "Simultaneous right ventricular strain: T-wave inversions in V1–V3 (often accompanied by incomplete/complete RBBB)."
+    ],
+    "criteriaAr": [
+      "تسارع قلب جيبي (أكثر العلامات شيوعاً) مع انحراف محور القلب لليمين (+105°).",
+      "نمط S1Q3T3 الكلاسيكي: موجة S عميقة في I، وموجة Q مع انقلاب T في III.",
+      "إجهاد البطين الأيمن الحاد: انقلاب موجات T في الوصلات الصدرية اليمنى V1–V3."
+    ],
+    "pathophysiologyEn": "Sudden pulmonary vascular obstruction spikes RV afterload, causing acute RV dilation, leftward septal shift, and anterior subendocardial RV strain.",
+    "pathophysiologyAr": "انسداد الشرايين الرئوية يرفع الضغط المفاجئ على البطين الأيمن فيتوسع حاداً ويسبب إجهاداً كهربائياً أمامياً.",
+    "causesEn": "Acute deep-vein thrombosis (DVT) thromboembolism to pulmonary arterial tree.",
+    "causesAr": "جلطة وريدية عميقة انتقلت إلى الدورة الدموية الرئوية.",
+    "managementEn": "Urgent CT Pulmonary Angiography (CTPA), bedside Echo RV assessment, therapeutic anticoagulation / thrombolysis if massive.",
+    "managementAr": "أشعة مقطعية للشرايين الرئوية فوراً وتقييم إيكو للبطين الأيمن وبدء مضادات التجلط أو مذيبات الجلطة عند الصدمة.",
+    "config": {
+      "heartRate": 118,
+      "prInterval": 0.15,
+      "qrsDuration": 0.095,
+      "stShift": 0.0,
+      "tAmp": 0.28,
+      "pAmp": 0.2,
+      "rAmp": 1.15,
+      "qAmp": -0.1,
+      "sAmp": -0.32,
+      "axisDegrees": 105,
+      "isPE": true
+    }
+  },
+  {
+    "id": "wellens_syndrome",
+    "nameEn": "Wellens Syndrome (Type A LAD Alert)",
+    "nameAr": "متلازمة ويلنز — إنذار تضيق LAD الحرج",
+    "categoryEn": "Acute Coronary Syndrome",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 72,
+    "axisDegrees": 45,
+    "criteriaEn": [
+      "Biphasic T waves (positive initial deflection followed by steep terminal inversion) in V2–V3 (Type A).",
+      "Minimal or absent ST elevation (< 1 mm) with preserved precordial R waves and NO pathological Q waves.",
+      "High specificity for critical (>85%) proximal LAD stenosis — patient often pain-free at recording."
+    ],
+    "criteriaAr": [
+      "موجات T ثنائية الطور (صعود أولي ثم انحدار سالب عميق) في V2–V3 (النوع A).",
+      "غياب ارتفاع ST الملحوظ أو موجات Q المرضية مع بقاء موجات R سليمة.",
+      "مؤشر خطير جداً لضيق حرج (>85%) في الشريان الأمامي النازل LAD وينذر باحتشاء أمامي واسع قريب."
+    ],
+    "pathophysiologyEn": "Transient spontaneous reperfusion of a sub-totally occluded proximal LAD produces myocardial stunning and biphasic anterior repolarization inversion.",
+    "pathophysiologyAr": "عودة تروية مؤقتة لشريان LAD القريب شِبه المسدود تترك اضطراباً موضعياً حاداً في عودة الاستقطاب بالبطين الأيمن/الأمامي.",
+    "causesEn": "Critical proximal Left Anterior Descending (LAD) atherosclerotic plaque rupture / transient occlusion.",
+    "causesAr": "تضيق حرج غير مستقر في الجزء القريب من الشريان التاجي الأمامي النازل.",
+    "managementEn": "NEVER perform Exercise Stress Testing! Admit for urgent coronary angiography (PCI).",
+    "managementAr": "ممنوع منعاً باتاً إجراء اختبار المجهود الرياضي! حجز عاجل لإجراء قسطرة تشخيصية وتوسيع فوري.",
+    "config": {
+      "heartRate": 72,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.34,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "qAmp": -0.1,
+      "sAmp": -0.22,
+      "axisDegrees": 45,
+      "isWellens": true,
+      "coronaryVessel": "prox_lad",
+      "miPhase": "subacute"
+    }
+  },
+  {
+    "id": "de_winter",
+    "nameEn": "De Winter T-Wave Pattern (LAD Equivalent)",
+    "nameAr": "نمط دي وينتر — مكافئ احتشاء LAD الحاد",
+    "categoryEn": "Acute Coronary Syndrome",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 84,
+    "axisDegrees": 50,
+    "criteriaEn": [
+      "Upsloping ST-segment depression (1–3 mm) at the J-point across precordial leads V1–V4/V5.",
+      "Continuous transition directly into tall, prominent, symmetrical hyperacute T waves.",
+      "Associated subtle ST elevation (0.5–1 mm) in lead aVR — treated identically to Acute Anterior STEMI."
+    ],
+    "criteriaAr": [
+      "انخفاض مائل للأعلى في قطعة ST (1–3 مم) عند نقطة J عبر الوصلات الصدرية V1–V4.",
+      "استمرار الانخفاض مباشرة في موجات T شاهقة متناظرة مفرطة الحدة.",
+      "قد يصاحبه ارتفاع طفيف في aVR — يُعامل فوراً كمكافئ جلطة STEMI أمامية."
+    ],
+    "pathophysiologyEn": "Subendocardial hyperacute ischemia from proximal LAD occlusion causes delayed subendocardial repolarization and giant anterior T-wave gradient without classic J-point plateau yet.",
+    "pathophysiologyAr": "نقص تروية فائق الحدة في بداية انسداد شريان LAD الحاد قبل ظهور قبة ST التقليدية.",
+    "causesEn": "Acute proximal LAD occlusion (seen in ~2% of acute anterior MI presentations).",
+    "causesAr": "انسداد حاد مبكر في الشريان التاجي الأمامي النازل LAD.",
+    "managementEn": "Activate emergent Cath Lab immediately — do NOT wait for classic ST elevation to evolve!",
+    "managementAr": "تفعيل فوري لقسطرة القلب الطارئة (Primary PCI) دون انتظار تحوّلها لـ STEMI تقليدي.",
+    "config": {
+      "heartRate": 84,
+      "prInterval": 0.16,
+      "qrsDuration": 0.088,
+      "stShift": 0.0,
+      "tAmp": 0.65,
+      "pAmp": 0.18,
+      "rAmp": 1.15,
+      "qAmp": -0.08,
+      "sAmp": -0.25,
+      "axisDegrees": 50,
+      "isDeWinter": true,
+      "coronaryVessel": "prox_lad",
+      "miPhase": "hyperacute"
+    }
+  },
+  {
+    "id": "digoxin_effect",
+    "nameEn": "Digoxin Effect ('Salvador Dali Sag')",
+    "nameAr": "تأثير الديجوكسين العلاجي (تقعّر قطعة ST)",
+    "categoryEn": "Electrolytes & Structural",
+    "categoryAr": "اضطرابات الشوارد والتشريح القلبي",
+    "heartRate": 68,
+    "axisDegrees": 60,
+    "criteriaEn": [
+      "Downsloping, concave ('scooped / hockey-stick / Salvador Dali mustache') ST-segment depression in lateral/inferior leads.",
+      "Shortened QT interval with flattened or biphasic terminal T wave.",
+      "Indicates therapeutic presence of Digoxin (does NOT alone diagnose Digoxin toxicity or ischemia)."
+    ],
+    "criteriaAr": [
+      "هبوط مقعّر مائل للأسفل في قطعة ST (شكل الملعقة أو شارب دالي) في الوصلات الجانبية والسفلية.",
+      "قِصر واضح في فترة QT مع تسطح موجة T.",
+      "يمثل علامة دوائية متوقعة للعلاج بالديجوكسين ولا يعني بالضرورة التسمم أو الذبحة."
+    ],
+    "pathophysiologyEn": "Cardiac glycoside Na+/K+-ATPase inhibition raises intracellular Ca2+, accelerating Phase 2/3 repolarization and shortening ventricular action potential.",
+    "pathophysiologyAr": "تثبيط مضخة الصوديوم والبوتاسيوم بالديجوكسين يسرّع عودة الاستقطاب فيُقصّر فترة QT ويُقعّر قطعة ST.",
+    "causesEn": "Therapeutic chronic Digoxin administration (AFib rate control, HFrEF).",
+    "causesAr": "الاستخدام العلاجي المزمن لدواء الديجوكسين.",
+    "managementEn": "Reassuring finding of Digoxin therapy; only investigate Digoxin level / K+ if bidirectional VT, PAT with block, or GI/visual toxicity develops.",
+    "managementAr": "علامة دوائية معتادة؛ لا تتطلب إيقاف الدواء إلا عند ظهور أعراض تسمم أو اضطرابات نظم نوعية (مع فحص البوتاسيوم).",
+    "config": {
+      "heartRate": 68,
+      "prInterval": 0.19,
+      "qrsDuration": 0.085,
+      "stShift": -0.16,
+      "tAmp": 0.18,
+      "pAmp": 0.17,
+      "rAmp": 1.25,
+      "qAmp": -0.12,
+      "sAmp": -0.25,
+      "axisDegrees": 60,
+      "isDigoxin": true
+    }
+  },
+  {
+    "id": "elec_alternans",
+    "nameEn": "Electrical Alternans (Cardiac Tamponade)",
+    "nameAr": "التناوب الكهربائي (الدُكاك القلبي)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "أمراض التامور والبنية القلبية",
+    "heartRate": 118,
+    "axisDegrees": 60,
+    "criteriaEn": [
+      "Beat-to-beat alternation in QRS amplitude and electrical axis across all leads.",
+      "Often accompanied by sinus tachycardia and relatively reduced overall voltage.",
+      "Highly specific ECG clue to a large pericardial effusion causing swinging of the heart."
+    ],
+    "criteriaAr": [
+      "تذبذب وتناوب منتظم نبضة بنبضة في سعة مركب QRS ومحوره الكهربائي في جميع الوصلات.",
+      "يصاحبه غالباً تسارع جيبي وانخفاض نسبي في الجهد الكهربائي.",
+      "علامة نوعية عالية الدلالة على انصباب تاموري غزير يسبب تأرجح القلب."
+    ],
+    "pathophysiologyEn": "Large pericardial fluid accumulation allows the heart to swing beat-to-beat as a physical pendulum inside the distended pericardial sac, cyclically changing the 3D cardiac dipole orientation relative to fixed chest electrodes.",
+    "pathophysiologyAr": "تراكم كمية كبيرة من السائل داخل كيس التامور يسمح للقلب بالتأرجح الميكانيكي ذهاباً وإياباً مع كل نبضة مما يغيّر زاوية المتجه القلبي ثلاثي الأبعاد دورياً.",
+    "causesEn": "Massive malignant, uremic, tuberculous, or post-traumatic pericardial effusion with Cardiac Tamponade.",
+    "causesAr": "الانصباب التاموري الغزير (الخبيث، الرضحي، الدرني أو اليوريمي) المصحوب بدكاك قلبي.",
+    "managementEn": "MEDICAL EMERGENCY: Immediate echocardiogram and urgent ultrasound-guided Pericardiocentesis; maintain IV preload cautiously, avoid diuretics or vasodilators.",
+    "managementAr": "طوارئ مهددة للحياة: إيكو قلب فوري وبزل تامور إسعافي موجه بالأمواج فوق الصوتية مع تجنب مدرات البول.",
+    "config": {
+      "heartRate": 118,
+      "prInterval": 0.14,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.3,
+      "pAmp": 0.16,
+      "rAmp": 1.15,
+      "axisDegrees": 60,
+      "isAlternans": true
+    }
+  },
+  {
+    "id": "low_voltage",
+    "nameEn": "Diffuse Low QRS Voltage",
+    "nameAr": "انخفاض الفولتية الكهربائي المعمم",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "أمراض التامور والبنية القلبية",
+    "heartRate": 82,
+    "axisDegrees": 55,
+    "criteriaEn": [
+      "QRS amplitude < 5 mm (0.5 mV) in ALL limb leads (I, II, III, aVR, aVL, aVF).",
+      "AND/OR QRS amplitude < 10 mm (1.0 mV) across ALL precordial leads (V1–V6).",
+      "Attenuated P waves and blunted T waves may coexist depending on etiology."
+    ],
+    "criteriaAr": [
+      "سعة مركب QRS أقل من 5 مم (0.5 mV) في جميع وصلات الأطراف.",
+      "و/أو سعة QRS أقل من 10 مم (1.0 mV) في جميع الوصلات الصدرية V1–V6.",
+      "قد يصاحبها تضاؤل موجات P و T حسب السبب المستبطن."
+    ],
+    "pathophysiologyEn": "Electrical dampening caused either by increased electrical insulating medium between myocardium and skin (fluid, air, fat) or loss/infiltration of viable depolarizing myocardial mass.",
+    "pathophysiologyAr": "ضعف انتقال الإشارة الكهربائية إما لوجود عازل فيزيائي حول القلب (سوائل، هواء، شحوم) أو لارتشاح وتلف العضلة القلبية المنتجة للجهد.",
+    "causesEn": "Pericardial effusion / tamponade, constrictive pericarditis, COPD/emphysema (air trapping), severe obesity, hypothyroidism (myxedema), Cardiac Amyloidosis.",
+    "causesAr": "الانصباب التاموري، التهاب التامور العاصر، الداء الرئوي الانسدادي المزمن، السمنة المفرطة، قصور الدرق الشديد، والداء النشواني القلبي.",
+    "managementEn": "Obtain bedside echocardiography to rule out pericardial effusion and infiltrative cardiomyopathy (e.g., amyloidosis showing LVH wall thickness + paradoxically low voltage).",
+    "managementAr": "إجراء إيكو قلب لاستبعاد الانصباب التاموري أو الداء النشواني (تضخم جداري مع انخفاض الجهد الكهربائي)، وعلاج السبب.",
+    "config": {
+      "heartRate": 82,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.22,
+      "pAmp": 0.12,
+      "rAmp": 0.85,
+      "axisDegrees": 55,
+      "isLowVoltage": true
+    }
+  },
+  {
+    "id": "avr_left_main",
+    "nameEn": "Left Main / 3-Vessel Ischemia (aVR STE)",
+    "nameAr": "نقص تروية الجذع الأيسر الرئيسي (ارتفاع ST في aVR)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 96,
+    "axisDegrees": 45,
+    "criteriaEn": [
+      "Prominent ST-segment elevation >= 1 mm in lead aVR (often >= V1 STE).",
+      "Widespread horizontal or downsloping ST-segment depression across >= 6–8 leads (I, II, aVL, V2–V6).",
+      "Indicates severe global subendocardial ischemia — high-risk ACS equivalent."
+    ],
+    "criteriaAr": [
+      "ارتفاع بارز في قطعة ST (>= 1 مم) في الوصلة aVR (أكبر من V1 غالباً).",
+      "انخفاض منتشر في قطعة ST في 6 إلى 8 وصلات أو أكثر (I, II, aVL, V2–V6).",
+      "يشير لنقص تروية شامل تحت الشغاف وانسداد خطير في الجذع الأيسر LMCA أو 3 شرايين."
+    ],
+    "pathophysiologyEn": "Critical subtotal occlusion of the Left Main Coronary Artery (LMCA) or severe triple-vessel disease produces global LV subendocardial ischemia whose injury dipole points rightward, superiorly, and posteriorly directly toward lead aVR.",
+    "pathophysiologyAr": "التضيق الحرج في الشريان التاجي الجذعي الأيسر LMCA يسبب نقص تروية تحت الشغاف شامل يتجه متجه إصابته مباشرة نحو اليمين والأعلى أي نحو الوصلة aVR.",
+    "causesEn": "Left Main Coronary Artery stenosis, proximal LAD + LCx equivalent, severe multivessel CAD, severe demand ischemia (massive GI bleed, shock).",
+    "causesAr": "تضيق الجذع الأيسر التاجي، داء ثلاثي الشرايين التاجية الحرج، أو فقر التروية الحاد مع هبوط الضغط.",
+    "managementEn": "Urgent cardiology consultation & early invasive coronary angiography; avoid unmonitored GP IIb/IIIa or Clopidogrel loading before surgical anatomy is known if urgent CABG is likely.",
+    "managementAr": "استشارة قلبية عاجلة لقسطرة الشرايين التاجية مع التحضير لاحتمال الجراحة المفتوحة CABG إن ثبت تضيق الجذع الأيسر.",
+    "config": {
+      "heartRate": 96,
+      "prInterval": 0.16,
+      "qrsDuration": 0.088,
+      "stShift": -0.26,
+      "tAmp": 0.25,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 45,
+      "stemiLocation": "avr_ischemia",
+      "coronaryVessel": "lm",
+      "miPhase": "acute"
+    }
+  },
+  {
+    "id": "ext_ant_stemi",
+    "nameEn": "Extensive Anterolateral STEMI (Proximal LAD)",
+    "nameAr": "احتشاء أمامي جانبي واسع (انسداد LAD القريب)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 94,
+    "axisDegrees": 20,
+    "criteriaEn": [
+      "Marked convex ST-segment elevation across V1–V6, plus high lateral leads I and aVL.",
+      "Reciprocal ST-segment depression prominently seen in inferior leads (III, aVF).",
+      "Pathological Q waves developing anteriorly due to massive transmural LV infarction."
+    ],
+    "criteriaAr": [
+      "ارتفاع محدب شديد في قطعة ST عبر V1–V6 إضافة إلى الوصلات الجانبية العلوية I و aVL.",
+      "انخفاض تبادلي (Reciprocal) واضح في الوصلات السفلية III و aVF.",
+      "ظهور موجات Q مرضية أمامية مع نقص شديد في ارتفاع R دلالة على احتشاء واسع."
+    ],
+    "pathophysiologyEn": "Occlusion proximal to the first diagonal branch of the LAD compromises the anterior septum, LV apex, anterior free wall, and high anterolateral myocardium simultaneously, risking cardiogenic shock.",
+    "pathophysiologyAr": "انسداد شريان LAD قبل الفرع القطري الأول يحرم الحاجز القلبي والقمة والجدار الأمامي والجانبي العالي في آن واحد مما يرفع خطر الصدمة القلبية.",
+    "causesEn": "Acute thrombotic plaque rupture in proximal Left Anterior Descending (LAD) coronary artery.",
+    "causesAr": "تمزق لويحة عصيدية وتخثر حاد في الجزء القريب من الشريان الأمامي النازل LAD.",
+    "managementEn": "CODE STEMI IMMEDIATELY: Emergent Primary PCI (door-to-balloon < 90 min), Dual Antiplatelet therapy (Aspirin + P2Y12 inhibitor), Heparin, prepare hemodynamic support.",
+    "managementAr": "تفعيل فوري لقسطرة القلب الطارئة (Primary PCI) مع الأسبرين ومضادات الصفيحات ومراقبة الصدمة القلبية.",
+    "config": {
+      "heartRate": 94,
+      "prInterval": 0.16,
+      "qrsDuration": 0.092,
+      "stShift": 0.48,
+      "tAmp": 0.52,
+      "pAmp": 0.18,
+      "rAmp": 1.15,
+      "qAmp": -0.28,
+      "sAmp": -0.2,
+      "axisDegrees": 20,
+      "stemiLocation": "anterior",
+      "coronaryVessel": "prox_lad",
+      "miPhase": "acute"
+    }
+  },
+  {
+    "id": "lafb",
+    "nameEn": "Left Anterior Fascicular Block (LAFB)",
+    "nameAr": "حصار الحزمة الأمامية اليسرى (LAFB)",
+    "categoryEn": "Fascicular & Conduction Blocks",
+    "categoryAr": "حصارات التوصيل والحزم",
+    "heartRate": 74,
+    "axisDegrees": -52,
+    "criteriaEn": [
+      "Marked Left Axis Deviation between -45 deg and -90 deg (predominantly negative QRS in II, III, aVF).",
+      "qR pattern (small Q, tall R) in lateral leads I and aVL.",
+      "rS pattern (small R, deep S) in inferior leads II, III, aVF; QRS duration < 120 ms."
+    ],
+    "criteriaAr": [
+      "انحراف شديد للمحور الكهربائي نحو اليسار (بين -45 و -90 درجة).",
+      "نمط qR (موجة Q صغيرة و R طويلة) في I و aVL.",
+      "نمط rS (موجة R صغيرة و S عميقة) في الوصلات السفلية II, III, aVF مع بقاء QRS < 120 ms."
+    ],
+    "pathophysiologyEn": "Conduction fails in the thin left anterior fascicle; ventricles activate first via the posteroinferior fascicle (initial inferior-rightward q1/r2) followed by slow superior-leftward wave to the anterior wall (-52 deg).",
+    "pathophysiologyAr": "انقطاع التوصيل في الحزمة الأمامية اليسرى يجعل البطين الأيسر ينقبض أولاً عبر الحزمة الخلفية (موجة ابتدائية سفلية) ثم يتجه متأخراً نحو الأعلى واليسار.",
+    "causesEn": "Lenegre/Lev age-related conduction fibrosis, Anterior STEMI (single LAD blood supply), hypertension, aortic stenosis, hyperkalemia.",
+    "causesAr": "تليف جهاز التوصيل المتعلق بالعمر، الجلطة الأمامية (لأن شريان LAD يغذيها منفرداً)، وارتفاع الضغط وتضيق الأبهري.",
+    "managementEn": "Isolated LAFB requires no pacing; evaluate for structural heart disease and monitor carefully if combined with RBBB (Bifascicular Block).",
+    "managementAr": "لا يحتاج علاجاً بذاته عند وجوده منفرداً؛ يُراقب إذا ترافق مع حصار حزمة يمنى RBBB (حصار ثنائي الحزم).",
+    "config": {
+      "heartRate": 74,
+      "prInterval": 0.16,
+      "qrsDuration": 0.098,
+      "stShift": 0.0,
+      "tAmp": 0.32,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "qAmp": -0.14,
+      "sAmp": -0.45,
+      "axisDegrees": -52
+    }
+  },
+  {
+    "id": "lpfb",
+    "nameEn": "Left Posterior Fascicular Block (LPFB)",
+    "nameAr": "حصار الحزمة الخلفية اليسرى (LPFB)",
+    "categoryEn": "Fascicular & Conduction Blocks",
+    "categoryAr": "حصارات التوصيل والحزم",
+    "heartRate": 76,
+    "axisDegrees": 118,
+    "criteriaEn": [
+      "Right Axis Deviation (+90 deg to +180 deg, Lead I predominantly negative rS; III and aVF upright qR).",
+      "Small r, deep S (rS) in lateral leads I and aVL; small q, tall R (qR) in II, III, aVF.",
+      "QRS duration < 120 ms; Diagnosis of exclusion after ruling out RVH, PE, and lateral MI."
+    ],
+    "criteriaAr": [
+      "انحراف محور القلب لليمين (+90 إلى +180 درجة) مع غلبة السلبية في I والموجبية في III و aVF.",
+      "نمط rS في I و aVL، ونمط qR في II و III و aVF مع QRS < 120 ms.",
+      "تشخيص بالاستبعاد بعد نفي ضخامة البطين الأيمن والانصمام الرئوي."
+    ],
+    "pathophysiologyEn": "Block of the thick dual-perfused left posterior fascicle forces LV activation first via the anterosuperior fascicle (rI, qIII) then down toward the posteroinferior LV (+118 deg).",
+    "pathophysiologyAr": "انسداد الحزمة الخلفية السميكة (التي تتلقى تروية مزدوجة) يوجه التنشيط أولاً للأمام والأعلى ثم ينحدر متأخراً للأسفل واليمين.",
+    "causesEn": "Severe multivessel coronary ischemia (rare in isolation because of dual LAD+RCA/LCx supply), inferior MI, diffuse fibrosis; often coexists with RBBB as high-risk bifascicular block.",
+    "causesAr": "داء الشرايين التاجية الواسع (نادر الحدوث منفرداً لغنى ترويتها)، وغالباً ما يترافق مع RBBB مشكلاً حصاراً خطيراً نحو التام.",
+    "managementEn": "Investigate underlying CAD/ischemia and monitor closely for progression to complete AV block, especially when paired with RBBB or prolonged PR.",
+    "managementAr": "تقييم تروية القلب بدقة والمراقبة اللصيقة لخطر التطور لحصار قلب تام خاصة عند اقترانه بـ RBBB.",
+    "config": {
+      "heartRate": 76,
+      "prInterval": 0.16,
+      "qrsDuration": 0.098,
+      "stShift": 0.0,
+      "tAmp": 0.3,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "qAmp": -0.14,
+      "sAmp": -0.42,
+      "axisDegrees": 118
+    }
+  },
+  {
+    "id": "rvh",
+    "nameEn": "Right Ventricular Hypertrophy (RVH + Strain)",
+    "nameAr": "ضخامة البطين الأيمن مع إجهاد (RVH)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "أمراض التامور والبنية القلبية",
+    "heartRate": 84,
+    "axisDegrees": 115,
+    "criteriaEn": [
+      "Right Axis Deviation (>= +110 deg) with dominant S wave in Lead I and tall R in III.",
+      "Dominant tall R wave in V1 (R > S, R/S ratio > 1 in V1 or R > 7 mm) with deep S in V5–V6.",
+      "Right ventricular strain pattern: asymmetric ST depression and T-wave inversion in V1–V3."
+    ],
+    "criteriaAr": [
+      "انحراف محور القلب لليمين (+110 درجات فأكثر) مع موجة S عميقة في I.",
+      "موجة R عالية مسيطرة في V1 (R > S) مع موجة S عميقة مستمرة في V5–V6.",
+      "نموذج إجهاد البطين الأيمن: انخفاض ST وانقلاب T في الوصلات الأمامية اليمنى V1–V3."
+    ],
+    "pathophysiologyEn": "Chronic pressure overload thickens the normally thin right ventricle until RV anterior-rightward depolarization forces overpower LV forces in Lead V1 and shift the frontal mean vector rightward.",
+    "pathophysiologyAr": "الحمل الضغطي المزمن يضخّم جدار البطين الأيمن فتتغلب قواه الكهربائية الأمامية اليمنى على البطين الأيسر وتنعكس في V1.",
+    "causesEn": "Pulmonary arterial hypertension, Cor Pulmonale (COPD, ILD), Mitral Stenosis, Tetralogy of Fallot, Pulmonic Stenosis, Eisenmenger syndrome.",
+    "causesAr": "ارتفاع التوتر الرئوي، القلب الرئوي المزمن (COPD)، تضيق الصمام التاجي، وتضيق الصمام الرئوي.",
+    "managementEn": "Perform Transthoracic Echocardiogram to quantify RVSP and RV systolic function; treat underlying pulmonary hypertension, COPD hypoxia, or valvular pathology.",
+    "managementAr": "إيكو قلب لتقدير ضغط الشريان الرئوي ووظيفة البطين الأيمن، ومعالجة السبب الرئوي أو الصمامي.",
+    "config": {
+      "heartRate": 84,
+      "prInterval": 0.16,
+      "qrsDuration": 0.095,
+      "stShift": 0.0,
+      "tAmp": 0.32,
+      "pAmp": 0.22,
+      "rAmp": 1.3,
+      "axisDegrees": 115,
+      "isRvh": true
+    }
+  },
+  {
+    "id": "long_qt",
+    "nameEn": "Long QT Syndrome (LQTS, QTc > 500 ms)",
+    "nameAr": "متلازمة استطالة فترة QT (خطر Torsades)",
+    "categoryEn": "Channelopathies & Inherited",
+    "categoryAr": "اعتلال القنوات والوراثة القلبية",
+    "heartRate": 64,
+    "axisDegrees": 60,
+    "criteriaEn": [
+      "Markedly prolonged corrected QT interval (QTc Bazett > 480–500 ms; QT > half of the R-R interval).",
+      "Delayed repolarization with broad, prolonged ST-T duration.",
+      "Major risk factor for Early Afterdepolarizations (EADs) triggering Torsades de Pointes."
+    ],
+    "criteriaAr": [
+      "استطالة شديدة في فترة QT المصححة (QTc > 500 ms؛ تتجاوز نصف مسافة R-R).",
+      "تأخر واضح في عودة الاستقطاب مع اتساع قطعة ST-T.",
+      "عامل خطورة مرتفع جداً لتحريض تسرع بطيني متعدد الأشكال (Torsades de Pointes)."
+    ],
+    "pathophysiologyEn": "Loss-of-function mutations in cardiac K+ repolarizing channels (IKr/IKs in LQT1/LQT2) or persistent late INa inward current (LQT3) delay Phase 3 repolarization, allowing L-type Ca2+ reactivation (EADs).",
+    "pathophysiologyAr": "طفرات قنوات البوتاسيوم أو استمرار تيار الصوديوم يطيل زمن الطور 3 من جهد الفعل القلبي، مما يسمح بحدوث نزوعات استقطاب مبكرة EADs.",
+    "causesEn": "Congenital LQTS 1–3; Acquired causes: Class IA/III antiarrhythmics (Amiodarone, Sotalol, Quinidine), macrolides, fluoroquinolones, haloperidol, ondansetron, hypokalemia, hypomagnesemia.",
+    "causesAr": "خلقي وراثي (LQTS) أو مكتسب بسبب أدوية (أميودارون، سوتالول، ماكروليدات، أوندانسيترون) أو نقص البوتاسيوم والمغنيسيوم.",
+    "managementEn": "Discontinue ALL QT-prolonging drugs immediately, correct K+ (>4.0) and Mg2+ (>2.0) aggressively; IV Magnesium Sulfate for acute TdP; Beta-blockers (Nadolol/Propranolol) & ICD in congenital LQTS.",
+    "managementAr": "إيقاف الأدوية المطيلة لـ QT فوراً، تصحيح البوتاسيوم والمغنيسيوم، استخدام كبريتات المغنيسيوم وريدياً عند النوب، وحاصرات بيتا في النوع الخلقي.",
+    "config": {
+      "heartRate": 64,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.42,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "uAmp": 0.08,
+      "axisDegrees": 60,
+      "rhythmId": "long_qt"
+    }
+  },
+  {
+    "id": "hypercalcemia",
+    "nameEn": "Severe Hypercalcemia (Short QT Interval)",
+    "nameAr": "فرط كالسيوم الدم الشديد (قِصر QT)",
+    "categoryEn": "Electrolytes & Drugs",
+    "categoryAr": "كهارل وتأثيرات دوائية",
+    "heartRate": 78,
+    "axisDegrees": 58,
+    "criteriaEn": [
+      "Markedly shortened corrected QT interval (QTc < 340 ms) — classic hallmark.",
+      "Near-total disappearance of the isoelectric ST segment; the T wave rises directly off the QRS/J-point.",
+      "In extreme cases (>15 mg/dL), Osborne-like J waves and bradyarrhythmias may appear."
+    ],
+    "criteriaAr": [
+      "قِصر واضح في فترة QT المصححة (QTc < 340 ms) كعلامة مميزة.",
+      "اختفاء شبه تام لقطعة ST المسطحة بحيث تنطلق موجة T مباشرة بعد نهاية QRS.",
+      "في الحالات الشديدة جداً قد تظهر موجات J شبيهة بأوسبورن أو بطء قلب."
+    ],
+    "pathophysiologyEn": "Elevated extracellular Ca2+ accelerates Phase 2 Calcium-dependent potassium outward currents and shortens plateau duration across ventricular myocytes, pulling the T wave directly onto the J-point.",
+    "pathophysiologyAr": "ارتفاع الكالسيوم يسرّع إنهاء طور الهضبة (Phase 2) من جهد الفعل البطيني مما يقصر فترة QT ويجعل موجة T تلتصق بنهاية QRS.",
+    "causesEn": "Primary hyperparathyroidism, malignancy-associated osteolysis / PTHrP, Vitamin D toxicity, sarcoidosis, immobilization, thiazides.",
+    "causesAr": "فرط نشاط جارات الدرق الأولي، الأورام الخبيثة (انحلال عظمي أو PTHrP)، التسمم بفيتامين D، والساركويد.",
+    "managementEn": "Aggressive IV 0.9% Normal Saline hydration (200–300 mL/h), IV Calcitonin (rapid short-term drop) + IV Bisphosphonate (Zoledronic acid) or Denosumab, treat underlying malignancy/parathyroid adenoma.",
+    "managementAr": "إماهة وريدية غزيرة بالمحلول الملحي 0.9%، كالسيتونين وريدي لخفض الكالسيوم سريعاً مع بيسفوسفونات، وعلاج السبب.",
+    "config": {
+      "heartRate": 78,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.0,
+      "tAmp": 0.36,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 58,
+      "rhythmId": "hypercalcemia"
+    }
+  },
+  {
+    "id": "ber",
+    "nameEn": "Benign Early Repolarization (J-Point Notch)",
+    "nameAr": "عودة الاستقطاب المبكرة الحميدة (ثلمة نقطة J)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "أمراض التامور والبنية القلبية",
+    "heartRate": 58,
+    "axisDegrees": 65,
+    "criteriaEn": [
+      "Widespread concave ('smiley face') J-point elevation maximally in V2–V5 with prominent asymmetric tall T waves.",
+      "Characteristic distinct J-point notch ('fish-hook') or terminal QRS slur at the base of R wave in V4.",
+      "Normal PR segment (unlike Pericarditis PR depression) and stable over serial ECGs."
+    ],
+    "criteriaAr": [
+      "ارتفاع مقعر الشكل في نقطة J خاصة في V2–V5 مع موجات T عالية غير متناظرة.",
+      "ثلمة مميزة عند نقطة J (شكل خطاف الصنارة fish-hook) في نهاية موجة R عند V4.",
+      "قطعة PR سوية بدون انخفاض (ما يميزها عن التهاب التامور) وثابتة عند المقارنة."
+    ],
+    "pathophysiologyEn": "Enhanced transient outward potassium current (Ito) notch at the epicardial Phase 1 action potential compared with endocardium creates a localized benign transmural voltage gradient at the J junction.",
+    "pathophysiologyAr": "زيادة نشاط قناة البوتاسيوم العابرة (Ito) في الطبقة الخارجية للقلب يولّد تدرجاً كهربائياً حميداً عند نقطة J دون أي أذية إقفارية.",
+    "causesEn": "Normal physiological variant in healthy young adults, endurance athletes (vagotonic resting bradycardia).",
+    "causesAr": "تنوع فسيولوجي حميد شائع لدى الشباب الأصحاء والرياضيين مع بطء قلب مبهَمي.",
+    "managementEn": "Reassurance — distinguish carefully from Anterior STEMI (convex STE, reciprocal STD, dynamic changes) and Acute Pericarditis (PR depression, diffuse ratio ST/T in V6 > 0.25).",
+    "managementAr": "طمأنة المريض؛ الأهم تمييزها بدقة عن جلطة STEMI (التي تسبب انخفاضاً تبادلياً) وعن التهاب التامور (الذي يخفض PR).",
+    "config": {
+      "heartRate": 58,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "stShift": 0.18,
+      "tAmp": 0.48,
+      "pAmp": 0.18,
+      "rAmp": 1.35,
+      "axisDegrees": 65,
+      "stemiLocation": "ber"
+    }
+  },
+  {
+    "id": "junctional",
+    "nameEn": "Junctional Escape Rhythm",
+    "nameAr": "الإيقاع الوصلي البديل (Junctional)",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم فوق البطينية",
+    "heartRate": 45,
+    "axisDegrees": 55,
+    "criteriaEn": [
+      "Slow, strictly regular narrow-QRS rhythm at intrinsic AV junctional rate of 40–60 bpm (here 45 bpm).",
+      "Absence of preceding sinus P waves (retrograde P waves may be buried inside QRS or immediately follow QRS).",
+      "Protective backup pacemaker when SA node automaticity or sinoatrial exit fails."
+    ],
+    "criteriaAr": [
+      "نظم بطيء منتظم تماماً بمعدل الوصل الأذيني البطيني الذاتي (40–60 ضربة/د؛ هنا 45).",
+      "غياب موجات P الجيبية أمام المركب (تندفن داخل QRS أو تنعكس بعده).",
+      "يعمل كناظم خطى احتياطي وقائي عند فشل العقدة الجيبية SA."
+    ],
+    "pathophysiologyEn": "When the primary SA node fails to fire or conduct (sick sinus syndrome, high vagal tone, drugs), latent subsidiary pacemaker cells in the AV junction take over diastole at 40–60 bpm.",
+    "pathophysiologyAr": "عند توقف أو بطء العقدة الجيبية الشديد، تتولى خلايا الوصل AV دور القيادة الوقائي بمعدل 40–60 ضربة بالضبط وبمركب QRS ضيق.",
+    "causesEn": "Sick sinus syndrome, beta-blocker / CCB / digoxin toxicity, inferior ischemia (RCA supplying SA/AV nodes), hyperkalemia, post-cardiac surgery.",
+    "causesAr": "متلازمة العقدة الجيبية المريضة، زيادة جرعة حاصرات بيتا/الديجوكسين، أو نقص التروية السفلي.",
+    "managementEn": "NEVER suppress a protective escape rhythm with antiarrhythmics! If asymptomatic: investigate medications/electrolytes. If hypotensive/symptomatic: IV Atropine 0.5-1 mg or transcutaneous pacing.",
+    "managementAr": "ممنوع تثبيط الإيقاع البديل بأدوية مثبطة للنظم! عالج السبب أو أعطِ أتروبين وريدياً/ناظمة مؤقتة إذا كان المريض عرضياً.",
+    "config": {
+      "heartRate": 45,
+      "prInterval": 0.14,
+      "qrsDuration": 0.082,
+      "stShift": 0.0,
+      "tAmp": 0.32,
+      "pAmp": 0.0,
+      "rAmp": 1.2,
+      "axisDegrees": 55
+    }
+  },
+  {
+    "id": "aivr",
+    "nameEn": "Accelerated Idioventricular Rhythm (AIVR)",
+    "nameAr": "النظم البطيني المتسارع (AIVR — علامة إعادة التروية)",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم البطينية",
+    "heartRate": 75,
+    "axisDegrees": -65,
+    "criteriaEn": [
+      "Regular wide-complex ventricular rhythm (> 120 ms) with rate between 50–100 bpm (typically ~75 bpm).",
+      "Rate is too fast for a ventricular escape (<40 bpm) yet too slow for Ventricular Tachycardia (>100–120 bpm).",
+      "Frequently shows isorhythmic AV dissociation; hallmark sign of successful reperfusion after STEMI PCI."
+    ],
+    "criteriaAr": [
+      "نظم بطيني منتظم عريض المركب (QRS > 120 ms) بمعدل يتراوح بين 50–100 ضربة/د (هنا 75).",
+      "أسرع من الإيقاع البطيني البديل (<40) وأبطأ من التسرع البطيني الحقيقي VT (>100).",
+      "يظهر فيه تفكك أذيني بطيني وتعتبر علامة كلاسيكية مطمئنة لنجاح فتح الشريان بعد الجلطة."
+    ],
+    "pathophysiologyEn": "Enhanced automaticity of injured His-Purkinje fibers around reperfused ischemic myocardium causes ventricular automaticity (50–100 bpm) to transiently overdrive the slower sinus node.",
+    "pathophysiologyAr": "ازدياد تلقائية ألياف بوركنجي عند عودة تدفق الدم التاجي للشريان المسدود يجعله يسبق العقدة الجيبية مؤقتاً دون عدم استقرار هيموديناميكي.",
+    "causesEn": "Myocardial reperfusion post-thrombolysis or primary PCI (classic benign reperfusion arrhythmia), Digoxin toxicity, myocarditis, cocaine.",
+    "causesAr": "نجاح إعادة التروية القلبية بعد قسطرة أو حل خثرة STEMI (الأشهر)، وتسمم الديجوكسين أو التهاب العضلة القلبية.",
+    "managementEn": "Typically self-limiting and hemodynamically stable! Observe without Amiodarone or Lidocaine — suppressing AIVR risks precipitating asystole if sinus node is suppressed.",
+    "managementAr": "محدد لذاته غالباً ومستقر؛ لا يُعطى أميودارون أو ليدوكائين لتثبيطه لأن ذلك قد يسبب توقف قلب في حال بطء العقدة الجيبية.",
+    "config": {
+      "heartRate": 75,
+      "prInterval": 0.14,
+      "qrsDuration": 0.145,
+      "stShift": 0.0,
+      "tAmp": 0.35,
+      "pAmp": 0.0,
+      "rAmp": 1.25,
+      "axisDegrees": -65,
+      "rhythmId": "vtach"
+    }
+  },
+  {
+    "id": "mat",
+    "nameEn": "Multifocal Atrial Tachycardia (MAT)",
+    "nameAr": "تسرّع الأذين متعدد البؤر (MAT)",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم فوق البطينية",
+    "heartRate": 124,
+    "axisDegrees": 85,
+    "config": {
+      "heartRate": 124,
+      "prInterval": 0.14,
+      "qrsDuration": 0.085,
+      "pAmp": 0.22,
+      "rAmp": 1.15,
+      "axisDegrees": 85,
+      "isMat": true,
+      "isPPulmonale": true,
+      "rhythmId": "mat",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Irregularly irregular rhythm with ventricular rate > 100 bpm.",
+      "At least 3 distinct P-wave morphologies in the same lead (do NOT confuse with AFib!).",
+      "Variable PR intervals and R-R cycles with clear isoelectric baseline between P waves.",
+      "Often accompanied by tall peaked P-pulmonale in COPD exacerbation."
+    ],
+    "criteriaAr": [
+      "نظم غير منتظم تماماً مع معدل نبض > 100 نبضة/دقيقة.",
+      "وجود 3 أشكال مختلفة على الأقل لموجة P في نفس الوصلة (علامة التفريق القاطعة عن AFib!).",
+      "تفاوت واضح في فترة PR وخط أساس مستقر ومستوٍ بين موجات P.",
+      "تظهر غالباً مع تضخم الأذين الأيمن (P-Pulmonale) في مرضى السدة الرئوية COPD."
+    ],
+    "pathophysiologyEn": "Multiple chaotic automatic atrial foci fire rapidly during severe hypoxia, hypercapnia, hypokalemia, or hypomagnesemia in decompensated COPD.",
+    "pathophysiologyAr": "تنطلق إشارات كهربائية متنافسة من عدة بؤر أذينية نتيجة نقص الأكسجين الحاد واحتباس ثاني أكسيد الكربون أو اضطراب البوتاسيوم والمغنيسيوم.",
+    "causesEn": "COPD exacerbation (60%), acute respiratory failure, theophylline toxicity, hypoxia, pneumonia, cor pulmonale.",
+    "causesAr": "تدهور السدة الرئوية المزمنة (COPD)، فشل التنفس الحاد، تسمم الثيوفيللين، نقص الأكسجين والالتهاب الرئوي.",
+    "managementEn": "Treat the underlying lung disease (O2, bronchodilators)! Correct K+ and Mg2+ (IV MgSO4). Rate control with Verapamil or Diltiazem if needed; DC shock is INEFFECTIVE.",
+    "managementAr": "عالج السبب التنفسي أولاً (أكسجين وموسعات شعب)! صحح البوتاسيوم والمغنيسيوم. استخدم Verapamil/Diltiazem لتهدئة النبض إذا لزم (الصدمة الكهربائية غير فعّالة)."
+  },
+  {
+    "id": "wap",
+    "nameEn": "Wandering Atrial Pacemaker (WAP)",
+    "nameAr": "منظم الضربات الأذيني الجوّال (WAP)",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم فوق البطينية",
+    "heartRate": 74,
+    "axisDegrees": 65,
+    "config": {
+      "heartRate": 74,
+      "prInterval": 0.15,
+      "qrsDuration": 0.085,
+      "pAmp": 0.19,
+      "rAmp": 1.22,
+      "axisDegrees": 65,
+      "isWap": true,
+      "rhythmId": "wap",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Ventricular rate < 100 bpm (typically 60-90 bpm).",
+      "At least 3 distinct P-wave shapes with varying PR intervals as the pacemaker shifts between SA node and atrial sites.",
+      "Irregular R-R intervals with narrow QRS complexes."
+    ],
+    "criteriaAr": [
+      "معدل نبض القلب < 100 نبضة/دقيقة (غالباً 60-90).",
+      "وجود 3 أشكال مختلفة لموجة P مع تغير مسافة PR أثناء تنقّل بؤرة التحفيز الأذينية.",
+      "فواصل R-R غير منتظمة قليلاً مع مركب QRS ضيق طبيعي."
+    ],
+    "pathophysiologyEn": "Benign physiological shift of pacemaker dominance between SA node, ectopic atrial foci, and AV junctional tissue due to heightened vagal tone.",
+    "pathophysiologyAr": "انتقال حميد لقيادة النبض بين العقدة الجيبية وبؤر الأذين المختلفة نتيجة زيادة نشاط العصب الحائر (Vagal Tone).",
+    "causesEn": "Healthy athletes, sleep, COPD, digoxin use, myocarditis (usually benign).",
+    "causesAr": "الأصحاء والرياضيون أثناء النوم، أمراض الصدر المزمنة، أو تأثير الديجوكسين (غالباً حميدة).",
+    "managementEn": "No emergency treatment required in asymptomatic patients; observe and distinguish cleanly from MAT (HR > 100) and AFib (absent P waves).",
+    "managementAr": "لا تحتاج علاجاً طارئاً في الحالات بدون أعراض؛ الأهم التفريق بينها وبين MAT (نبض > 100) والرجفان الأذيني."
+  },
+  {
+    "id": "sinus_arrhythmia",
+    "nameEn": "Respiratory Sinus Arrhythmia",
+    "nameAr": "اللانظمية الجيبية التنفسية (فسيولوجية)",
+    "categoryEn": "Basic Rhythms",
+    "categoryAr": "الإيقاعات الأساسية",
+    "heartRate": 74,
+    "axisDegrees": 58,
+    "config": {
+      "heartRate": 74,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 58,
+      "isSinusArrhythmia": true,
+      "rhythmId": "sinus_arrhythmia",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Phasic speeding with inspiration and slowing with expiration.",
+      "P-P / R-R interval variation > 120 ms (cyclical pattern).",
+      "Identical upright sinus P wave preceding every QRS with constant PR interval."
+    ],
+    "criteriaAr": [
+      "تسارع تدريجي للنبض مع الشهيق وتباطؤ تدريجي مع الزفير.",
+      "اختلاف فترة R-R يتجاوز 120 مللي ثانية بنمط موجي متكرر.",
+      "موجة P جيبية متطابقة قبل كل QRS وفترة PR ثابتة تماماً."
+    ],
+    "pathophysiologyEn": "Inspiration stretches intrathoracic baroreceptors and inhibits vagal outflow (Bainbridge reflex), increasing SA firing rate; expiration restores vagal tone.",
+    "pathophysiologyAr": "الشهيق يثبط العصب الحائر فيزداد معدل العقدة الجيبية، بينما يعيد الزفير سيطرة العصب الحائر فيتباطأ القلب (دليل على قلب شاب سليم!).",
+    "causesEn": "Normal physiological variant in children, teenagers, and healthy young adults.",
+    "causesAr": "تغير فسيولوجي طبيعي 100% في الأطفال والشباب الأصحاء.",
+    "managementEn": "Reassurance only! No pathology or treatment needed.",
+    "managementAr": "طمأنة المريض فقط — حالة طبيعية سليمة تماماً ولا تحتاج أي دواء."
+  },
+  {
+    "id": "pac_frequent",
+    "nameEn": "Frequent Premature Atrial Contractions (PACs)",
+    "nameAr": "الانقباضات الأذينية المبكرة المتكررة (PACs)",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم فوق البطينية",
+    "heartRate": 82,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 82,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 60,
+      "isPac": true,
+      "rhythmId": "pac",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Early beat occurring sooner than expected with an abnormal premature P' wave.",
+      "QRS following the PAC is narrow (unlike PVCs!), unless aberrantly conducted.",
+      "Followed by an INCOMPLETE (non-compensatory) pause resetting the SA node."
+    ],
+    "criteriaAr": [
+      "ضربة مبكرة عن موعدها الطبيعي تسبقها موجة P مختلفة الشكل (P').",
+      "مركب QRS بعد الضربة ضيق طبيعي (عكس الضربة البطينية PVC العريضة).",
+      "يتبعها وقفة غير تعويضية كاملة (Incomplete Pause) لأنها تعيد ضبط العقدة الجيبية."
+    ],
+    "pathophysiologyEn": "An irritable ectopic atrial focus depolarizes before the next scheduled SA impulse, capturing the ventricles early via the normal His-Purkinje system.",
+    "pathophysiologyAr": "تسبق بؤرة أذينية متهيجة العقدة الجيبية وتنتقل كهرباؤها عبر المسار الطبيعي للبطين فينتج مركب QRS ضيق مبكر.",
+    "causesEn": "Caffeine, stress, sleep deprivation, alcohol, COPD, hyperthyroidism, electrolyte imbalance.",
+    "causesAr": "الكافيين، التوتر وقلة النوم، السدة الرئوية، فرط نشاط الغدة الدرقية، واضطراب الأملاح.",
+    "managementEn": "Usually benign; reduce stimulants (caffeine/nicotine), correct electrolytes, treat underlying hypoxia or anxiety.",
+    "managementAr": "حميدة غالباً؛ تقليل المنبهات وتنظيم النوم وعلاج أي نقص أكسجين أو اضطراب أملاح."
+  },
+  {
+    "id": "rae_p_pulmonale",
+    "nameEn": "Right Atrial Enlargement (P-Pulmonale / COPD)",
+    "nameAr": "تضخم الأذين الأيمن (P-Pulmonale — رئوي)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "الأمراض الهيكلية والتامور",
+    "heartRate": 96,
+    "axisDegrees": 105,
+    "config": {
+      "heartRate": 96,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "pAmp": 0.32,
+      "rAmp": 1.15,
+      "axisDegrees": 105,
+      "isPPulmonale": true,
+      "isRvh": true,
+      "rhythmId": "p_pulmonale",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Tall, peaked ('Gothic arch') P waves > 2.5 mm (0.25 mV) in inferior leads II, III, aVF.",
+      "Prominent initial positive P-wave deflection > 1.5 mm in V1.",
+      "Normal P duration (< 120 ms), frequently paired with Right Axis Deviation and RVH in COPD."
+    ],
+    "criteriaAr": [
+      "موجة P طويلة ومدببة (> 2.5 مم) في الوصلات السفلية II وIII وaVF.",
+      "بداية موجبة مرتفعة لموجة P في V1 (> 1.5 مم).",
+      "مدة موجة P طبيعية (< 120 ms) وغالباً تصاحبها ضخامة بطين أيمن وانحراف محور أيمن في مرضى الصدر."
+    ],
+    "pathophysiologyEn": "Chronic pulmonary hypertension increases RV and RA pressure load, causing RA hypertrophy that amplifies the early anterior-inferior atrial vector.",
+    "pathophysiologyAr": "ارتفاع ضغط الشريان الرئوي المزمن يضخم الأذين الأيمن، فيزداد ارتفاع الجزء الأول الأمامي السفلي من موجة P.",
+    "causesEn": "COPD (Cor Pulmonale), severe pulmonary hypertension, tricuspid stenosis, pulmonary stenosis, congenital heart disease.",
+    "causesAr": "مرض الانسداد الرئوي المزمن (COPD)، ارتفاع الضغط الرئوي، وتضيق الصمام الثلاثي أو الرئوي.",
+    "managementEn": "Optimize COPD/hypoxia therapy (long-term O2 if PaO2 low, bronchodilators) and evaluate RV function by echocardiography.",
+    "managementAr": "تحسين علاج الصدر والأكسجين وتقييم البطين الأيمن وضغط الشريان الرئوي بالإيكو."
+  },
+  {
+    "id": "lae_p_mitrale",
+    "nameEn": "Left Atrial Enlargement (P-Mitrale)",
+    "nameAr": "تضخم الأذين الأيسر (P-Mitrale)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "الأمراض الهيكلية والتامور",
+    "heartRate": 78,
+    "axisDegrees": 25,
+    "config": {
+      "heartRate": 78,
+      "prInterval": 0.18,
+      "qrsDuration": 0.088,
+      "pAmp": 0.23,
+      "rAmp": 1.38,
+      "axisDegrees": 25,
+      "isPMitrale": true,
+      "isLvh": true,
+      "rhythmId": "p_mitrale",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Wide, double-peaked ('M-shaped / bifid') P wave in Lead II with duration >= 120 ms and inter-peak notch >= 40 ms.",
+      "Deep, wide negative terminal P deflection in Lead V1 (Morris index: depth >= 1 mm and duration >= 40 ms).",
+      "Predisposes strongly to Atrial Fibrillation and atrial thrombus."
+    ],
+    "criteriaAr": [
+      "موجة P عريضة (>= 120 ms) ذات قمتين بشكل حرف M في الوصلة II.",
+      "انخفاض خلفي عميق وعريض في نهاية موجة P بالوصلة V1 (علامة موريس).",
+      "مؤشر قوي لاحتمالية تطور الرجفان الأذيني مستقبلاً."
+    ],
+    "pathophysiologyEn": "Left atrial pressure/volume overload prolongs left atrial depolarization (late posterior-leftward phase), widening the P wave and creating the characteristic M-notch.",
+    "pathophysiologyAr": "توسّع وتضخم الأذين الأيسر يؤخر إزالة استقطابه الخلفية اليسرى فتتشكل قمتان واضحتان مع هبوط خلفي في V1.",
+    "causesEn": "Mitral stenosis ('P-mitrale'), mitral regurgitation, systemic hypertension, aortic stenosis, LV diastolic dysfunction.",
+    "causesAr": "تضيق أو ارتجاع الصمام الميترالي، ارتفاع ضغط الدم المزمن، وتضيق الصمام الأورطي.",
+    "managementEn": "Echocardiogram for valve/LV assessment; control blood pressure and screen carefully for paroxysmal AFib.",
+    "managementAr": "عمل إيكو لتقييم الصمام الميترالي والبطين الأيسر مع ضبط الضغط ومراقبة احتمالية الرجفان الأذيني."
+  },
+  {
+    "id": "rv_infarction",
+    "nameEn": "Acute Right Ventricular MI (+V4R Elevation)",
+    "nameAr": "احتشاء البطين الأيمن الحاد (+ارتفاع V4R)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 68,
+    "axisDegrees": 108,
+    "config": {
+      "heartRate": 68,
+      "prInterval": 0.17,
+      "qrsDuration": 0.09,
+      "stShift": 0.42,
+      "axisDegrees": 108,
+      "stemiLocation": "rv_mi",
+      "coronaryVessel": "prox_rca",
+      "miPhase": "acute",
+      "isRvMi": true,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Inferior STEMI (ST elevation III > II) + simultaneous ST elevation in V1 & Right-sided lead V4R >= 1 mm!",
+      "Clinical triad: Hypotension + Clear lung fields + Elevated JVP (Kussmaul sign).",
+      "Switch monitor layout to '3x4 + Right (V4R)' to inspect V4R elevation directly!"
+    ],
+    "criteriaAr": [
+      "جلطة سفلية (ارتفاع ST في III > II) مصحوبة بارتفاع ST في V1 وفي الوصلة اليمينية V4R!",
+      "الثلاثي السريري الخطير: هبوط ضغط + رئة صافية تماماً + احتقان أوردة الرقبة (JVP).",
+      "جرّب تخطيط الوصلات اليمينية (3x4 + Right V4R) لرؤية ارتفاع V4R مباشرة!"
+    ],
+    "pathophysiologyEn": "Proximal RCA occlusion before the RV marginal branch starves both the inferior LV wall and the thin-walled RV, making cardiac output strictly preload-dependent.",
+    "pathophysiologyAr": "انسداد الشريان التاجي الأيمن القريب يقطع التروية عن الجدار السفلي والبطين الأيمن، فيصبح الضخ معتمداً كلياً على السوائل الوريدية.",
+    "causesEn": "Proximal Right Coronary Artery (RCA) thrombotic occlusion.",
+    "causesAr": "انسداد حاد في الجزء القريب من الشريان التاجي الأيمن (Proximal RCA).",
+    "managementEn": "URGENT PCI + IV Normal Saline fluid boluses! STRICTLY CONTRAINDICATED: Nitroglycerin, Morphine, and Diuretics (cause catastrophic preload crash & shock)!",
+    "managementAr": "قسطرة عاجلة مع محاليل وريدية (IV Fluids)! تحذير قاتل: ممنوع النيتروجلسرين والمدرات تماماً لأنها تسبب انهياراً كارثياً في الضغط!"
+  },
+  {
+    "id": "south_african_flag",
+    "nameEn": "South African Flag Sign (High Lateral / D1 OMI)",
+    "nameAr": "علامة علم جنوب إفريقيا (انسداد D1 الحاد)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 94,
+    "axisDegrees": -20,
+    "config": {
+      "heartRate": 94,
+      "prInterval": 0.16,
+      "qrsDuration": 0.088,
+      "stShift": 0.36,
+      "axisDegrees": -20,
+      "coronaryVessel": "d1",
+      "miPhase": "acute",
+      "isSouthAfricanFlag": true,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "ST elevation strictly in leads I, aVL, and V2!",
+      "Marked reciprocal ST depression in Lead III (forming the South African flag diagonal on 3x4 grid).",
+      "Classic subtle STEMI equivalent of First Diagonal (D1) occlusion — often missed!"
+    ],
+    "criteriaAr": [
+      "ارتفاع ST في الوصلات: I وaVL وV2 معاً!",
+      "انخفاض ST عكسي واضح في الوصلة III (يرسم مع الوصلات المرفوعة شكل علم جنوب إفريقيا على صفحة 3x4!).",
+      "علامة خفية شهيرة لانسداد الشريان القُطري الأول D1 كثيراً ما تُغفَل."
+    ],
+    "pathophysiologyEn": "Occlusion of the First Diagonal branch (D1) of the LAD injures the high anterolateral wall, projecting ST elevation toward I, aVL, and V2 while depressing III.",
+    "pathophysiologyAr": "انسداد الفرع القطري الأول من LAD يصيب الجدار الأمامي الجانبي العلوي الموجّه نحو I وaVL وV2.",
+    "causesEn": "Acute occlusion of First Diagonal branch (D1) of the LAD or high OM branch.",
+    "causesAr": "جلطة حادة في الفرع القطري الأول D1 للشريان التاجي الأيسر الأمامي.",
+    "managementEn": "Activate Code STEMI / emergent coronary angiography immediately even if V3-V6 lack ST elevation.",
+    "managementAr": "تفعيل كود القسطرة الطارئة فوراً باعتبارها جلطة مكتملة مكافئة لـ STEMI."
+  },
+  {
+    "id": "aslanger_pattern",
+    "nameEn": "Aslanger Pattern (Inferior OMI + MVD)",
+    "nameAr": "نمط أسلنجر (احتشاء سفلي + عدة شرايين)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 98,
+    "axisDegrees": 70,
+    "config": {
+      "heartRate": 98,
+      "prInterval": 0.16,
+      "qrsDuration": 0.09,
+      "stShift": 0.34,
+      "axisDegrees": 70,
+      "coronaryVessel": "dist_rca",
+      "miPhase": "acute",
+      "isAslanger": true,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "ST elevation isolated to Lead III ONLY among the inferior leads (NOT II or aVF!).",
+      "Concomitant ST depression in V4-V6 (with positive/terminal T wave).",
+      "ST elevation in aVR >= V1 (indicates acute inferior OMI superimposed on multivessel ischemia)."
+    ],
+    "criteriaAr": [
+      "ارتفاع ST في الوصلة III وحدها فقط من الوصلات السفلية (بدون II أو aVF!).",
+      "انخفاض ST متزامن في V4-V6 مع استمرار ارتفاع aVR أكبر من أو يساوي V1.",
+      "علامة حديثة خطيرة تدل على انسداد حاد في شريان سفلي مع تضيق متعدد الشرايين."
+    ],
+    "pathophysiologyEn": "The rightward-inferior injury vector of acute inferior OMI cancels partially with the leftward-posterior subendocardial vector of multivessel disease, leaving only III and aVR elevated.",
+    "pathophysiologyAr": "محصلة الجلطة السفلية مع نقص التروية العام تلغي بعضها البعض في II وaVF فتبقى علامة الارتفاع واضحة فقط في III وaVR.",
+    "causesEn": "Acute LCx/RCA occlusion with concomitant critical Left Main or multivessel CAD.",
+    "causesAr": "انسداد تاجي سفلي حاد فوق مرض شرايين متعددة حرج.",
+    "managementEn": "Emergent angiography / PCI! Do not dismiss as simple 'non-specific NSTEMI' just because II and aVF are flat.",
+    "managementAr": "قسطرة عاجلة فور التشخيص وعدم التعامل معها كمجرد NSTEMI عادي."
+  },
+  {
+    "id": "stemi_hyperacute",
+    "nameEn": "Hyperacute Anterior STEMI (Minute-Zero T Waves)",
+    "nameAr": "بداية الجلطة الحادة جداً (Hyperacute T-Waves)",
+    "categoryEn": "Acute Coronary Syndromes",
+    "categoryAr": "متلازمات الشريان التاجي الحادة",
+    "heartRate": 96,
+    "axisDegrees": 48,
+    "config": {
+      "heartRate": 96,
+      "prInterval": 0.16,
+      "qrsDuration": 0.088,
+      "stShift": 0.24,
+      "axisDegrees": 48,
+      "stemiLocation": "anterior",
+      "coronaryVessel": "mid_lad",
+      "miPhase": "hyperacute",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Giant, broad-based, symmetric hyperacute T waves in V2-V4 dwarfing the R wave - BEFORE frank ST elevation!",
+      "Seen in the first 5-30 minutes of total LAD occlusion.",
+      "Use the MI Phase selector to step through Hyperacute -> Acute -> Evolving -> Chronic!"
+    ],
+    "criteriaAr": [
+      "موجات T عملاقة وعريضة القاعدة ومتماثلة في V2-V4 تفوق موجة R - قبل ظهور ارتفاع ST الصريح!",
+      "تظهر في الدقائق الأولى لانسداد الشريان التاجي وقبل موت العضلة الكامل.",
+      "استخدم شريط MI Phase لمشاهدة تحوّلها إلى ارتفاع ST ثم موجة Q!"
+    ],
+    "pathophysiologyEn": "Immediate extracellular K+ accumulation and shortened action potential duration in ischemic epicardium create massive broad hyperacute T waves before full transmural J-shift.",
+    "pathophysiologyAr": "تراكم البوتاسيوم حول الخلايا في الدقائق الأولى لنقص التروية يولّد موجات T عملاقة متسعة قبل اكتمال ارتفاع ST.",
+    "causesEn": "Ultra-early acute coronary occlusion (Minutes 0-30 of STEMI).",
+    "causesAr": "المرحلة فائقة الحدة (أول نصف ساعة) من انسداد الشريان التاجي.",
+    "managementEn": "Treat as impending STEMI! Serial 10-min ECGs, Aspirin, Dual Antiplatelet, urgent Cardiology/Cath Lab activation.",
+    "managementAr": "أسبرين ومضادات صفائح مع إعادة تخطيط كل 10 دقائق وتجهيز القسطرة فوراً لإنقاذ عضلة القلب."
+  },
+  {
+    "id": "nstemi_subendo",
+    "nameEn": "Subendocardial Ischemia / NSTEMI",
+    "nameAr": "نقص تروية ما تحت الشغاف (NSTEMI)",
+    "categoryEn": "Ischemia & Infarction",
+    "categoryAr": "نقص التروية والاحتشاء",
+    "heartRate": 92,
+    "axisDegrees": 50,
+    "config": {
+      "heartRate": 92,
+      "prInterval": 0.16,
+      "qrsDuration": 0.086,
+      "stShift": -0.26,
+      "axisDegrees": 50,
+      "isNstemi": true,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Horizontal or downsloping ST-segment depression >= 0.5-1.0 mm across precordial/inferior leads (V3-V6, I, II).",
+      "Absence of localized convex ST elevation or pathologic Q waves.",
+      "Often paired with T-wave flattening or inversion and dynamic Troponin rise."
+    ],
+    "criteriaAr": [
+      "انخفاض أفقي أو مائل للأسفل في قطعة ST (>= 1 مم) في عدة وصلات (خصوصاً V3-V6 وI وII).",
+      "عدم وجود ارتفاع ST موضعي ولا موجات Q مرضية مكتملة.",
+      "يصاحبه ارتفاع إنزيمات القلب (Troponin) في الـ NSTEMI."
+    ],
+    "pathophysiologyEn": "Subtotal coronary stenosis starves the vulnerable inner subendocardial layer first, pulling the ST injury vector inward toward the cavity and causing surface ST depression.",
+    "pathophysiologyAr": "ضيق الشريان غير الكامل يصيب الطبقة الداخلية (Subendocardium) أولاً فيسحب تيار الإصابة للداخل مسبباً هبوط قطعة ST.",
+    "causesEn": "Non-ST elevation MI (NSTEMI), unstable angina, severe anemia, demand ischemia, aortic stenosis.",
+    "causesAr": "الذبحة الصدرية غير المستقرة، NSTEMI، الأنيميا الحادة، أو المجهود القلبي الزائد.",
+    "managementEn": "Serial Troponins & ECGs, Aspirin + P2Y12 inhibitor + Heparin anticoagulation, beta-blocker/nitrates (if no RV MI), early invasive angiography.",
+    "managementAr": "تحليل تروبونين متكرر، مضادات صفائح وهيبارين، موسعات تاجية وتقييم للقسطرة المبكرة."
+  },
+  {
+    "id": "old_anterior_mi",
+    "nameEn": "Old Anterior MI (Chronic Pathologic Q-Waves)",
+    "nameAr": "احتشاء أمامي قديم (موجات Q مزمنة)",
+    "categoryEn": "Ischemia & Infarction",
+    "categoryAr": "نقص التروية والاحتشاء",
+    "heartRate": 72,
+    "axisDegrees": 40,
+    "config": {
+      "heartRate": 72,
+      "prInterval": 0.16,
+      "qrsDuration": 0.092,
+      "stShift": 0.0,
+      "axisDegrees": 40,
+      "coronaryVessel": "mid_lad",
+      "miPhase": "chronic",
+      "isOldMi": true,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Deep, wide pathologic Q waves (>= 40 ms wide or > 25% of R wave) in V1-V4.",
+      "Loss of normal precordial R-wave progression across V1-V4.",
+      "ST segment has returned to the isoelectric baseline (distinguishes Old Scar from Acute STEMI!)."
+    ],
+    "criteriaAr": [
+      "موجات Q مرضية عميقة وعريضة (>= 40 ms أو > 25% من موجة R) في V1-V4.",
+      "غياب التدرج الطبيعي لموجة R من V1 إلى V4.",
+      "عودة قطعة ST لخط الأساس تماماً (ما يفرّق الندبة القديمة عن الجلطة الحادة!)."
+    ],
+    "pathophysiologyEn": "Electrically dead fibrotic scar tissue no longer depolarizes toward anterior leads, acting as an electrical window viewing opposite posterior vectors (deep QS) with normalized ST segment.",
+    "pathophysiologyAr": "النسيج المتليف القديم ميت كهربائياً فلا يصدر موجة R أمامية، بل يكشف الكهرباء الخلفية كـ QS عميق بدون تيار إصابة ST حاد.",
+    "causesEn": "Prior healed anterior myocardial infarction (> weeks/months old).",
+    "causesAr": "ندبة احتشاء قلب أمامي قديم ملتئم منذ أسابيع أو سنوات.",
+    "managementEn": "Compare against older ECGs! Check LV ejection fraction (Echocardiogram) and continue chronic secondary prevention (Aspirin, Statin, ACEi, Beta-blocker).",
+    "managementAr": "مقارنة مع تخطيط قديم للمريض + فحص كفاءة البطين بالإيكو + الاستمرار على أدوية الوقاية الثانوية."
+  },
+  {
+    "id": "bifascicular_block",
+    "nameEn": "Bifascicular Block (RBBB + LAFB)",
+    "nameAr": "إحصار ثنائي الحزم (RBBB + LAFB)",
+    "categoryEn": "Fascicular & Conduction Blocks",
+    "categoryAr": "إحصار الحُزَيمات والتوصيل",
+    "heartRate": 68,
+    "axisDegrees": -62,
+    "config": {
+      "heartRate": 68,
+      "prInterval": 0.17,
+      "qrsDuration": 0.135,
+      "isRbbb": true,
+      "axisDegrees": -62,
+      "rhythmId": "bifascicular",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Classic RBBB pattern: Wide QRS >= 120 ms with rsR' ('rabbit ears') in V1 and wide slurred S in I & V6.",
+      "Simultaneous Left Axis Deviation (-45 to -90 deg) from coexisting LAFB (qR in I/aVL, rS in II/III/aVF).",
+      "Indicates 2 of the 3 ventricular fascicles are blocked - high risk of progression to Complete Heart Block!"
+    ],
+    "criteriaAr": [
+      "نمط RBBB كامل: QRS عريض >= 120 ms مع rsR' في V1 وS عريضة في I وV6.",
+      "انحراف محور أيسر شديد (-62 درجة) بسبب إحصار الحزمة الأمامية اليسرى LAFB المصاحب.",
+      "معناه أن 2 من أصل 3 فروع توصيل مغلقة - إنذار قوي لاحتمال الإحصار التام عند الإغماء!"
+    ],
+    "pathophysiologyEn": "Fibrotic disease impairs both the Right Bundle Branch and Left Anterior Fascicle, forcing activation exclusively through the Left Posterior Fascicle.",
+    "pathophysiologyAr": "تليف مزدوج في الغصن الأيمن والحزمة الأمامية اليسرى يترك التوصيل البطيني معتمداً على الحزمة الخلفية اليسرى وحدها.",
+    "causesEn": "Lenegre-Lev degenerative conduction disease, anterior MI (LAD septal perfusion), aortic stenosis, cardiomyopathy.",
+    "causesAr": "تليف جهاز التوصيل المزمن، جلطة أمامية سابقة، أو ضيق الصمام الأورطي.",
+    "managementEn": "Asymptomatic chronic cases need follow-up; if paired with syncope or acute anterior MI, high risk of trifascicular block/CHB -> evaluate for Permanent Pacemaker.",
+    "managementAr": "المتابعة الدورية لو بدون أعراض؛ أما مع الإغماء أو الجلطة الأمامية الحادة فيلزم تقييم منظم ضربات القلب."
+  },
+  {
+    "id": "trifascicular_block",
+    "nameEn": "Trifascicular Pattern (RBBB + LAFB + 1st-Deg AVB)",
+    "nameAr": "إحصار ثلاثي الحزم (RBBB + LAFB + 1st AVB)",
+    "categoryEn": "Fascicular & Conduction Blocks",
+    "categoryAr": "إحصار الحُزَيمات والتوصيل",
+    "heartRate": 58,
+    "axisDegrees": -65,
+    "config": {
+      "heartRate": 58,
+      "prInterval": 0.25,
+      "qrsDuration": 0.14,
+      "isRbbb": true,
+      "axisDegrees": -65,
+      "rhythmId": "trifascicular",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Bifascicular Block (RBBB + Left Axis Deviation -45 to -90 deg) PLUS prolonged PR interval > 200 ms!",
+      "Implies delayed conduction down the sole remaining Left Posterior Fascicle or His bundle.",
+      "Red-flag precursor to intermittent 3rd-degree CHB in patients presenting with syncope."
+    ],
+    "criteriaAr": [
+      "إحصار ثنائي الحزم (RBBB + انحراف محور أيسر) مضافاً إليه استطالة PR > 200 ms!",
+      "يشير إلى تباطؤ التوصيل داخل الحزمة الثالثة والأخيرة المتبقية أو حزمة هيس.",
+      "علامة خطر عالية لحدوث إحصار قلبي تام متقطع عند مرضى الإغماء."
+    ],
+    "pathophysiologyEn": "Delay in the only surviving intraventricular pathway adds PR prolongation on top of RBBB and LAFB, signaling precarious conduction reserve.",
+    "pathophysiologyAr": "تأخر التوصيل في الفرع الثالث المتبقي يطيل فترة PR فوق إحصار الغصن الأيمن والحزمة الأمامية.",
+    "causesEn": "Severe conduction fibrosis, ischemic heart disease, post-TAVR valve replacement, hyperkalemia.",
+    "causesAr": "التليف المتقدم لعقدة وجهاز التوصيل، نقص التروية، أو ما بعد تبديل الصمام الأورطي.",
+    "managementEn": "Avoid AV-nodal/His blockers if unstable; monitor on telemetry and refer to Electrophysiology for pacemaker if symptomatic syncope occurs.",
+    "managementAr": "تجنب مثبطات التوصيل ومراقبة المريض مع استشارة كهروفسيولوجيا القلب لتركيب منظم إذا صاحبه إغماء."
+  },
+  {
+    "id": "ddd_pacemaker",
+    "nameEn": "Dual-Chamber Paced Rhythm (DDD Pacemaker)",
+    "nameAr": "منظم ضربات ثنائي الغرف (DDD Pacemaker)",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 72,
+    "axisDegrees": -45,
+    "config": {
+      "heartRate": 72,
+      "prInterval": 0.16,
+      "qrsDuration": 0.145,
+      "pAmp": 0.16,
+      "axisDegrees": -45,
+      "isLbbb": true,
+      "pacerMode": "ddd",
+      "pacerRate": 72,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Two sharp electronic pacing spikes per beat: Spike #1 precedes P wave (atrial pacing) + Spike #2 precedes QRS (ventricular pacing)!",
+      "Maintains physiological AV synchrony ('Atrial Kick' preserved) at fixed AV delay.",
+      "RV apex lead pacing creates a wide LBBB-like QRS morphology."
+    ],
+    "criteriaAr": [
+      "إشارتان كهربائيتان (Dual Pacing Spikes) لكل ضربة: سبايك قبل P ثم سبايك قبل QRS!",
+      "يحافظ على التزامن الأذيني البطيني الطبيعي (AV Synchrony) بتأخير AV مضبوط.",
+      "موقع السلك في قمة البطين الأيمن ينتج شكل QRS عريض يشبه LBBB."
+    ],
+    "pathophysiologyEn": "Leads implanted in both the Right Atrium and Right Ventricle fire sequentially to restore both atrial kick and reliable ventricular contraction.",
+    "pathophysiologyAr": "سلك في الأذين الأيمن وآخر في البطين الأيمن ينسقان الانقباض الأذيني متبوعاً بالبطيني.",
+    "causesEn": "Sick Sinus Syndrome combined with AV Block or 3rd-Degree Heart Block.",
+    "causesAr": "ضعف العقدة الجيبية المصحوب بإحصار أذيني بطيني تام.",
+    "managementEn": "Normal functioning dual-chamber pacemaker; verify capture after every spike and apply Sgarbossa criteria if acute chest pain is present.",
+    "managementAr": "عمل سليم للمنظم الثنائي؛ تأكد دائماً من استجابة موجة P وQRS بعد كل سبايك."
+  },
+  {
+    "id": "aai_pacemaker",
+    "nameEn": "Atrial-Paced Rhythm (AAI Pacemaker)",
+    "nameAr": "منظم ضربات أذيني فقط (AAI Pacemaker)",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 70,
+    "axisDegrees": 55,
+    "config": {
+      "heartRate": 70,
+      "prInterval": 0.17,
+      "qrsDuration": 0.086,
+      "pAmp": 0.18,
+      "axisDegrees": 55,
+      "pacerMode": "aai",
+      "pacerRate": 70,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Single sharp pacing spike immediately BEFORE the P wave ONLY!",
+      "Normal PR interval conducts intrinsically down the patient's healthy AV node.",
+      "Produces a NARROW native QRS complex (no ventricular spike!)."
+    ],
+    "criteriaAr": [
+      "شوكة كهربائية واحدة (Spike) قبل موجة P فقط بدون أي سبايك قبل QRS!",
+      "تنتقل النبضة طبيعياً عبر العقدة الأذينية البطينية السليمة للمريض.",
+      "مركب QRS يظل ضيقاً وطبيعياً تماماً!"
+    ],
+    "pathophysiologyEn": "Single atrial lead stimulates the right atrium when SA node rate drops below the lower rate limit, relying on intact AV conduction.",
+    "pathophysiologyAr": "سلك أذيني واحد ينبّه الأذين عند تباطؤ العقدة الجيبية معتمداً على سلامة العقدة AV في التوصيل للبطين.",
+    "causesEn": "Isolated Sick Sinus Syndrome (Sinus Bradycardia/Pause) with intact AV nodal conduction.",
+    "causesAr": "ضعف العقدة الجيبية المعزول مع سلامة توصيل العقدة AV.",
+    "managementEn": "Appropriate atrial capture; monitor periodically in case AV nodal block develops later.",
+    "managementAr": "أداء سليم؛ متابعة دورية للتأكد من استمرار سلامة العقدة الأذينية البطينية."
+  },
+  {
+    "id": "pacer_fail_capture",
+    "nameEn": "Pacemaker Failure to Capture (Emergency!)",
+    "nameAr": "فشل التقاط منظم الضربات (طوارئ خطيرة!)",
+    "categoryEn": "Conduction Blocks",
+    "categoryAr": "إحصارات التوصيل",
+    "heartRate": 68,
+    "axisDegrees": -45,
+    "config": {
+      "heartRate": 68,
+      "prInterval": 0.16,
+      "qrsDuration": 0.145,
+      "pAmp": 0.0,
+      "axisDegrees": -45,
+      "isLbbb": true,
+      "pacerMode": "vvi",
+      "pacerFailureMode": "fail_capture",
+      "pacerRate": 68,
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Vertical pacemaker spikes appear regularly on the baseline WITHOUT a following QRS complex or T wave!",
+      "Long bradycardic pauses wherever pacing fails to depolarize the myocardium.",
+      "Life-threatening loss of cardiac output in pacemaker-dependent patients!"
+    ],
+    "criteriaAr": [
+      "ظهور شوكة المنظم الكهربائية (Pacer Spike) على خط الأساس بدون موجة QRS بعدها!",
+      "توقفات خطيرة في النبض كلما فشل السلك في تحفيز عضلة البطين.",
+      "طوارئ حرجة إذا كان المريض معتمداً كلياً على المنظم!"
+    ],
+    "pathophysiologyEn": "Lead dislodgement, exit block, severe hyperkalemia, acidosis, or battery depletion prevents the pacing impulse from reaching myocardial capture threshold.",
+    "pathophysiologyAr": "انفصال السلك أو ارتفاع عتبة الاستجابة بسبب البوتاسيوم أو الحماض يمنع الشوكة الكهربائية من تحفيز البطين.",
+    "causesEn": "Lead fracture/dislodgement, severe hyperkalemia (raises threshold!), myocardial ischemia at lead tip, battery depletion.",
+    "causesAr": "تحرك أو تلف السلك، فرط البوتاسيوم الشديد، جلطة موضع السلك، أو نفاد البطارية.",
+    "managementEn": "EMERGENCY: Check pulse! Prepare Transcutaneous Pacing immediately, treat Hyperkalemia (Ca-Gluconate), increase pacemaker output, urgent Cardiology/EP lead revision.",
+    "managementAr": "طوارئ فورية: افحص النبض، جهّز منظم خارجي للصدر (Transcutaneous Pacing)، صحح البوتاسيوم وأعد ضبط قوة المنظم فوراً."
+  },
+  {
+    "id": "pea_arrest",
+    "nameEn": "Pulseless Electrical Activity (PEA - NO PULSE!)",
+    "nameAr": "النشاط الكهربائي عديم النبض (PEA - توقف قلب!)",
+    "categoryEn": "Ventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم البطينية",
+    "heartRate": 54,
+    "axisDegrees": 65,
+    "config": {
+      "heartRate": 54,
+      "prInterval": 0.17,
+      "qrsDuration": 0.095,
+      "pAmp": 0.16,
+      "rAmp": 0.95,
+      "axisDegrees": 65,
+      "rhythmId": "pea_arrest",
+      "hasPulse": false
+    },
+    "criteriaEn": [
+      "Organized ECG electrical rhythm is visible on the monitor, BUT the patient has ZERO palpable pulse and FLAT SpO2 Pleth / ABP lines!",
+      "NON-SHOCKABLE cardiac arrest rhythm (just like Asystole)!",
+      "Open Emergency & ER Resus tab to see how SpO2 Pleth + ABP expose PEA immediately!"
+    ],
+    "criteriaAr": [
+      "يظهر تخطيط كهربائي منظم على الشاشة، لكن المريض بلا نبض نهائياً وخط النبض/الضغط مسطّح (Flat Pleth)!",
+      "إيقاع توقف قلب غير قابل للصدمة الكهربائية (NON-SHOCKABLE)!",
+      "تتضاعف أهميتها عند مراقبة خط النبض SpO2 والضغط في قسم الطوارئ!"
+    ],
+    "pathophysiologyEn": "Electromechanical dissociation: electrical depolarization persists without effective mechanical contraction (due to H's & T's like tamponade, massive PE, hypovolemia, tension pneumothorax).",
+    "pathophysiologyAr": "انفصال كهربائي ميكانيكي؛ الشرارة الكهربائية مستمرة لكن القلب عاجز عن الضخ بسبب نزيف حاد أو انصمام رئوي أو استرواح صدري ضاغط أو دكاك قلبي.",
+    "causesEn": "5 H's (Hypovolemia, Hypoxia, H+ acidosis, Hypo/HyperK, Hypothermia) & 5 T's (Tension PTX, Tamponade, Toxins, Thrombosis Pulmonary/Coronary).",
+    "causesAr": "الأسباب القابلة للعكس (5 H's & 5 T's): نقص السوائل الحاد، نقص الأكسجين، البوتاسيوم، الدكاك القلبي، الاسترواح الضاغط، والجلطة الرئوية.",
+    "managementEn": "DO NOT DEFIBRILLATE! Start immediate high-quality CPR + Epinephrine 1 mg IV q3-5min and aggressively reverse the H's & T's!",
+    "managementAr": "ممنوع الصدمة الكهربائية! ابدأ إنعاش CPR فوراً + أدرينالين 1 ملجم كل 3-5 دقائق وعالج السبب القابل للإنقاذ فوراً."
+  },
+  {
+    "id": "tca_toxicity",
+    "nameEn": "TCA Overdose (Terminal R in aVR + Wide QRS)",
+    "nameAr": "تسمم مضادات الاكتئاب (TCA: R في aVR + QRS عريض)",
+    "categoryEn": "Electrolytes & Drugs",
+    "categoryAr": "الأدوية واضطرابات الأملاح",
+    "heartRate": 118,
+    "axisDegrees": 132,
+    "config": {
+      "heartRate": 118,
+      "prInterval": 0.17,
+      "qrsDuration": 0.145,
+      "pAmp": 0.14,
+      "rAmp": 1.1,
+      "axisDegrees": 132,
+      "isTca": true,
+      "rhythmId": "tca_tox",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Sinus tachycardia + Wide QRS > 100 ms (high risk of seizures/arrhythmia at QRS >= 100-160 ms!).",
+      "Prominent terminal R wave in aVR >= 3 mm AND R/S ratio in aVR > 0.7!",
+      "Rightward terminal QRS axis shift (120-270 deg) from fast Na+-channel blockade."
+    ],
+    "criteriaAr": [
+      "تسارع جيبي مع اتساع QRS > 100 ms (خطر التشنجات والرجفان البطيني!).",
+      "موجة R واضحة في نهاية QRS في الوصلة aVR (> 3 مم) ونسبة R/S > 0.7!",
+      "انحراف محور يميني طرفي بسبب غلق قنوات الصوديوم السريعة."
+    ],
+    "pathophysiologyEn": "Tricyclic antidepressants block fast myocardial Na+ channels (most notably slowing the rightward-superior basal/RV His-Purkinje system), producing a tall terminal R wave in aVR.",
+    "pathophysiologyAr": "مضادات الاكتئاب ثلاثية الحلقات تغلق قنوات الصوديوم وتؤخر توصيل الجانب الأيمن فتظهر موجة R عالية مميزة في aVR.",
+    "causesEn": "Amitriptyline, nortriptyline, imipramine overdose (or other sodium-channel blocker toxicity).",
+    "causesAr": "جرعة زائدة من أميتريبتيلين أو مثيلاتها من مثبطات قنوات الصوديوم.",
+    "managementEn": "ANTIDOTE: Immediate IV Sodium Bicarbonate boluses (1-2 mEq/kg) to narrow QRS and raise serum pH (target 7.50-7.55); avoid Class Ia/Ic antiarrhythmics!",
+    "managementAr": "الترياق الفوري: بيكربونات الصوديوم بالوريد (IV NaHCO3) لتضييق QRS وتقليل السمية + منع التشنجات بالبنزوديازيبينات."
+  },
+  {
+    "id": "hypocalcemia",
+    "nameEn": "Severe Hypocalcemia (Prolonged Flat ST / Long QTc)",
+    "nameAr": "نقص كالسيوم الدم الشديد (استطالة ST وQTc)",
+    "categoryEn": "Electrolytes & Drugs",
+    "categoryAr": "الأدوية واضطرابات الأملاح",
+    "heartRate": 74,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 74,
+      "prInterval": 0.16,
+      "qrsDuration": 0.086,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "tAmp": 0.3,
+      "axisDegrees": 60,
+      "serumCa": 6.4,
+      "isHypocalcemia": true,
+      "rhythmId": "hypocalcemia",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Markedly prolonged QTc interval (> 500 ms) caused specifically by lengthening of the FLAT ST segment!",
+      "T-wave morphology itself stays fairly normal and upright (unlike Hypokalemia's U waves).",
+      "Can trigger Torsades de Pointes if left uncorrected."
+    ],
+    "criteriaAr": [
+      "استطالة واضحة في QTc (> 500 ms) ناتجة تحديداً عن طول قطعة ST المسطحة!",
+      "تبقى موجة T نفسها قصيرة وطبيعية الشكل نسبياً (على عكس نقص البوتاسيوم الذي يظهر موجة U).",
+      "قد تسبب اضطراب تورساد دي بوانت لو لم تُعالج."
+    ],
+    "pathophysiologyEn": "Low extracellular Ca2+ reduces inward Ca2+ current during Phase 2, prolonging the action potential plateau and stretching the flat ST segment on the surface ECG.",
+    "pathophysiologyAr": "نقص الكالسيوم يطيل مرحلة الهضبة (Phase 2) لجهد الفعل فيمتد الخط المستوي لقطعة ST دون تشويه موجة T.",
+    "causesEn": "Post-thyroidectomy/parathyroidectomy hypoparathyroidism, acute pancreatitis, massive citrate blood transfusion, vitamin D deficiency, CKD.",
+    "causesAr": "استئصال الغدة الدرقية/الجار درقية، التهاب البنكرياس الحاد، نقل الدم الكثيف، أو الفشل الكلوي.",
+    "managementEn": "Symptomatic / QTc > 500 ms: IV Calcium Gluconate (slow push with ECG monitoring) + check & correct serum Magnesium.",
+    "managementAr": "في الحالات الحرجة: جلوكونات الكالسيوم بالوريد ببطء مع مراقبة القلب وفحص وتصحيح المغنيسيوم."
+  },
+  {
+    "id": "hocm",
+    "nameEn": "Hypertrophic Obstructive Cardiomyopathy (HOCM - Dagger Q)",
+    "nameAr": "اعتلال القلب الضخامي الانسدادي (HOCM - موجات Q خنجرية)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "الأمراض الهيكلية والتامور",
+    "heartRate": 76,
+    "axisDegrees": 15,
+    "config": {
+      "heartRate": 76,
+      "prInterval": 0.16,
+      "qrsDuration": 0.095,
+      "qAmp": -0.45,
+      "rAmp": 1.65,
+      "tAmp": 0.3,
+      "axisDegrees": 15,
+      "isLvh": true,
+      "isHocm": true,
+      "rhythmId": "hocm",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Very narrow (< 40 ms), deep 'dagger-like' septal Q waves in lateral leads I, aVL, V5-V6 (NOT ischemia!).",
+      "High precordial LVH voltage + possible asymmetric septal hypertrophy signs.",
+      "Leading genetic cause of sudden cardiac death in young athletes!"
+    ],
+    "criteriaAr": [
+      "موجات Q خنجرية عميقة وضيقة (< 40 ms) في الوصلات الجانبية I وaVL وV5-V6 (بدون جلطة!).",
+      "ارتفاع شديد في فولتية البطين الأيسر (LVH).",
+      "السبب الوراثي الأشهر للموت القلبي المفاجئ لدى الرياضيين الشباب!"
+    ],
+    "pathophysiologyEn": "Asymmetric hypertrophy of the interventricular septum generates an exaggerated early left-to-right septal depolarization vector, carving deep narrow Q waves in lateral leads.",
+    "pathophysiologyAr": "التضخم المفرط في الحاجز البطيني يزيد قوة الموجة الحاجزية الأولى نحو اليمين فتظهر موجات Q عميقة وضيقة في الجانب الأيسر.",
+    "causesEn": "Autosomal dominant sarcomere protein mutations (MYH7, MYBPC3).",
+    "causesAr": "مرض وراثي (Autosomal Dominant) في بروتينات عضلة القلب الساركوميرية.",
+    "managementEn": "Echocardiogram + Cardiology referral; avoid intense competitive sports & vasodilators/diuretics; treat with Beta-blockers / Verapamil; ICD evaluation for SCD risk.",
+    "managementAr": "إيكو عاجل ومتابعة قلبية؛ منع الرياضة التنافسية العنيفة، وتجنب مدرات البول والموسعات، واستخدام حاصرات بيتا."
+  },
+  {
+    "id": "apical_hcm",
+    "nameEn": "Apical HCM (Yamaguchi Syndrome - Giant Negative T)",
+    "nameAr": "ضخامة قمة القلب (ياماغوتشي - موجة T سالبة عملاقة)",
+    "categoryEn": "Pericardial & Structural",
+    "categoryAr": "الأمراض الهيكلية والتامور",
+    "heartRate": 68,
+    "axisDegrees": 35,
+    "config": {
+      "heartRate": 68,
+      "prInterval": 0.16,
+      "qrsDuration": 0.095,
+      "rAmp": 1.7,
+      "tAmp": -0.95,
+      "axisDegrees": 35,
+      "isLvh": true,
+      "isApicalHcm": true,
+      "rhythmId": "apical_hcm",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Giant, deep symmetric inverted T waves (> 10 mm / 1.0 mV!) maximally across precordial leads V3-V6.",
+      "Marked precordial QRS R-wave voltage (LVH) in V3-V5.",
+      "Often mimics Wellens Syndrome or acute ischemia - Echocardiogram shows 'Ace of Spades' LV apex!"
+    ],
+    "criteriaAr": [
+      "موجات T مقلوبة عملاقة (> 10 مم / 1 ملم فولت!) في الوصلات الصدرية V3-V6.",
+      "فولتية ضخمة لموجات R في منتصف الصدر (LVH).",
+      "تُختلط أحياناً مع متلازمة ويلنز؛ الإيكو يُظهر تضخم قمة القلب بشكل ورق الكوتشينة (Ace of Spades)."
+    ],
+    "pathophysiologyEn": "Hypertrophied apical myocardium reverses apex-to-base repolarization gradients intensely without coronary obstruction.",
+    "pathophysiologyAr": "تضخم عضلة قمة القلب يعكس تدرج إعادة الاستقطاب بشدة دون انسداد في الشرايين التاجية.",
+    "causesEn": "Apical variant of Hypertrophic Cardiomyopathy (Yamaguchi syndrome).",
+    "causesAr": "النوع القمّي من اعتلال عضلة القلب الضخامي (متلازمة ياماغوتشي).",
+    "managementEn": "Rule out ACS clinically & with Troponin if chest pain exists; confirm with Contrast Echo / Cardiac MRI and refer to Cardiology.",
+    "managementAr": "استبعاد الجلطة الحادة سريرياً وبالتروبونين عند وجود ألم، وتأكيد التشخيص بالإيكو أو الرنين المغناطيسي للقلب."
+  },
+  {
+    "id": "ashman_afib",
+    "nameEn": "Ashman Phenomenon in AFib (Long-Short Aberrancy)",
+    "nameAr": "ظاهرة أشمان في الرجفان الأذيني (تشابه كاذب مع PVC)",
+    "categoryEn": "Supraventricular Arrhythmias",
+    "categoryAr": "اضطرابات النظم فوق البطينية",
+    "heartRate": 106,
+    "axisDegrees": 55,
+    "config": {
+      "heartRate": 106,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "pAmp": 0.0,
+      "rAmp": 1.25,
+      "axisDegrees": 55,
+      "isAfib": true,
+      "isAshman": true,
+      "rhythmId": "ashman",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Background Atrial Fibrillation (irregular R-R, absent P waves) with occasional single or grouped wide beats.",
+      "The wide beat ALWAYS follows a LONG R-R cycle followed immediately by a SHORT R-R cycle ('Long-Short rule')!",
+      "Wide beat classically has RBBB morphology in V1 (because Right Bundle has longer refractory period) - do NOT mistreat as PVC!"
+    ],
+    "criteriaAr": [
+      "خلفية رجفان أذيني غير منتظم مع ظهور ضربة عريضة فجائية.",
+      "الضربة العريضة تأتي دائماً بعد دورة R-R طويلة يليها فوراً دورة R-R قصيرة (قاعدة Long-Short)!",
+      "غالباً تأخذ شكل RBBB في V1 ولا تليها وقفة تعويضية - وليست ضربة بطينية خطيرة (PVC)!"
+    ],
+    "pathophysiologyEn": "Because refractory period lengthens after a long R-R pause, the sudden early beat arrives while the Right Bundle Branch is still refractory and conducts aberrantly.",
+    "pathophysiologyAr": "فترة جمود الغصن الأيمن تطول بعد الدورة الطويلة، فتصل النبضة السريعة التالية والغصن الأيمن ما زال مغلقاً فتمر بانحراف عريض يشبه RBBB.",
+    "causesEn": "Rate-related aberrant supraventricular conduction during AFib (most common), atrial flutter, or PACs.",
+    "causesAr": "انحراف توصيل طبيعي مرتبط بتذبذب السرعة في الرجفان الأذيني.",
+    "managementEn": "No ventricular antiarrhythmics (Lidocaine/Amiodarone) needed for Ashman beats! Manage underlying AFib rate/rhythm and anticoagulation.",
+    "managementAr": "لا يحتاج أدوية اضطراب بطيني! التركيز يكون على علاج الرجفان الأذيني ومضادات التجلط فقط."
+  },
+  {
+    "id": "tremor_artifact",
+    "nameEn": "Muscle Tremor / 60Hz Artifact (Pseudo-VTach Trap!)",
+    "nameAr": "خدعة ارتعاش العضلات / التداخل (Pseudo-VTach!)",
+    "categoryEn": "Technical Artifacts & Pitfalls",
+    "categoryAr": "الأخطاء الفنية والخدع البصرية",
+    "heartRate": 75,
+    "axisDegrees": 60,
+    "config": {
+      "heartRate": 75,
+      "prInterval": 0.16,
+      "qrsDuration": 0.085,
+      "pAmp": 0.18,
+      "rAmp": 1.25,
+      "axisDegrees": 60,
+      "artifactTremor": 0.72,
+      "rhythmId": "tremor_artifact",
+      "hasPulse": true
+    },
+    "criteriaEn": [
+      "Rapid 5-8 Hz sawtooth/chaotic oscillations mimicking VTach, VFib, or Atrial Flutter!",
+      "KEY CLUE: Look closely - normal regular native QRS peaks ('marching right through' at regular intervals) are hidden inside the tremor!",
+      "Use the Caliper tool to march out the hidden normal R waves!"
+    ],
+    "criteriaAr": [
+      "تذبذب سريع منتظم يشبه إلى حد التطابق تسارع البطين (VT) أو الرفرفة الأذينية!",
+      "المفتاح القاطع: لو قست بالفرجار (Caliper) هتلاقي مركبات QRS الطبيعية ماشية بانتظام تام وسط التشويش!",
+      "الخلط هنا قد يؤدي لصدم المريض كهربائياً أو إعطائه أدوية خطيرة وهو سليم!"
+    ],
+    "pathophysiologyEn": "Parkinsonian resting tremor, shivering, or loose skin electrodes induce rhythmic skeletal muscle EMG potentials onto limb leads while normal cardiac beats march calmly underneath.",
+    "pathophysiologyAr": "رعشة العضلات (مثل الشلل الرعاش أو البرد) تضع إشارة عضلية على الأقطاب بينما ينبض القلب بانتظام وهدوء تحت التشويش.",
+    "causesEn": "Parkinson disease resting tremor, shivering hypothermia, anxiety, poor electrode skin contact, AC 60Hz power interference.",
+    "causesAr": "رعشة مرض باركنسون، الارتجاف من البرد، ضعف لصق الأقطاب، أو تداخل كهرباء الغرفة.",
+    "managementEn": "CHECK THE PATIENT & PULSE FIRST! Calm patient, warm blankets, move limb electrodes closer to torso, re-prep skin, and repeat ECG before giving any antiarrhythmic!",
+    "managementAr": "افحص المريض ونبضه أولاً! أعد تثبيت الأقطاب على الجذع وتأكد من الإيقاع الحقيقي بالفرجار قبل أي دواء أو صدمة."
+  }
+]

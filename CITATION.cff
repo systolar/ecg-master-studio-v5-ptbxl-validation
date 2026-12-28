@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use ECG Master Studio v5.0, the empirical Kors thoracic projection matrix, or this PTB-XL validation suite, please cite both this software repository and the associated manuscript."
+title: "ECG Master Studio v5.0 — PTB-XL Validation & Reproducibility Suite"
+type: software
+version: "5.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/systolar/ecg-master-studio-v5-ptbxl-validation"
+authors:
+  - family-names: Ahmed
+    given-names: Mostafa
+    affiliation: "Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt"
+    orcid: "https://orcid.org/0009-0006-1278-4692"
+    email: "mostafaahmedmostafa533_med26@bsnu.edu.eg"
+keywords:
+  - electrocardiography
+  - 12-lead ECG
+  - vectorcardiography
+  - Kors regression matrix
+  - biophysical ECG synthesis
+  - atrial fibrillation
+  - PTB-XL
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Physics-Constrained 3D Vectorcardiographic Synthesis of 12-Lead Electrocardiograms: Empirical Kors Thoracic Calibration, Dual-Pacemaker Arrhythmia Modeling, and Leakage-Free Validation Against PTB-XL"
+  authors:
+    - family-names: Ahmed
+      given-names: Mostafa
+      affiliation: "Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt"
+      orcid: "https://orcid.org/0009-0006-1278-4692"
+      email: "mostafaahmedmostafa533_med26@bsnu.edu.eg"
+  year: 2026
+  status: submitted
+  notes: "Leakage-free validation against PhysioNet PTB-XL v1.0.3 (DOI: 10.13026/kfzx-aw45)."

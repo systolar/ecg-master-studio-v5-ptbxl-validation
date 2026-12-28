@@ -1,0 +1,36 @@
+No,Domain,App_Case_ID,PTBXL_Cohort,Condition,Fold10_N,r_v41,r_v42,r_v50,Delta_r,RMSE_v41_mV,RMSE_v42_mV,RMSE_v50_mV
+1,Rhythm,nsr,PURE_NORM,Normal Sinus Rhythm,655,0.8336,0.8887,0.9742,0.1407,0.0909,0.0676,0.0239
+2,Rhythm,sinus_bradycardia,SBRAD,Sinus Bradycardia,36,0.7825,0.8211,0.8881,0.1056,0.093,0.0729,0.0391
+3,Rhythm,sinus_tachycardia,STACH,Sinus Tachycardia,24,0.6865,0.7415,0.9611,0.2746,0.1336,0.1161,0.032
+4,Rhythm,sinus_arrhythmia,SARRH,Sinus Arrhythmia,47,0.8452,0.8963,0.9669,0.1217,0.0802,0.062,0.0325
+5,Rhythm,afib,AFIB,Atrial Fibrillation,152,0.6711,0.711,0.9181,0.247,0.118,0.1079,0.0266
+6,Rhythm,aflutter,AFLT,Atrial Flutter,7,0.4738,0.4937,0.8283,0.3545,0.2541,0.2381,0.0894
+7,Rhythm,svt_avnrt,SVT_ALL,SVT / AVNRT,5,0.4242,0.4408,0.712,0.2878,0.1957,0.1895,0.129
+8,Rhythm,pac_frequent,PAC,Frequent PACs,40,0.7365,0.7819,0.9782,0.2417,0.1049,0.0843,0.0331
+9,Conduction,av_block_1,1AVB,1st-Deg AV Block,62,0.6658,0.6839,0.9676,0.3018,0.1211,0.11,0.0287
+10,Conduction,mobitz_1,2AVB,2nd-Deg AV Block,1,0.614,0.6564,0.7741,0.16,0.1376,0.1267,0.0714
+11,Conduction,av_block_3,3AVB,3rd-Deg Complete Heart Block,2,0.4595,0.4865,0.2936,-0.1659,0.1829,0.1705,0.1965
+12,Conduction,rbbb,CRBBB_PURE,Complete RBBB,28,0.7195,0.7133,0.8883,0.1688,0.1708,0.1589,0.0414
+13,Conduction,lbbb,CLBBB,Complete LBBB,54,0.7316,0.871,0.9824,0.2508,0.2581,0.1818,0.0463
+14,Conduction,lafb,LAFB_PURE,Left Anterior Fascicular Block,141,0.6348,0.6963,0.9829,0.3481,0.1223,0.1031,0.0224
+15,Conduction,lpfb,LPFB,Left Posterior Fascicular Block,18,0.51,0.5129,0.8989,0.3888,0.1312,0.1199,0.0805
+16,Conduction,bifascicular_block,BIFASC,Bifascicular Block,14,0.7227,0.7177,0.8814,0.1587,0.1409,0.1288,0.0692
+17,Conduction,trifascicular_block,TRIFASC,Trifascicular Block,7,0.7087,0.6936,0.8668,0.1582,0.1435,0.1394,0.0862
+18,Conduction,wpw,WPW,WPW Syndrome,8,0.6352,0.6469,0.7868,0.1516,0.1642,0.1566,0.0901
+19,Hypertrophy,lvh_strain,LVH,LV Hypertrophy (LVH),175,0.6734,0.8315,0.977,0.3036,0.2054,0.2027,0.0341
+20,Hypertrophy,rvh,RVH,RV Hypertrophy (RVH),11,0.211,0.178,0.7724,0.5615,0.2263,0.1944,0.0697
+21,Hypertrophy,lae_p_mitrale,LAO_LAE,Left Atrial Enlargement,41,0.7204,0.7516,0.9487,0.2283,0.2175,0.2001,0.0471
+22,Hypertrophy,rae_p_pulmonale,RAO_RAE,Right Atrial Enlargement,9,0.0467,0.5685,0.8671,0.8204,0.2181,0.1069,0.0515
+23,Hypertrophy,hocm,SEHYP,Septal Hypertrophy / HOCM,2,0.5539,0.5664,0.7821,0.2283,0.3091,0.2979,0.1141
+24,MI_Ischemia,stemi_inferior,IMI_ACUTE,Acute Inferior MI,8,0.1315,0.563,0.8608,0.7294,0.2065,0.1831,0.0695
+25,MI_Ischemia,stemi_anterior,AMI_ACUTE,Acute Anterior MI,31,0.4788,0.4485,0.9375,0.4587,0.2064,0.2113,0.042
+26,MI_Ischemia,old_anterior_mi,AMI_CHRONIC,Chronic Anterior MI,45,0.6771,0.6765,0.9673,0.2902,0.1346,0.1261,0.0273
+27,MI_Ischemia,ext_ant_stemi,ALMI_ACUTE,Acute Anterolateral MI,18,0.4954,0.499,0.9394,0.4439,0.2069,0.212,0.0344
+28,MI_Ischemia,stemi_lateral,LMI_ALL,Lateral MI / Injury,11,0.2104,0.2873,0.8918,0.6814,0.2424,0.2264,0.0683
+29,MI_Ischemia,stemi_posterior,PMI_ALL,Posterior MI,5,0.437,0.4909,0.7708,0.3337,0.1751,0.1566,0.0878
+30,MI_Ischemia,nstemi_subendo,NSTEMI_STD,NSTEMI / ST Depression,42,0.6701,0.7008,0.9767,0.3066,0.1315,0.116,0.034
+31,Repolarization,long_qt,LNGQT,Long QT Syndrome,11,0.6896,0.6703,0.9116,0.222,0.1199,0.1097,0.0448
+32,Repolarization,low_voltage,LVOLT,Diffuse Low Voltage,18,0.6508,0.6848,0.933,0.2822,0.0665,0.0645,0.0309
+33,Repolarization,digoxin_effect,DIG,Digoxin Effect,18,0.6808,0.7113,0.944,0.2632,0.1187,0.1122,0.0512
+34,Ectopy_Pacing,pvc_bigeminy,BIGU,PVC Bigeminy,8,0.6047,0.6347,0.8182,0.2135,0.2559,0.2493,0.0904
+35,Ectopy_Pacing,vvi_pacemaker,PACE,VVI Pacemaker,26,0.3603,0.4908,0.931,0.5707,0.2629,0.22,0.1282

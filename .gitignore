@@ -1,0 +1,6 @@
+﻿data/
+outputs/ptbxl_cache/
+outputs/sim_*/
+__pycache__/
+*.exe
+*.pyc
