@@ -222,7 +222,7 @@ def build_readable_report_pdf():
 
 <div class="hero">
   <h1>Physics-Constrained 3D Vectorcardiographic Synthesis of 12-Lead Electrocardiograms: Empirical Kors Calibration &amp; Validation Against PTB-XL</h1>
-  <p class="meta"><b>Mostafa Ahmed</b> &bull; Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt &bull; ORCID: 0009-0006-1278-4692 &bull; mostafaahmedmostafa533_med26@bsnu.edu.eg</p>
+  <p class="meta"><b>Mostafa Ahmed</b> &bull; Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt &bull; ORCID: 0009-0006-1278-4692 &bull; mostafaahmedmostafa533_med26@bsunu.edu.eg</p>
   <p class="meta" style="margin-top:2px;"><b>Code &amp; 72-Case Atlas (MIT):</b> {GITHUB_SHORT} &bull; <b>Zenodo DOI:</b> {ZENODO_DOI}</p>
 </div>
 

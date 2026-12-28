@@ -12,7 +12,7 @@ authors:
     given-names: Mostafa
     affiliation: "Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt"
     orcid: "https://orcid.org/0009-0006-1278-4692"
-    email: "mostafaahmedmostafa533_med26@bsnu.edu.eg"
+    email: "mostafaahmedmostafa533_med26@bsunu.edu.eg"
 keywords:
   - electrocardiography
   - 12-lead ECG
@@ -30,7 +30,7 @@ preferred-citation:
       given-names: Mostafa
       affiliation: "Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt"
       orcid: "https://orcid.org/0009-0006-1278-4692"
-      email: "mostafaahmedmostafa533_med26@bsnu.edu.eg"
+      email: "mostafaahmedmostafa533_med26@bsunu.edu.eg"
   year: 2026
   status: submitted
   notes: "Leakage-free validation against PhysioNet PTB-XL v1.0.3 (DOI: 10.13026/kfzx-aw45)."

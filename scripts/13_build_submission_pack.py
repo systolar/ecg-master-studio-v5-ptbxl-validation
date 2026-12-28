@@ -30,7 +30,7 @@ os.makedirs(PACK_DIR, exist_ok=True)
 
 AUTHOR_NAME = "Mostafa Ahmed"
 AFFILIATION = "Faculty of Medicine, Beni-Suef National University, Beni Suef, Egypt"
-EMAIL = "mostafaahmedmostafa533_med26@bsnu.edu.eg"
+EMAIL = "mostafaahmedmostafa533_med26@bsunu.edu.eg"
 ORCID = "0009-0006-1278-4692"
 PTBXL_DOI = "10.13026/kfzx-aw45"
 PTBXL_DOI_URL = f"https://doi.org/{PTBXL_DOI}"
@@ -626,7 +626,7 @@ def prepare_blinded_markdown(md_path: str) -> str:
     blinded_md = title_line + body
 
     # Safety check: ensure ZERO author-identifying strings survived into blinded markdown
-    for forbidden in ["Mostafa", "Beni-Suef", "bsnu.edu.eg", ORCID]:
+    for forbidden in ["Mostafa", "Beni-Suef", "bsunu.edu.eg", "@bsnu", "edu.eg", ORCID]:
         assert forbidden.lower() not in blinded_md.lower(), f"Blinding leak detected in markdown: {forbidden}"
 
     return blinded_md
@@ -1256,7 +1256,7 @@ def run_self_audit():
             assert omath >= 300 and omathpara >= 10, f"OMML missing: {omath}, {omathpara}"
             assert ZENODO_DOI in full_text and GITHUB_REPO_URL in full_text, f"[{fn}] Missing Zenodo DOI or GitHub URL"
             assert PTBXL_DOI in full_text, f"[{fn}] Missing PTB-XL DOI"
-            for ident in ["Mostafa", "Beni-Suef", "bsnu.edu.eg", ORCID]:
+            for ident in ["Mostafa", "Beni-Suef", "bsunu.edu.eg", "@bsnu", "edu.eg", ORCID]:
                 assert ident.lower() not in full_text.lower(), f"[{fn}] Blinding violation: {ident}"
             for local_fn in [".py", ".csv", ".json", "outputs/", "fig1_study_design", "EcgMathEngine", "EcgVcgProfiles", "cases_db"]:
                 assert local_fn not in full_text, f"[{fn}] Local filename/path leaked: {local_fn}"

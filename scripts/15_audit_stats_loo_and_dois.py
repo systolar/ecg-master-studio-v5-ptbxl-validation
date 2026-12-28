@@ -660,7 +660,7 @@ def compute_fold10_loo_human_ceiling(df, f10_cohort_ecgs):
 # 3. LIVE VERIFICATION OF PTB-XL v1.0.3 DOI & ALL 30 DOIs IN references.bib
 # =============================================================================
 HEADERS = {
-    "User-Agent": "ECGMasterStudioAudit/5.0 (mailto:mostafaahmedmostafa533_med26@bsnu.edu.eg)",
+    "User-Agent": "ECGMasterStudioAudit/5.0 (mailto:mostafaahmedmostafa533_med26@bsunu.edu.eg)",
     "Accept": "application/json",
 }
 
