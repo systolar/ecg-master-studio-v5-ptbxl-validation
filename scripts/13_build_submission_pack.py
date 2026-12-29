@@ -75,15 +75,15 @@ DATA_AVAILABILITY_STATEMENT = (
     f"GitHub at {GITHUB_REPO_URL} and permanently archived on Zenodo at {ZENODO_DOI_URL}."
 )
 
+AI_DISCLOSURE_HEADING = (
+    "Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process"
+)
+
 AI_DISCLOSURE_STATEMENT = (
-    "During the preparation of this software research package and manuscript, the author "
-    "used Google Antigravity (Gemini) to assist with software refactoring, automated "
-    "verification scripting, statistical reproducibility checks, and English-language "
-    "manuscript editing. After using this tool, the author critically reviewed, independently "
-    "verified against raw PTB-XL data, and edited all scientific study design choices, "
-    "mathematical formulations, leakage-free validation protocols, empirical results, clinical "
-    "interpretations, and final manuscript text, and takes full responsibility for the "
-    "content of the published article."
+    "During the preparation of this work, the author used Google Antigravity (Gemini) "
+    "to assist with software engineering, data analysis scripting, statistical verification, "
+    "and manuscript language editing. After using this tool, the author reviewed and edited "
+    "the content as needed and takes full responsibility for the content of the published article."
 )
 
 MIT_LICENSE = f"""MIT License
@@ -378,7 +378,7 @@ def build_title_page(main_abs_words: int):
     add_label_value(d, "Data and Code Availability", DATA_AVAILABILITY_STATEMENT)
     add_label_value(
         d,
-        "Declaration of Generative AI and AI-Assisted Technologies in the Writing Process",
+        AI_DISCLOSURE_HEADING,
         AI_DISCLOSURE_STATEMENT,
     )
 
@@ -606,13 +606,16 @@ def prepare_blinded_markdown(md_path: str) -> str:
         )
 
     # 3. Replace personal '## Declarations' block with a concise, anonymized Data Availability & Ethics note
-    #    (Personal declarations — Funding, Competing Interests, CRediT, AI Disclosure — live exclusively on 01_Title_Page.docx)
+    #    followed directly by Elsevier's required anonymized Generative AI disclosure before '## References'
+    #    (Personal declarations — Funding, Competing Interests, CRediT — live exclusively on 01_Title_Page.docx)
     decl_pat = re.compile(r"(?m)^## Declarations\s*\n.*?(?=^## References\s*$)", re.DOTALL)
     assert decl_pat.search(body), "Could not locate '## Declarations' .. '## References' block"
     anonymized_note = (
         "## Data Availability and Ethics Statement\n\n"
         f"**Data and Code Availability:** {DATA_AVAILABILITY_STATEMENT}\n\n"
         f"**Ethics Approval and Consent to Participate:** {ETHICS_STATEMENT}\n\n"
+        f"## {AI_DISCLOSURE_HEADING}\n\n"
+        f"{AI_DISCLOSURE_STATEMENT}\n\n"
     )
     body = decl_pat.sub(anonymized_note, body, count=1)
 
@@ -1256,12 +1259,21 @@ def run_self_audit():
             assert omath >= 300 and omathpara >= 10, f"OMML missing: {omath}, {omathpara}"
             assert ZENODO_DOI in full_text and GITHUB_REPO_URL in full_text, f"[{fn}] Missing Zenodo DOI or GitHub URL"
             assert PTBXL_DOI in full_text, f"[{fn}] Missing PTB-XL DOI"
+            assert AI_DISCLOSURE_HEADING in full_text and AI_DISCLOSURE_STATEMENT in full_text, (
+                f"[{fn}] Missing Elsevier Generative AI disclosure section"
+            )
+            non_empty_paras = [p.strip() for p in all_paras if p.strip()]
+            ai_idx = non_empty_paras.index(AI_DISCLOSURE_HEADING)
+            ref_idx = non_empty_paras.index("References")
+            assert ref_idx == ai_idx + 2 and non_empty_paras[ai_idx + 1] == AI_DISCLOSURE_STATEMENT, (
+                f"[{fn}] AI disclosure is not directly before References: ai_idx={ai_idx}, ref_idx={ref_idx}"
+            )
             for ident in ["Mostafa", "Beni-Suef", "bsunu.edu.eg", "@bsnu", "edu.eg", ORCID]:
                 assert ident.lower() not in full_text.lower(), f"[{fn}] Blinding violation: {ident}"
             for local_fn in [".py", ".csv", ".json", "outputs/", "fig1_study_design", "EcgMathEngine", "EcgVcgProfiles", "cases_db"]:
                 assert local_fn not in full_text, f"[{fn}] Local filename/path leaked: {local_fn}"
             assert "$" not in full_text, f"[{fn}] Stray '$' found in Word text!"
-            print(f"  [PASS] {fn}: {omath} <m:oMath>, {omathpara} <m:oMathPara>, Zenodo+GitHub cited, blinded=100%, 0 LaTeX/filename/placeholder leaks")
+            print(f"  [PASS] {fn}: {omath} <m:oMath>, {omathpara} <m:oMathPara>, AI disclosure directly before References, Zenodo+GitHub cited, blinded=100%, 0 LaTeX/filename/placeholder leaks")
 
         elif fn in ("04_Cover_Letter_J_Electrocardiol.docx", "05_Backup_Cover_Letters_and_IOP_Abstract.docx"):
             we_hits = re.findall(r"\b(we|our|ours|us)\b", full_text, flags=re.IGNORECASE)
@@ -1276,7 +1288,8 @@ def run_self_audit():
             assert ZENODO_DOI in full_text and GITHUB_REPO_URL in full_text
             assert "developer of ECG Master Studio" in full_text
             assert "Google Antigravity (Gemini)" in full_text
-            print(f"  [PASS] {fn}: PTB-XL+Zenodo+GitHub, Competing Interests & Google Antigravity (Gemini) verified")
+            assert AI_DISCLOSURE_HEADING in full_text and AI_DISCLOSURE_STATEMENT in full_text
+            print(f"  [PASS] {fn}: PTB-XL+Zenodo+GitHub, Competing Interests & matched Elsevier AI disclosure verified")
 
         elif fn == "03_Highlights.docx":
             bullets = [p.text for p in d.paragraphs if p.style.name == "List Bullet"]
